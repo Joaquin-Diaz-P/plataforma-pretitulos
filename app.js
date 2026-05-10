@@ -1,4 +1,5 @@
-const SOURCE_FILE = "./" + encodeURIComponent("Resumen Claude — Pretitulos.md");
+const SOURCE_FILE_NAME = encodeURIComponent("Resumen Claude — Pretitulos.md");
+const SOURCE_FILES = [`../${SOURCE_FILE_NAME}`, `./${SOURCE_FILE_NAME}`];
 const STORAGE_KEY = "pretituloPlataformaProgress.v1";
 const PROGRESS_API = "./api/progress";
 
@@ -32,8 +33,11 @@ const state = {
     timerId: null,
   },
   answerVisible: false,
-  topicHistory: [],
   progress: loadProgress(),
+  topicTrail: loadTopicTrail(),
+  peekTopicId: null,
+  peekWidth: Number(localStorage.getItem("pretituloPeekWidth")) || 0,
+  sidebarCollapsed: localStorage.getItem("pretituloSidebarCollapsed") === "true",
   storage: {
     fileAvailable: false,
     lastSavedAt: "",
@@ -46,6 +50,7 @@ const el = {
   topicList: document.querySelector("#topicList"),
   search: document.querySelector("#searchInput"),
   status: document.querySelector("#statusLine"),
+  sidebarToggle: document.querySelector("#sidebarToggleBtn"),
   dueTopic: document.querySelector("#dueTopicBtn"),
   randomTopic: document.querySelector("#randomTopicBtn"),
   randomCard: document.querySelector("#randomCardBtn"),
@@ -840,11 +845,10 @@ init();
 async function init() {
   renderLoading();
   bindEvents();
+  applyLayoutState();
 
   try {
-    const response = await fetch(SOURCE_FILE);
-    if (!response.ok) throw new Error(`No se pudo cargar ${SOURCE_FILE}`);
-    state.raw = await response.text();
+    state.raw = await loadSourceMarkdown();
     state.topics = parseTopics(state.raw);
     state.topicById = new Map(state.topics.map((topic) => [topic.id, topic]));
     state.headingToId = buildHeadingMap(state.topics);
@@ -871,6 +875,22 @@ async function init() {
   }
 }
 
+async function loadSourceMarkdown() {
+  const errors = [];
+
+  for (const sourceFile of SOURCE_FILES) {
+    try {
+      const response = await fetch(sourceFile, { cache: "no-cache" });
+      if (response.ok) return response.text();
+      errors.push(`${sourceFile}: ${response.status}`);
+    } catch (error) {
+      errors.push(`${sourceFile}: ${error.message}`);
+    }
+  }
+
+  throw new Error(`No se pudo cargar Resumen Claude — Pretitulos.md (${errors.join("; ")})`);
+}
+
 function bindEvents() {
   el.search.addEventListener("input", () => {
     state.query = el.search.value.trim();
@@ -887,30 +907,80 @@ function bindEvents() {
     });
   });
 
+  el.sidebarToggle.addEventListener("click", () => {
+    toggleSidebar();
+  });
+
   el.randomTopic.addEventListener("click", () => {
-    const topic = pickRandom(visibleTopics());
+    const topic = pickRandom(randomTopicCandidates());
     if (topic) location.hash = `#/topic/${topic.id}`;
   });
 
   el.dueTopic.addEventListener("click", openFirstDueTopic);
 
   el.randomCard.addEventListener("click", () => {
-    state.currentCardId = pickRandom(filteredCards())?.id || state.cards[0]?.id;
+    const card = pickRandom(randomCardCandidates());
+    if (card && !filteredCards().some((item) => item.id === card.id)) {
+      state.cardFilters.area = "all";
+      state.cardFilters.type = "all";
+      state.cardFilters.topic = "all";
+    }
+    state.currentCardId = card?.id || null;
     state.answerVisible = false;
     location.hash = "#/flashcards";
     renderFlashcards();
   });
 
+  el.content.addEventListener("pointerdown", (event) => {
+    const splitter = event.target.closest("[data-peek-splitter]");
+    if (!splitter) return;
+    startPeekResize(event);
+  });
+
+  el.content.addEventListener("mousedown", (event) => {
+    const splitter = event.target.closest("[data-peek-splitter]");
+    if (!splitter || event.button !== 0) return;
+    startPeekResize(event);
+  });
+
   el.content.addEventListener("click", (event) => {
+    const topicLink = event.target.closest("[data-topic-link]");
+    if (topicLink && event.target.closest(".peek-panel")) {
+      event.preventDefault();
+      openPeekTopic(topicLink.dataset.topicLink);
+      return;
+    }
+    if (topicLink && (event.metaKey || event.ctrlKey)) {
+      event.preventDefault();
+      openPeekTopic(topicLink.dataset.topicLink);
+      return;
+    }
+    if (topicLink && !event.defaultPrevented) {
+      pushTopicTrail(currentTopicId());
+    }
+
     const target = event.target.closest("[data-action]");
     if (!target) return;
     const action = target.dataset.action;
-    if (action === "back-topic") {
-      if (state.topicHistory.length >= 2) {
-        state.topicHistory.pop();
-        const prev = state.topicHistory[state.topicHistory.length - 1];
-        location.hash = `#/topic/${prev}`;
-      }
+    if (action === "peek-topic") {
+      event.preventDefault();
+      openPeekTopic(target.dataset.topic);
+      return;
+    }
+    if (action === "close-peek") {
+      closePeekTopic();
+      return;
+    }
+    if (action === "open-peek-full") {
+      openPeekTopicAsMain(target.dataset.topic);
+      return;
+    }
+    if (action === "trail-back") {
+      goBackTopicTrail();
+      return;
+    }
+    if (action === "trail-open") {
+      openTrailTopic(target.dataset.topic);
       return;
     }
     if (action === "practice-topic") {
@@ -1229,6 +1299,8 @@ function route() {
     return;
   }
 
+  state.peekTopicId = null;
+  el.content.classList.remove("has-peek");
   if (hash === "#/flashcards") {
     renderFlashcards();
     return;
@@ -1423,14 +1495,6 @@ function renderTopic(id) {
     return;
   }
 
-  const lastVisited = state.topicHistory[state.topicHistory.length - 1];
-  if (lastVisited !== id) {
-    state.topicHistory.push(id);
-    if (state.topicHistory.length > 50) state.topicHistory.shift();
-  }
-  const previousTopicId = state.topicHistory.length >= 2 ? state.topicHistory[state.topicHistory.length - 2] : null;
-  const previousTopic = previousTopicId ? state.topicById.get(previousTopicId) : null;
-
   const cards = cardsForTopic(topic.id);
   const real = cards.filter((card) => card.type === "real");
   const linkedTopics = topic.links.map((linkId) => state.topicById.get(linkId)).filter(Boolean);
@@ -1439,48 +1503,59 @@ function renderTopic(id) {
   const status = topicStatus(topic.id);
   const memory = topicMemory(topic.id);
   const reviewState = topicReviewState(topic.id);
+  const peekTopic = state.peekTopicId && state.peekTopicId !== topic.id ? state.topicById.get(state.peekTopicId) : null;
+  if (state.peekTopicId && !peekTopic) state.peekTopicId = null;
+  el.content.classList.toggle("has-peek", Boolean(peekTopic));
 
   el.content.innerHTML = `
-    <article class="topic-page">
-      <header class="topic-header">
-        <div class="topic-meta">
-          <span class="pill">${escapeHTML(labelKind(topic.kind))}</span>
-          <span class="pill">${escapeHTML(topic.area)}</span>
-          <span class="pill status-${status}"><span class="status-dot"></span> ${escapeHTML(statusLabel(status))}</span>
-          <span class="pill ${reviewState.className}">${reviewState.labelHTML}</span>
-          <span class="pill">${cards.length} flashcards</span>
-          <span class="pill">${real.length} repreguntas reales</span>
+    ${renderTopicTrail(topic.id)}
+    <div class="topic-study-layout ${peekTopic ? "is-peeking" : ""}" ${peekTopic && state.peekWidth ? `style="--peek-width: ${state.peekWidth}px"` : ""}>
+      <article class="topic-page">
+        <header class="topic-header">
+          <div class="topic-meta">
+            <span class="pill">${escapeHTML(labelKind(topic.kind))}</span>
+            <span class="pill">${escapeHTML(topic.area)}</span>
+            <span class="pill status-${status}"><span class="status-dot"></span> ${escapeHTML(statusLabel(status))}</span>
+            <span class="pill ${reviewState.className}">${reviewState.labelHTML}</span>
+            <span class="pill">${cards.length} flashcards</span>
+            <span class="pill">${real.length} repreguntas reales</span>
+          </div>
+          <h2>${escapeHTML(topic.code)} ${escapeHTML(topic.title)}</h2>
+          <p>${formatInline(trimText(topic.summary, 320))}</p>
+          <div class="topic-command-strip">
+            <div class="topic-state-block">
+              ${renderTopicStatusControls(topic.id)}
+              ${renderTopicMemory(topic.id, memory)}
+            </div>
+            <div class="topic-actions">
+              ${renderBackButton()}
+              <button class="action-btn primary" data-action="practice-topic" data-topic="${topic.id}" title="Practicar este tema">Practicar</button>
+              <button class="action-btn" data-action="open-oral-topic" data-topic="${topic.id}">Oral 40 min</button>
+              <button class="action-btn" data-action="review-topic" data-topic="${topic.id}" data-source="topic" title="Marcar repasado hoy">Repasado hoy</button>
+              <a class="action-btn" href="#/repreguntas" title="Ver repreguntas">Repreguntas</a>
+              <a class="action-btn" href="#/dashboard" title="Volver al panel">Panel</a>
+            </div>
+          </div>
+        </header>
+        <div class="topic-body">
+          <div class="markdown">${renderMarkdown(topic.body)}</div>
+          <aside class="side-study">
+            <h3>Entrenamiento rapido</h3>
+            ${real.slice(0, 4).map(renderMiniCard).join("") || `<div class="mini-card"><p>No hay repreguntas curadas especificas, pero hay flashcards automaticas desde la nota.</p></div>`}
+
+            <h3>Links desde este tema</h3>
+            ${linkedTopics.slice(0, 12).map(renderMiniTopic).join("") || `<div class="mini-card"><p>Sin links salientes detectados.</p></div>`}
+
+            <h3>Tambien aparece en</h3>
+            ${backlinks.map(renderMiniTopic).join("") || `<div class="mini-card"><p>No detecte backlinks directos.</p></div>`}
+
+            <h3>Apéndices útiles</h3>
+            ${appendices.map(renderMiniTopic).join("")}
+          </aside>
         </div>
-        <h2>${escapeHTML(topic.code)} ${escapeHTML(topic.title)}</h2>
-        <p>${formatInline(trimText(topic.summary, 320))}</p>
-        ${renderTopicStatusControls(topic.id)}
-        ${renderTopicMemory(topic.id, memory)}
-        <div class="topic-actions">
-          ${previousTopic ? `<button class="action-btn" data-action="back-topic" title="Volver a ${escapeHTML(previousTopic.code)} ${escapeHTML(previousTopic.title)}">← Volver a ${escapeHTML(previousTopic.code)} ${escapeHTML(trimText(previousTopic.title, 40))}</button>` : ""}
-          <button class="action-btn primary" data-action="practice-topic" data-topic="${topic.id}">Practicar este tema</button>
-          <button class="action-btn" data-action="open-oral-topic" data-topic="${topic.id}">Oral 40 min</button>
-          <button class="action-btn" data-action="review-topic" data-topic="${topic.id}" data-source="topic">Marcar repasado hoy</button>
-          <a class="action-btn" href="#/repreguntas">Ver repreguntas</a>
-          <a class="action-btn" href="#/dashboard">Volver al panel</a>
-        </div>
-      </header>
-      <div class="topic-body">
-        <div class="markdown">${renderMarkdown(topic.body)}</div>
-        <aside class="side-study">
-          <h3>Entrenamiento rapido</h3>
-          ${real.slice(0, 4).map(renderMiniCard).join("") || `<div class="mini-card"><p>No hay repreguntas curadas especificas, pero hay flashcards automaticas desde la nota.</p></div>`}
-
-          <h3>Links desde este tema</h3>
-          ${linkedTopics.slice(0, 12).map(renderMiniTopic).join("") || `<div class="mini-card"><p>Sin links salientes detectados.</p></div>`}
-
-          <h3>Tambien aparece en</h3>
-          ${backlinks.map(renderMiniTopic).join("") || `<div class="mini-card"><p>No detecte backlinks directos.</p></div>`}
-
-          <h3>Apéndices útiles</h3>
-          ${appendices.map(renderMiniTopic).join("")}
-        </aside>
-      </div>
-    </article>
+      </article>
+      ${peekTopic ? `<div class="study-splitter" data-peek-splitter title="Arrastrar para ajustar el ancho"></div>${renderPeekPanel(peekTopic)}` : ""}
+    </div>
   `;
   setStatus(`${topic.code} · ${topic.area} · ${cards.length} cards`);
   focusContent();
@@ -1515,6 +1590,71 @@ function renderTopicMemory(topicId, memory) {
       <span class="pill">Cards ${memory.cardGood || 0}/${memory.cardBad || 0}</span>
       <span class="pill">${memory.reviewCount || 0} repasos</span>
     </div>
+  `;
+}
+
+function renderBackButton() {
+  const previousId = state.topicTrail.at(-1);
+  const previous = previousId ? state.topicById.get(previousId) : null;
+  if (!previous) return "";
+  return `<button class="action-btn back-btn" data-action="trail-back" title="Volver a ${escapeAttr(previous.code)} ${escapeAttr(previous.title)}">Volver a ${escapeHTML(previous.code)}</button>`;
+}
+
+function renderTopicTrail(currentId) {
+  const items = state.topicTrail.map((id) => state.topicById.get(id)).filter(Boolean).slice(-5);
+  if (!items.length) return "";
+  const current = state.topicById.get(currentId);
+  return `
+    <nav class="topic-trail" aria-label="Ruta de estudio">
+      ${items
+        .map((topic) => `<button class="trail-chip" data-action="trail-open" data-topic="${topic.id}">${escapeHTML(topic.code)} ${escapeHTML(topic.title)}</button>`)
+        .join(`<span class="trail-separator">/</span>`)}
+      ${current ? `<span class="trail-separator">/</span><span class="trail-current">${escapeHTML(current.code)} ${escapeHTML(current.title)}</span>` : ""}
+    </nav>
+  `;
+}
+
+function renderPeekPanel(topic) {
+  const cards = cardsForTopic(topic.id);
+  const real = cards.filter((card) => card.type === "real");
+  const linkedTopics = topic.links.map((linkId) => state.topicById.get(linkId)).filter(Boolean);
+  const backlinks = state.topics.filter((candidate) => candidate.links.includes(topic.id)).slice(0, 8);
+  const status = topicStatus(topic.id);
+  const review = topicReviewState(topic.id);
+  return `
+    <aside class="peek-panel" aria-label="Vista lateral de ${escapeAttr(topic.title)}">
+      <header class="peek-header">
+        <button class="peek-close" data-action="close-peek" aria-label="Cerrar vista lateral" title="Cerrar vista lateral">X</button>
+        <div class="topic-meta">
+          <span class="pill">Vista lateral</span>
+          <span class="pill">${escapeHTML(labelKind(topic.kind))}</span>
+          <span class="pill status-${status}"><span class="status-dot"></span> ${escapeHTML(statusLabel(status))}</span>
+          <span class="pill ${review.className}">${review.labelHTML}</span>
+        </div>
+        <h2>${escapeHTML(topic.code)} ${escapeHTML(topic.title)}</h2>
+        <p>${formatInline(trimText(topic.summary, 260))}</p>
+        <div class="peek-study-state">
+          ${renderTopicStatusControls(topic.id)}
+          ${renderTopicMemory(topic.id, topicMemory(topic.id))}
+        </div>
+        <div class="topic-actions">
+          <button class="action-btn primary" data-action="open-peek-full" data-topic="${topic.id}">Abrir como tema</button>
+          <button class="action-btn" data-action="practice-topic" data-topic="${topic.id}">Practicar</button>
+          <button class="action-btn" data-action="review-topic" data-topic="${topic.id}" data-source="topic">Marcar repasado hoy</button>
+        </div>
+      </header>
+      <div class="peek-scroll">
+        <div class="markdown">${renderMarkdown(topic.body)}</div>
+        <section class="peek-bottom">
+          <h3>Entrenamiento rapido</h3>
+          ${real.slice(0, 3).map(renderMiniCard).join("") || `<div class="mini-card"><p>No hay repreguntas curadas especificas.</p></div>`}
+          <h3>Links desde esta nota</h3>
+          ${linkedTopics.slice(0, 8).map(renderMiniTopic).join("") || `<div class="mini-card"><p>Sin links salientes detectados.</p></div>`}
+          <h3>Tambien aparece en</h3>
+          ${backlinks.map(renderMiniTopic).join("") || `<div class="mini-card"><p>No detecte backlinks directos.</p></div>`}
+        </section>
+      </div>
+    </aside>
   `;
 }
 
@@ -2268,6 +2408,22 @@ function filteredCards() {
   });
 }
 
+function randomTopicCandidates() {
+  const visible = visibleTopics();
+  const notMasteredVisible = visible.filter((topic) => topicStatus(topic.id) !== "mastered");
+  if (notMasteredVisible.length) return notMasteredVisible;
+  const notMastered = state.topics.filter((topic) => topicStatus(topic.id) !== "mastered");
+  return notMastered.length ? notMastered : visible;
+}
+
+function randomCardCandidates() {
+  const cardIsAvailable = (card) => !card.topic || topicStatus(card.topic) !== "mastered";
+  const filtered = filteredCards().filter(cardIsAvailable);
+  if (filtered.length) return filtered;
+  const global = state.cards.filter(cardIsAvailable);
+  return global.length ? global : filteredCards();
+}
+
 function nextCard() {
   const cards = filteredCards();
   if (!cards.length) return;
@@ -2275,6 +2431,77 @@ function nextCard() {
   const nextIndex = index === -1 ? 0 : (index + 1) % cards.length;
   state.currentCardId = cards[nextIndex].id;
   state.answerVisible = false;
+}
+
+function currentTopicId() {
+  return (location.hash.match(/^#\/topic\/([^/]+)$/) || [])[1] || "";
+}
+
+function pushTopicTrail(topicId) {
+  if (!topicId || !state.topicById.has(topicId)) return;
+  if (state.topicTrail.at(-1) === topicId) return;
+  state.topicTrail = state.topicTrail.filter((id) => id !== topicId).concat(topicId).slice(-12);
+  saveTopicTrail();
+}
+
+function goBackTopicTrail() {
+  const previousId = state.topicTrail.pop();
+  saveTopicTrail();
+  if (!previousId || !state.topicById.has(previousId)) return;
+  state.peekTopicId = null;
+  location.hash = `#/topic/${previousId}`;
+}
+
+function openTrailTopic(topicId) {
+  if (!topicId || !state.topicById.has(topicId)) return;
+  state.topicTrail = state.topicTrail.filter((id) => id !== topicId);
+  saveTopicTrail();
+  state.peekTopicId = null;
+  location.hash = `#/topic/${topicId}`;
+}
+
+function openPeekTopic(topicId) {
+  if (!topicId || !state.topicById.has(topicId) || topicId === currentTopicId()) return;
+  state.peekTopicId = topicId;
+  route();
+}
+
+function closePeekTopic() {
+  state.peekTopicId = null;
+  route();
+}
+
+function openPeekTopicAsMain(topicId) {
+  if (!topicId || !state.topicById.has(topicId)) return;
+  pushTopicTrail(currentTopicId());
+  state.peekTopicId = null;
+  location.hash = `#/topic/${topicId}`;
+}
+
+function loadTopicTrail() {
+  try {
+    const stored = JSON.parse(sessionStorage.getItem("pretituloTopicTrail") || "[]");
+    return Array.isArray(stored) ? stored : [];
+  } catch {
+    return [];
+  }
+}
+
+function saveTopicTrail() {
+  sessionStorage.setItem("pretituloTopicTrail", JSON.stringify(state.topicTrail));
+}
+
+function toggleSidebar() {
+  state.sidebarCollapsed = !state.sidebarCollapsed;
+  localStorage.setItem("pretituloSidebarCollapsed", String(state.sidebarCollapsed));
+  applyLayoutState();
+}
+
+function applyLayoutState() {
+  document.body.classList.toggle("sidebar-collapsed", state.sidebarCollapsed);
+  if (el.sidebarToggle) {
+    el.sidebarToggle.textContent = state.sidebarCollapsed ? "Mostrar menú" : "Ocultar menú";
+  }
 }
 
 function openFirstDueTopic() {
@@ -2632,7 +2859,7 @@ function renderMiniTopic(topic) {
   const status = topicStatus(topic.id);
   const review = topicReviewState(topic.id);
   return `
-    <a class="mini-card status-${status} ${review.className}" href="#/topic/${topic.id}">
+    <a class="mini-card status-${status} ${review.className}" href="#/topic/${topic.id}" data-topic-link="${topic.id}">
       <strong>${escapeHTML(topic.code)} ${escapeHTML(topic.title)}</strong>
       <p>${escapeHTML(statusLabel(status))} · ${review.labelHTML} · ${escapeHTML(topic.area)} · ${cardCountForTopic(topic.id)} cards</p>
     </a>
@@ -2654,7 +2881,7 @@ function renderRepregunta(card) {
       <strong>${escapeHTML(card.question)}</strong>
       <p>${escapeHTML(card.answer)}</p>
       <div class="repregunta-tagline">
-        <a class="pill" href="#/topic/${card.topic}">${escapeHTML(card.topic)} ${escapeHTML(card.topicTitle)}</a>
+        <a class="pill" href="#/topic/${card.topic}" data-topic-link="${card.topic}">${escapeHTML(card.topic)} ${escapeHTML(card.topicTitle)}</a>
         <span class="pill">${escapeHTML(card.area)}</span>
         ${card.tags.map((tag) => `<span class="pill">${escapeHTML(tag)}</span>`).join("")}
       </div>
@@ -2676,7 +2903,7 @@ function renderRecentCard(item) {
 
 function renderWeakTopic(item) {
   return `
-    <a class="mini-card" href="#/topic/${item.topic.id}">
+    <a class="mini-card" href="#/topic/${item.topic.id}" data-topic-link="${item.topic.id}">
       <strong>${escapeHTML(item.topic.code)} ${escapeHTML(item.topic.title)}</strong>
       <p>Mal: ${item.bad} · Bien: ${item.good}</p>
     </a>
@@ -2687,7 +2914,7 @@ function renderMarkedTopic(topic) {
   const status = topicStatus(topic.id);
   const review = topicReviewState(topic.id);
   return `
-    <a class="mini-card status-${status} ${review.className}" href="#/topic/${topic.id}">
+    <a class="mini-card status-${status} ${review.className}" href="#/topic/${topic.id}" data-topic-link="${topic.id}">
       <strong>${escapeHTML(topic.code)} ${escapeHTML(topic.title)}</strong>
       <p>${escapeHTML(statusLabel(status))} · ${review.labelHTML} · ${escapeHTML(topic.area)} · ${cardCountForTopic(topic.id)} cards</p>
     </a>
@@ -2698,7 +2925,7 @@ function renderDueTopic(item) {
   const topic = item.topic;
   const status = topicStatus(topic.id);
   return `
-    <a class="mini-card status-${status} ${item.review.className}" href="#/topic/${topic.id}">
+    <a class="mini-card status-${status} ${item.review.className}" href="#/topic/${topic.id}" data-topic-link="${topic.id}">
       <strong>${escapeHTML(topic.code)} ${escapeHTML(topic.title)}</strong>
       <p>${escapeHTML(statusLabel(status))} · ${item.review.labelHTML} · ultimo: ${escapeHTML(formatDate(item.memory.lastReviewedAt))}</p>
     </a>
@@ -2712,7 +2939,7 @@ function renderBlueprintItem(item) {
       <strong>${item.rank}. ${escapeHTML(item.title)}</strong>
       <p>${item.mentions} menciones · ${item.pages || "varias"} paginas · ${item.sources || "varias"} fuentes</p>
       <div class="repregunta-tagline">
-        ${topics.slice(0, 5).map((topic) => `<a class="pill" href="#/topic/${topic.id}">${topic.id}</a>`).join("")}
+        ${topics.slice(0, 5).map((topic) => `<a class="pill" href="#/topic/${topic.id}" data-topic-link="${topic.id}">${topic.id}</a>`).join("")}
       </div>
     </div>
   `;
@@ -2822,7 +3049,7 @@ function formatInline(raw) {
     const id = resolveTopicId(target);
     const display = label || target;
     const html = id
-      ? `<a href="#/topic/${id}">${escapeHTML(display)}</a>`
+      ? `<span class="inline-topic-link"><a href="#/topic/${id}" data-topic-link="${id}">${escapeHTML(display)}</a><button class="peek-link" data-action="peek-topic" data-topic="${id}" title="Abrir en vista lateral" aria-label="Abrir ${escapeAttr(display)} en vista lateral">[]</button></span>`
       : `<span>${escapeHTML(display)}</span>`;
     links.push(html);
     return `@@WIKILINK_${links.length - 1}@@`;
@@ -2948,6 +3175,46 @@ function unique(items) {
 function pickRandom(items) {
   if (!items.length) return null;
   return items[Math.floor(Math.random() * items.length)];
+}
+
+function clamp(value, min, max) {
+  return Math.min(Math.max(value, min), max);
+}
+
+function startPeekResize(event) {
+  const layout = event.target.closest(".topic-study-layout.is-peeking");
+  if (!layout || state.isResizingPeek) return;
+  event.preventDefault();
+  state.isResizingPeek = true;
+  document.body.classList.add("is-resizing-peek");
+  const moveEvent = event.type === "mousedown" ? "mousemove" : "pointermove";
+  const upEvent = event.type === "mousedown" ? "mouseup" : "pointerup";
+  const cancelEvent = event.type === "mousedown" ? "mouseleave" : "pointercancel";
+
+  const resize = (pointerEvent) => {
+    const rect = layout.getBoundingClientRect();
+    const splitterWidth = 16;
+    const minPeek = Math.min(520, Math.max(360, rect.width * 0.28));
+    const minMain = Math.min(560, Math.max(360, rect.width * 0.3));
+    const maxPeek = Math.max(minPeek, rect.width - minMain - splitterWidth);
+    const nextWidth = clamp(rect.right - pointerEvent.clientX, minPeek, maxPeek);
+    state.peekWidth = Math.round(nextWidth);
+    layout.style.setProperty("--peek-width", `${state.peekWidth}px`);
+  };
+
+  const stop = () => {
+    state.isResizingPeek = false;
+    document.body.classList.remove("is-resizing-peek");
+    if (state.peekWidth) localStorage.setItem("pretituloPeekWidth", String(state.peekWidth));
+    window.removeEventListener(moveEvent, resize);
+    window.removeEventListener(upEvent, stop);
+    window.removeEventListener(cancelEvent, stop);
+  };
+
+  resize(event);
+  window.addEventListener(moveEvent, resize);
+  window.addEventListener(upEvent, stop, { once: true });
+  window.addEventListener(cancelEvent, stop, { once: true });
 }
 
 function normalizeHeading(value) {

@@ -25,6 +25,7 @@ exam_relevance: critical
 
 ## Indice maestro de navegacion
 
+- [[#Formato operativo para anamnesis y manejo|Formato operativo: anamnesis y manejo]]
 - [[#Parte I — Motivos de consulta|Parte I: motivos de consulta / situaciones clinicas]]
 - [[#Parte II — Patologias y temas transversales|Parte II: patologias y temas transversales]]
 - [[#Apendices — farmacos, dosis, GES y tablas memorables|Apendices: farmacos, dosis, GES y clasificaciones]]
@@ -201,6 +202,196 @@ exam_relevance: critical
 4. En cada tema diferencia: conducta inicial, manejo definitivo, GES, complicaciones y perla local preguntada.
 5. Si necesitas dosis, ve al [[#Apx01 Tabla de farmacos y dosis de alto rendimiento|Apx01]]; clasificaciones en [[#Apx03 Clasificaciones que hay que saberse|Apx03]].
 
+## Formato operativo para anamnesis y manejo
+
+> Este bloque es el contrato de respuesta oral para **todos** los M y P. Tu anamnesis base ya va siempre: caracterizar dolor/sintoma principal, nauseas/vomitos, deposiciones o habito intestinal, fiebre, baja de peso, sintomas urinarios/ginecologicos cuando corresponda, antecedentes medicos, quirurgicos, farmacos, alergias, habitos, familiares y gineco-obstetricos. En cada tema, las secciones de anamnesis agregan solo lo que **no se puede pasar** porque cambia diagnostico, imagen, hospitalizacion o tratamiento.
+
+### Preguntas clave que no se pueden pasar
+
+- **Dolor abdominal indiferenciado**:
+  - FUR y beta-hCG si mujer fertil.
+  - Cirugias abdominales.
+  - Hernias.
+  - AINE/ASA/anticoagulantes.
+  - FA/TACO.
+  - Dolor desproporcionado.
+  - Ictericia/coluria/acolia.
+  - Sintomas urinarios, ginecologicos y testiculares.
+- **Dolor HCD / biliar**:
+  - Duracion >6 h.
+  - Fiebre.
+  - Murphy previo.
+  - Ictericia, coluria o acolia.
+  - Pancreatitis previa.
+  - Eco previa con calculos.
+  - Embarazo.
+  - DM, anciano o inmunosupresion.
+- **Dolor FID**:
+  - Migracion del dolor.
+  - Anorexia.
+  - Vomito despues del dolor.
+  - FUR.
+  - Flujo o sangrado vaginal.
+  - DIU/ITS.
+  - Sintomas urinarios.
+  - Dolor testicular.
+  - EII/Meckel.
+- **Dolor FII / diverticulitis**:
+  - Episodios previos.
+  - Colonoscopia previa.
+  - AINE/corticoides/IS.
+  - Neumaturia/fecaluria.
+  - Sintomas urinarios.
+  - Baja de peso o anemia.
+- **Obstruccion intestinal**:
+  - Ultima deposicion y gases.
+  - Vomito fecaloideo.
+  - Cirugias previas.
+  - Hernias.
+  - Cancer/cambio de habito.
+  - Dolor continuo.
+  - Fiebre.
+  - Peritonismo.
+- **HDA / melena / hematemesis**:
+  - AINE/ASA/TACO.
+  - DHC/OH/varices.
+  - Vomitos previos.
+  - Cantidad de sangrado.
+  - Sincope/ortostatismo.
+  - Melena en TR.
+  - Baja de peso.
+- **HDB / rectorragia**:
+  - Sangre mezclada o sobre deposicion.
+  - Dolor anal.
+  - Tenesmo.
+  - Cambio de habito.
+  - Anemia/baja de peso.
+  - Anticoagulantes.
+  - Colonoscopia previa.
+  - Antecedentes CCR/EII.
+- **Dolor anal / perianal**:
+  - Relacion con defecacion.
+  - Masa violacea.
+  - Secrecion purulenta.
+  - Fiebre.
+  - Crohn.
+  - DM/IS.
+  - Dolor desproporcionado o necrosis perineal.
+- **Hematuria / RAO**:
+  - Inicio-total-terminal.
+  - Coagulos.
+  - Tabaco.
+  - Arsenico/tintes/ciclofosfamida.
+  - Dolor lumbar.
+  - Trauma pelvico.
+  - Sangre en meato.
+  - Anticoagulantes.
+  - LUTS.
+- **Colico renal / fiebre lumbar**:
+  - Fiebre/calofrios.
+  - Anuria/oliguria.
+  - Monorrenia.
+  - Embarazo.
+  - Litiasis previa.
+  - JJ/nefrostomia.
+  - Vomitos persistentes.
+  - AKI/ERC.
+- **Dolor testicular / masa testicular**:
+  - Inicio subito.
+  - Tiempo <6 h.
+  - Reflejo cremasteriano.
+  - Trauma.
+  - Sintomas urinarios/ITS.
+  - Criptorquidia.
+  - Ginecomastia.
+  - Baja de peso/dolor lumbar.
+- **Piel / partes blandas / pie diabetico**:
+  - DM/IS/OH/cirrosis.
+  - Herida/mordedura.
+  - Progresion rapida.
+  - Dolor desproporcionado.
+  - Anestesia/crepito.
+  - Fiebre.
+  - Control glicemico.
+  - Pulsos/ITB.
+- **Trauma**:
+  - AMPLE.
+  - Mecanismo.
+  - Hora.
+  - Perdida de conciencia.
+  - Anticoagulantes.
+  - Ultima ingesta.
+  - Embarazo.
+  - Energia del trauma.
+  - Deficit neurologico.
+- **Anestesia**:
+  - Ayuno.
+  - Alergias/latex/BNM/ATB.
+  - Anestesias previas.
+  - Intubacion dificil.
+  - Anticoagulantes.
+  - METs.
+  - OSA.
+  - Farmacos suspendibles.
+  - Dientes/protesis.
+
+### Examen fisico que no puedes olvidar
+
+- **Tacto rectal mandatorio o muy esperado**:
+  - Melena, rectorragia o anemia con sospecha digestiva.
+  - Dolor anal/perianal.
+  - Cambio de habito intestinal, sospecha CCR u obstruccion baja.
+  - Dolor abdominal con peritonismo, pelvis dolorosa o duda de apendice pelvico.
+  - RAO/LUTS/APE elevado: evaluar prostata.
+- **Examen genital/inguinal mandatorio o muy esperado**:
+  - Dolor abdominal bajo, FID/FII, obstruccion o aumento de volumen inguinal: buscar hernias.
+  - Dolor testicular o FID en hombre: evaluar testiculo y reflejo cremasteriano.
+  - Trauma pelvico/RAO: buscar sangre en meato antes de sondar.
+- **Examen ginecologico / pelvico segun contexto**:
+  - Mujer fertil con dolor abdominal bajo, flujo, sangrado, FUR dudosa o beta-hCG positiva.
+  - Dolor a la movilizacion cervical orienta PIP/ectopico/torsion segun contexto.
+
+### Orden para dejar indicaciones
+
+Cuando digas "lo manejo", dilo en este orden. Es la forma mas facil de sonar ordenado y no olvidarte de dosis:
+
+- **1. Destino**: ambulatorio / hospitalizacion sala / intermedio-UCI / pabellon inmediato / derivacion GES.
+- **2. Reposo y regimen**: reposo relativo/absoluto, **regimen 0** si abdomen quirurgico o procedimiento, dieta liquida/hipograsa si ambulatorio.
+- **3. Monitorizacion y accesos**: signos vitales, monitor, 2 vias venosas, sonda Foley si shock/diuresis meta, SNG si obstruccion/vomitos/retencion gastrica.
+- **4. Soporte**: cristaloide, metas de diuresis, correccion ELP, oxigeno, transfusion si sangrado.
+- **5. Sintomatico con dosis**: analgesia, antiemetico, IBP, antiespasmodico si aplica.
+- **6. Antibiotico con dosis, via y frecuencia**: decir tambien **si no corresponde ATB**.
+- **7. Control de foco / procedimiento**: drenaje, ERCP, debridamiento, laparoscopia, endoscopia, pleurostomia, JJ/nefrostomia.
+- **8. Profilaxis y seguridad**: tromboprofilaxis, tetanos/rabia, glicemia, alergias, ajuste renal, cultivos antes de ATB si sepsis.
+- **9. GES / derivacion / control**: activar GES si aplica, control 24-72 h si ambulatorio, signos de alarma.
+
+### Plantillas de indicaciones de alta rentabilidad
+
+**Abdomen quirurgico hospitalizado**
+- Hospitalizar en cirugia.
+- Reposo relativo, **regimen 0**.
+- 2 vias venosas, SF/Ringer lactato segun volemia, control diuresis; sonda Foley si sepsis/shock.
+- Analgesia: paracetamol 1 g EV c/6-8 h + metamizol 1-2 g EV c/6-8 h; morfina 2-4 mg EV titulada si dolor intenso.
+- Antiemetico: ondansetron 4 mg EV c/8 h.
+- ATB si foco infeccioso/perforativo: ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h, o pip-tazo 4,5 g EV c/6-8 h si grave/nosocomial.
+- Profilaxis TEV si no sangra: enoxaparina 40 mg SC/d.
+- Avisar a cirugia, definir imagen vs pabellon segun estabilidad.
+
+**Sepsis o shock septico**
+- Reanimacion inmediata, monitor, oxigeno, 2 vias gruesas.
+- Lactato, hemocultivos x 2 y cultivos del foco **sin retrasar ATB**.
+- Cristaloide 30 mL/kg si hipoperfusion/shock; noradrenalina para PAM ≥65 si no responde.
+- ATB amplio en la primera hora segun foco: p. ej., pip-tazo 4,5 g EV c/6-8 h si foco abdominal/biliar grave; ceftriaxona 2 g EV c/24 h si urinario comunitario; agregar metronidazol 500 mg EV c/8 h si anaerobios.
+- Sonda Foley, objetivo diuresis ≥0,5 mL/kg/h.
+- Control de foco urgente: drenaje, ERCP, pabellon, retiro cateter.
+- UCI/intermedio segun disfuncion organica.
+
+**Ambulatorio seguro**
+- Solo si estable, tolera VO, dolor controlado, sin peritonismo/sepsis, red de apoyo y control claro.
+- Dieta segun foco, hidratacion, analgesia VO con dosis, antiemetico si precisa.
+- ATB VO solo si indicado; no dar "por si acaso" cuando la guia no lo respalda.
+- Control 24-72 h y alarma: fiebre, dolor progresivo, vomitos persistentes, sangrado, ictericia, sin deposiciones/gases, compromiso general.
+
 ---
 
 # Parte I — Motivos de consulta
@@ -211,17 +402,15 @@ exam_relevance: critical
 Dolor abdominal de horas-dias, sin foco claro al inicio. Hay que **clasificar sindromaticamente** (inflamatorio, obstructivo, perforativo, vascular, hemorragico, medico) en los primeros 5 minutos y decidir si va a pabellon o a observar con TAC.
 
 ### Como llega el paciente
-Adulto en urgencia, dolor difuso o que migra, posiblemente con vomitos, fiebre, distension o signos de shock. Decidir primero **estabilidad** y red flags.
+- Adulto en urgencia, dolor difuso o que migra, posiblemente con vomitos, fiebre, distension o signos de shock. Decidir primero **estabilidad** y red flags.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Edad, sexo, FUR | Apendicitis vs ectopico vs diverticulitis |
-| Cirugias abdominales | Bridas → obstruccion |
-| ACO/AINE/corticoides | Ulcera perforada, gastritis |
-| FA/TACO | Isquemia mesenterica |
-| OH cronico, litiasis biliar, hipertrigliceridemia | Pancreatitis |
-| Fiebre/inmunosupresion | Sepsis abdominal, perforaciones atipicas |
+- **Edad, sexo, FUR**: Apendicitis vs ectopico vs diverticulitis
+- **Cirugias abdominales**: Bridas → obstruccion
+- **ACO/AINE/corticoides**: Ulcera perforada, gastritis
+- **FA/TACO**: Isquemia mesenterica
+- **OH cronico, litiasis biliar, hipertrigliceridemia**: Pancreatitis
+- **Fiebre/inmunosupresion**: Sepsis abdominal, perforaciones atipicas
 
 ### Anamnesis proxima — agotar el motivo
 - Inicio: **brusco** (perforacion, isquemia, ectopico roto) vs **progresivo** (apendicitis, colecistitis, diverticulitis).
@@ -274,7 +463,7 @@ Adulto en urgencia, dolor difuso o que migra, posiblemente con vomitos, fiebre, 
 
 ### Manejo inicial por estabilidad
 - **Estable**: regimen 0, fluidos de mantencion, analgesia (paracetamol 1 g EV + metamizol 1-2 g EV o ketoprofeno 100 mg EV si no contraindicado), antiemetico (ondansetron 4 mg EV), examenes y ver imagen.
-- **Inestable / sepsis**: 2 vias gruesas, cristaloide 30 mL/kg, hemocultivos x 2, **ATB precoz** segun foco (ceftriaxona 2 g EV + metronidazol 500 mg EV o pip-tazo 4,5 g EV), noradrenalina si PAM <65, sonda Foley, monitoreo, UCI.
+- **Inestable / sepsis**: 2 vias gruesas, cristaloide 30 mL/kg, hemocultivos x 2, **ATB precoz** segun foco (ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**), noradrenalina si PAM <65, sonda Foley, monitoreo, UCI.
 - **Urgencia quirurgica** (peritonitis difusa, viscera perforada, isquemia, hernia estrangulada, apendicitis complicada, hemoperitoneo): **pabellon**, no insistir en imagen.
 - **Hospitalizar** si: peritonismo, sepsis, vomitos persistentes, dolor refractario, edad de riesgo, comorbilidad.
 - **Alta** solo si dolor controlado, examen tranquilo, examenes negativos, paciente confiable y red de control 24-48 h.
@@ -294,22 +483,30 @@ Adulto en urgencia, dolor difuso o que migra, posiblemente con vomitos, fiebre, 
 Adulto >50a con dolor en FII + fiebre + cambio de habito = **diverticulitis aguda** hasta probar lo contrario, con cancer colorrectal como mimico clave.
 
 ### Como llega el paciente
-Dolor sordo en FII de 1-3 dias, fiebre, distension, a veces nauseas; ocasionalmente con peritonismo localizado o sepsis si Hinchey III-IV.
+- Dolor sordo en FII de 1-3 dias, fiebre, distension, a veces nauseas; ocasionalmente con peritonismo localizado o sepsis si Hinchey III-IV.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Episodios previos de diverticulitis | Riesgo recurrencia, decision quirurgica |
-| Edad >50, antecedente cancer colon familiar | Cancer colorrectal mimico |
-| AINE, corticoides, IS | Riesgo perforacion, atipia |
-| Constipacion cronica, dieta pobre en fibra | Diverticulosis |
-| Cirugias abdominales | Adherencias, alterar imagen |
+- **Episodios previos de diverticulitis**: Riesgo recurrencia, decision quirurgica
+- **Edad >50, antecedente cancer colon familiar**: Cancer colorrectal mimico
+- **AINE, corticoides, IS**: Riesgo perforacion, atipia
+- **Constipacion cronica, dieta pobre en fibra**: Diverticulosis
+- **Cirugias abdominales**: Adherencias, alterar imagen
 
 ### Anamnesis proxima — agotar el motivo
-Caracter, localizacion exacta, irradiacion al sacro o muslo (absceso/fistula), transito (diarrea inicial, luego constipacion), neumaturia/fecaluria (fistula vesical), fiebre, calofrios, sintomas urinarios.
+- Caracter
+- Localizacion exacta
+- Irradiacion al sacro o muslo (absceso/fistula)
+- Transito (diarrea inicial, luego constipacion)
+- Neumaturia/fecaluria (fistula vesical)
+- Fiebre
+- Calofrios
+- Sintomas urinarios.
 
 ### Examen fisico dirigido
-Sensibilidad localizada en FII, masa palpable, signos peritoneales locales o difusos, TR (masa, sangre, fistula). Buscar signos de sepsis.
+- Sensibilidad localizada en FII
+- Masa palpable
+- Signos peritoneales locales o difusos
+- TR (masa, sangre, fistula). Buscar signos de sepsis.
 
 ### Sintesis oral para decir en comision
 > "Paciente >50 con dolor FII + fiebre, cuadro inflamatorio compatible con diverticulitis aguda. Diferenciales: cancer colorrectal complicado, ITU/PNA, dolor pelvico ginecologico. Pedire **TAC abdomen-pelvis con contraste** para confirmar y clasificar Hinchey."
@@ -322,7 +519,12 @@ Sensibilidad localizada en FII, masa palpable, signos peritoneales locales o dif
 5. Apendicitis con apendice largo izquierdo (raro).
 
 ### Laboratorio inicial y que busco
-Hemograma + PCR, funcion renal, ELP, OC, hemocultivos si sepsis, beta-hCG.
+- Hemograma + PCR
+- Funcion renal
+- ELP
+- OC
+- Hemocultivos si sepsis
+- Beta-hCG.
 
 ### Imagenes / procedimientos y en que orden
 - **TAC abdomen-pelvis con contraste**: confirma, clasifica Hinchey, descarta absceso.
@@ -331,10 +533,10 @@ Hemograma + PCR, funcion renal, ELP, OC, hemocultivos si sepsis, beta-hCG.
 
 ### Manejo inicial por estabilidad
 - **No complicada (Hinchey 0/Ia)** ambulatorio si tolerancia VO, sin comorbilidad: **amoxi/clav 875/125 mg VO c/12 h por 7-10 d** o ciprofloxacino 500 mg VO c/12 h + metronidazol 500 mg VO c/8 h, dieta liquida, control 48-72 h.
-- **Hinchey Ib (absceso ≥4 cm)**: hospitalizar, **drenaje percutaneo** + ATB EV (ceftriaxona 2 g + metronidazol 500 mg c/8 h o pip-tazo 4,5 g c/8 h).
-- **Hinchey II**: igual que Ib, drenaje guiado por TAC, ATB EV.
-- **Hinchey III/IV (peritonitis purulenta/fecal)**: **pabellon urgente** (Hartmann clasico o reseccion con anastomosis y ostomia segun ATLS quirurgico), reanimacion, ATB amplio.
-- **Sepsis/shock**: cristaloide 30 mL/kg, NA, UCI, ATB en la primera hora.
+- **Hinchey Ib (absceso ≥4 cm)**: hospitalizar, **drenaje percutaneo** + ATB EV (ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**).
+- **Hinchey II**: igual que Ib, drenaje guiado por TAC, mismo esquema EV con ceftriaxona + metronidazol o pip-tazo.
+- **Hinchey III/IV (peritonitis purulenta/fecal)**: **pabellon urgente** (Hartmann clasico o reseccion con anastomosis y ostomia segun ATLS quirurgico), reanimacion, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**.
+- **Sepsis/shock**: cristaloide 30 mL/kg, NA, UCI, ATB en la primera hora segun foco.
 - **Alta** post episodio leve: control en 4-6 sem + colonoscopia.
 
 ### Links a patologias
@@ -351,23 +553,32 @@ Hemograma + PCR, funcion renal, ELP, OC, hemocultivos si sepsis, beta-hCG.
 Triada clasica de **obstruccion intestinal**. Definir alta vs baja, mecanica vs ileo, simple vs estrangulada, asa cerrada. Bridas y hernias son las causas mas frecuentes.
 
 ### Como llega el paciente
-Distension progresiva, dolor colico, vomitos (precoz/biliosos en alta; tardios/fecaloides en baja), obstipacion, deshidratacion.
+- Distension progresiva, dolor colico, vomitos (precoz/biliosos en alta; tardios/fecaloides en baja), obstipacion, deshidratacion.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Cirugias abdominales | Bridas (causa #1 en delgado operado) |
-| Hernias conocidas | Hernia complicada |
-| Cancer/cambio habito intestinal | Cancer obstructivo |
-| FA/TACO | Isquemia mesenterica como diferencial |
-| Constipacion cronica, megacolon | Volvulo sigmoideo |
-| RT pelviana | Estenosis post-RT |
+- **Cirugias abdominales**: Bridas (causa #1 en delgado operado)
+- **Hernias conocidas**: Hernia complicada
+- **Cancer/cambio habito intestinal**: Cancer obstructivo
+- **FA/TACO**: Isquemia mesenterica como diferencial
+- **Constipacion cronica, megacolon**: Volvulo sigmoideo
+- **RT pelviana**: Estenosis post-RT
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, ultima deposicion/gases, vomitos (frecuencia, contenido), dolor colico vs continuo (continuo + peritonismo = estrangulada), masa visible, fiebre.
+- Tiempo
+- Ultima deposicion/gases
+- Vomitos (frecuencia, contenido)
+- Dolor colico vs continuo (continuo + peritonismo = estrangulada)
+- Masa visible
+- Fiebre.
 
 ### Examen fisico dirigido
-Distension, cicatrices, hernias (revisar TODAS las regiones inguinales/femorales/umbilicales/incisionales), peristalsis visible, RHA aumentados/timpanismo o silencio (ileo). TR: ampolla vacia, masa, sangre. Signos de sepsis y deshidratacion.
+- Distension
+- Cicatrices
+- Hernias (revisar TODAS las regiones inguinales/femorales/umbilicales/incisionales)
+- Peristalsis visible
+- RHA aumentados/timpanismo o silencio (ileo). TR: ampolla vacia
+- Masa
+- Sangre. Signos de sepsis y deshidratacion.
 
 ### Sintesis oral para decir en comision
 > "Paciente con distension + vomitos + obstipacion = obstruccion intestinal. Diferenciales: bridas, hernia complicada, volvulo, cancer, ileo. Pedire Rx + TAC abdomen-pelvis con contraste para definir nivel, causa y signos de estrangulacion."
@@ -382,7 +593,14 @@ Distension, cicatrices, hernias (revisar TODAS las regiones inguinales/femorales
 7. Bezoar/cuerpo extraño.
 
 ### Laboratorio inicial y que busco
-Hemograma, PCR, funcion renal, ELP (hipoK por vomitos), gases (alcalosis metabolica), lactato (estrangulacion), grupo y Rh, INR/TTPK.
+- Hemograma
+- PCR
+- Funcion renal
+- ELP (hipoK por vomitos)
+- Gases (alcalosis metabolica)
+- Lactato (estrangulacion)
+- Grupo y Rh
+- INR/TTPK.
 
 ### Imagenes / procedimientos y en que orden
 - **Rx abdomen de pie + decubito**: niveles, asas dilatadas, signo del grano de cafe (volvulo), ausencia de gas distal.
@@ -391,7 +609,7 @@ Hemograma, PCR, funcion renal, ELP (hipoK por vomitos), gases (alcalosis metabol
 
 ### Manejo inicial por estabilidad
 - **Estable, sin estrangulacion**: regimen 0, **SNG a caida libre + aspiracion**, fluidos (cristaloide), corregir ELP, analgesia, antiemetico, sonda Foley, observacion. Bridas no complicadas pueden resolverse en 24-72 h.
-- **Inestable / estrangulacion / asa cerrada / peritonitis / hernia estrangulada / cancer obstructivo con perforacion**: **pabellon urgente**, ATB amplio (ceftriaxona + metronidazol o pip-tazo).
+- **Inestable / estrangulacion / asa cerrada / peritonitis / hernia estrangulada / cancer obstructivo con perforacion**: **pabellon urgente**, ATB amplio (ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**).
 - Sepsis: bundle Surviving Sepsis ([[#P40 Sepsis y shock septico|P40]]).
 - **Hospitalizar siempre**.
 
@@ -409,25 +627,38 @@ Hemograma, PCR, funcion renal, ELP (hipoK por vomitos), gases (alcalosis metabol
 Mujer con nodulo palpable o eco/mamografia con BIRADS sospechoso. La conducta depende de **edad, BIRADS y biopsia**. GES cancer de mama.
 
 ### Como llega el paciente
-Hallazgo en autoexamen, screening (mamografia) o en eco. Puede ser indolora, dura, irregular, fija; o blanda, regular, movil (fibroadenoma).
+- Hallazgo en autoexamen, screening (mamografia) o en eco. Puede ser indolora, dura, irregular, fija; o blanda, regular, movil (fibroadenoma).
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Edad, menarquia, paridad, lactancia, menopausia | Riesgo |
-| TRH, ACO, BRCA, cancer mama/ovario familiar | Riesgo |
-| Mamografia/eco previas | Cambios |
-| Biopsias previas, cirugias mamarias | Antecedentes |
-| RT toracica | Riesgo |
+- **Edad, menarquia, paridad, lactancia, menopausia**: Riesgo
+- **TRH, ACO, BRCA, cancer mama/ovario familiar**: Riesgo
+- **Mamografia/eco previas**: Cambios
+- **Biopsias previas, cirugias mamarias**: Antecedentes
+- **RT toracica**: Riesgo
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, crecimiento, dolor (raro en cancer), descarga (sanguinolenta, unilateral, espontanea = sospechosa), cambios en piel (retraccion, eritema, "piel de naranja"), pezon (retraccion, descamacion = Paget).
+- Tiempo
+- Crecimiento
+- Dolor (raro en cancer)
+- Descarga (sanguinolenta, unilateral, espontanea = sospechosa)
+- Cambios en piel (retraccion, eritema, "piel de naranja")
+- Pezon (retraccion, descamacion = Paget).
 
 ### Examen fisico dirigido
-Inspeccion en posicion sentada y acostada, manos en jarra, brazos arriba: asimetrias, retraccion, piel naranja, ulceras. Palpacion en cuadrantes con tres dedos en circulos, axila y supraclavicular. Definir tamaño, consistencia, movilidad, bordes, fijacion a piel/musculo. Examinar contralateral.
+- Inspeccion en posicion sentada y acostada
+- Manos en jarra
+- Brazos arriba: asimetrias
+- Retraccion
+- Piel naranja
+- Ulceras. Palpacion en cuadrantes con tres dedos en circulos
+- Axila y supraclavicular. Definir tamaño
+- Consistencia
+- Movilidad
+- Bordes
+- Fijacion a piel/musculo. Examinar contralateral.
 
 ### Sintesis oral para decir en comision
-> "Mujer de X con nodulo de Y cm en cuadrante Z, [duro/blando, movil/fijo]. Voy a pedir mamografia + eco para BIRADS y biopsia core si BIRADS 4-5. Si confirma cancer, etapificar con TAC TAP + RNM pelvis si recto/mama y derivar por GES."
+> "Mujer de X con nodulo de Y cm en cuadrante Z, [duro/blando, movil/fijo]. Voy a pedir mamografia + eco para BIRADS y biopsia core si BIRADS 4-5. Si confirma cancer, pido receptores RH/HER2/Ki67, etapifico segun etapa (TAC TAP/cintigrafia osea si corresponde, RNM mama si indicacion) y derivo por GES."
 
 ### Diferenciales priorizados
 1. [[#P30 Cancer de mama y nodulo mamario|Cancer de mama]] (BIRADS 4-5).
@@ -439,7 +670,8 @@ Inspeccion en posicion sentada y acostada, manos en jarra, brazos arriba: asimet
 7. Tumor phyllodes.
 
 ### Laboratorio inicial y que busco
-No relevante para el diagnostico inmediato; preqx si va a cirugia.
+- No relevante para el diagnostico inmediato
+- Preqx si va a cirugia.
 
 ### Imagenes / procedimientos y en que orden
 - **Mamografia** + **eco mamaria** = BIRADS.
@@ -468,21 +700,28 @@ No relevante para el diagnostico inmediato; preqx si va a cirugia.
 Mujer 30-50a con dolor en HCD postprandial recurrente, sin fiebre = **colelitiasis sintomatica / colico biliar**. GES 35-49 sintomatica obliga a colecistectomia electiva.
 
 ### Como llega el paciente
-Dolor 30 min-4 h post comida grasa, irradiado a dorso/escapula derecha, nauseas, vomitos. Sin fiebre ni Murphy si no hay colecistitis.
+- Dolor 30 min-4 h post comida grasa, irradiado a dorso/escapula derecha, nauseas, vomitos. Sin fiebre ni Murphy si no hay colecistitis.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Edad 35-49, mujer, multipara, obesa | "5F" colelitiasis |
-| Eco previa con calculos | Diagnostico |
-| Episodios previos | Cronicidad |
-| DM, anemia hemolitica | Complicaciones biliares |
+- **Edad 35-49, mujer, multipara, obesa**: "5F" colelitiasis
+- **Eco previa con calculos**: Diagnostico
+- **Episodios previos**: Cronicidad
+- **DM, anemia hemolitica**: Complicaciones biliares
 
 ### Anamnesis proxima — agotar el motivo
-Caracter, duracion (>6 h sospecha colecistitis), fiebre, ictericia, coluria, acolia (descartar coledocolitiasis/colangitis), nauseas, vomitos.
+- Caracter
+- Duracion (>6 h sospecha colecistitis)
+- Fiebre
+- Ictericia
+- Coluria
+- Acolia (descartar coledocolitiasis/colangitis)
+- Nauseas
+- Vomitos.
 
 ### Examen fisico dirigido
-HCD doloroso a la palpacion, **Murphy negativo en colico**; positivo en colecistitis. No fiebre. Buscar ictericia (descartar M09).
+- HCD doloroso a la palpacion
+- **Murphy negativo en colico**
+- Positivo en colecistitis. No fiebre. Buscar ictericia (descartar M09).
 
 ### Sintesis oral para decir en comision
 > "Mujer 40 con dolor HCD postprandial recurrente, eco con calculos, sin fiebre ni ictericia: colelitiasis sintomatica. Diferenciales: colecistitis, coledocolitiasis, ulcera, IAM inferior. Pedire eco + perfil hepatico, indicare colecistectomia laparoscopica electiva por GES."
@@ -496,7 +735,12 @@ HCD doloroso a la palpacion, **Murphy negativo en colico**; positivo en colecist
 6. Pancreatitis aguda.
 
 ### Laboratorio inicial y que busco
-Hemograma, PCR, perfil hepatico (BT/FA/GGT/ALT/AST), lipasa, OC, beta-hCG.
+- Hemograma
+- PCR
+- Perfil hepatico (BT/FA/GGT/ALT/AST)
+- Lipasa
+- OC
+- Beta-hCG.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco abdominal**: gold standard. Calculos, pared, liquido perivesicular, dilatacion via biliar.
@@ -506,7 +750,7 @@ Hemograma, PCR, perfil hepatico (BT/FA/GGT/ALT/AST), lipasa, OC, beta-hCG.
 ### Manejo inicial por estabilidad
 - **Colico biliar simple**: analgesia (ketoprofeno 100 mg EV o metamizol 1-2 g EV; opioide si no responde), antiemetico, observacion 4-6 h, alta con dieta hipograsa y derivacion a cirugia electiva.
 - **Hospitalizar** si dolor refractario, deshidratacion, sospecha de complicacion.
-- **GES 9 (35-49 a sintomatica)**: colecistectomia laparoscopica garantizada.
+- **GES 26 (35-49 a sintomatica)**: confirmacion diagnostica ≤30 d y colecistectomia ≤90 d desde confirmacion.
 - Si embarazada: colecistectomia preferible en 2T; si no, manejo medico hasta postparto.
 
 ### Links a patologias
@@ -523,21 +767,24 @@ Hemograma, PCR, perfil hepatico (BT/FA/GGT/ALT/AST), lipasa, OC, beta-hCG.
 Tres patrones: **dolor subito + masa azul** (hemorroide trombosada), **dolor cortante con la defecacion + sangre** (fisura anal), **dolor + fiebre + masa fluctuante** (absceso perianal). Fournier es el "no perderlo".
 
 ### Como llega el paciente
-Dolor anal severo, paciente que no se sienta, eventual sangrado, secrecion purulenta o fiebre.
+- Dolor anal severo, paciente que no se sienta, eventual sangrado, secrecion purulenta o fiebre.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Constipacion, esfuerzo defecatorio, embarazo | Hemorroides, fisura |
-| DM, IS, alcohol, qx anal | Absceso, Fournier |
-| HSH, ITS | Fistula, abscesos atipicos |
-| EII (Crohn) | Fistulas complejas |
+- **Constipacion, esfuerzo defecatorio, embarazo**: Hemorroides, fisura
+- **DM, IS, alcohol, qx anal**: Absceso, Fournier
+- **HSH, ITS**: Fistula, abscesos atipicos
+- **EII (Crohn)**: Fistulas complejas
 
 ### Anamnesis proxima — agotar el motivo
-Inicio (subito = trombosis), relacion con defecacion (fisura), fiebre/calofrios (absceso), secrecion purulenta (fistula), dolor desproporcionado/crepito/necrosis perineal (Fournier), incontinencia.
+- Inicio (subito = trombosis)
+- Relacion con defecacion (fisura)
+- Fiebre/calofrios (absceso)
+- Secrecion purulenta (fistula)
+- Dolor desproporcionado/crepito/necrosis perineal (Fournier)
+- Incontinencia.
 
 ### Examen fisico dirigido
-**Inspeccion** en posicion lateral o genupectoral: nodulo violaceo (trombosada), grieta a las 6/12 h en linea media (fisura), masa fluctuante con eritema (absceso), necrosis/crepito perineal (Fournier). **TR** si tolera (en fisura aguda evitar). Plicoma centinela en fisura cronica.
+- **Inspeccion** en posicion lateral o genupectoral: nodulo violaceo (trombosada), grieta a las 6/12 h en linea media (fisura), masa fluctuante con eritema (absceso), necrosis/crepito perineal (Fournier). **TR** si tolera (en fisura aguda evitar). Plicoma centinela en fisura cronica.
 
 ### Sintesis oral para decir en comision
 > "Paciente con dolor anal de X, con [masa azul / sangre con defecacion / masa fluctuante con fiebre]: [hemorroide trombosada / fisura anal / absceso perianal]. Si fiebre + dolor desproporcionado y crepito en perine, sospecho Fournier y voy a pabellon urgente."
@@ -550,7 +797,11 @@ Inicio (subito = trombosis), relacion con defecacion (fisura), fiebre/calofrios 
 5. Tumor anal (raro como dolor agudo).
 
 ### Laboratorio inicial y que busco
-Solo si fiebre/sepsis o pre-pabellon: hemograma, PCR, glicemia, funcion renal, INR.
+- Solo si fiebre/sepsis o pre-pabellon: hemograma
+- PCR
+- Glicemia
+- Funcion renal
+- INR.
 
 ### Imagenes / procedimientos y en que orden
 - **Clinico**. TAC pelvis si absceso profundo/Fournier o duda anatomica.
@@ -561,7 +812,7 @@ Solo si fiebre/sepsis o pre-pabellon: hemograma, PCR, glicemia, funcion renal, I
 - **Fisura anal aguda**: dieta rica en fibra, abundante agua, banos de asiento tibios 10 min 3-4/dia, laxantes osmoticos (lactulosa), **pomada de nitroglicerina 0,2-0,4%** o diltiazem 2% topico, analgesia.
 - **Fisura cronica/refractaria**: derivar a coloproctologia para esfinterotomia lateral.
 - **Absceso perianal**: **drenaje quirurgico** (con o sin anestesia local); ATB solo si celulitis extensa, IS o sepsis.
-- **Fournier**: ABCDE, **pabellon urgente** + ATB amplio (pip-tazo 4,5 g + clinda 600 mg + vanco 15 mg/kg), reanimacion, UCI.
+- **Fournier**: ABCDE, **pabellon urgente** + ATB amplio (pip-tazo **4,5 g EV c/6-8 h** + clindamicina **600-900 mg EV c/8 h** + vancomicina **15-20 mg/kg EV c/8-12 h**), reanimacion, UCI.
 
 ### Links a patologias
 [[#P22 Hemorroides y hemorroide trombosada|hemorroides]] · [[#P23 Fisura anal|fisura]] · [[#P24 Absceso perianal y fistula|absceso/fistula]] · [[#P38 Fasceitis necrotizante y Fournier|Fournier]].
@@ -577,22 +828,34 @@ Solo si fiebre/sepsis o pre-pabellon: hemograma, PCR, glicemia, funcion renal, I
 Dolor en FID = **apendicitis aguda** hasta probar lo contrario, especialmente si migratorio. Diferenciales gineco-urologicos son obligatorios en mujer.
 
 ### Como llega el paciente
-Dolor periumbilical que migra a FID en horas, anorexia, nauseas, fiebre baja. Mujer fertil: pensar tambien en ginecologico.
+- Dolor periumbilical que migra a FID en horas, anorexia, nauseas, fiebre baja. Mujer fertil: pensar tambien en ginecologico.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Edad, sexo, FUR | Embarazada cambia imagen |
-| Apendicectomia previa | Excluye |
-| EII, Meckel | Diferenciales |
-| Litiasis renal | Colico renal |
-| Antecedentes ginecologicos (PIP, DIU, ectopico previo) | Diferencial |
+- **Edad, sexo, FUR**: Embarazada cambia imagen
+- **Apendicectomia previa**: Excluye
+- **EII, Meckel**: Diferenciales
+- **Litiasis renal**: Colico renal
+- **Antecedentes ginecologicos (PIP, DIU, ectopico previo)**: Diferencial
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, migracion, intensidad, fiebre, vomitos (post dolor en apendicitis), anorexia, sintomas urinarios, flujo, sangrado vaginal, ultima regla, pareja sexual.
+- Tiempo
+- Migracion
+- Intensidad
+- Fiebre
+- Vomitos (post dolor en apendicitis)
+- Anorexia
+- Sintomas urinarios
+- Flujo
+- Sangrado vaginal
+- Ultima regla
+- Pareja sexual.
 
 ### Examen fisico dirigido
-McBurney, Blumberg, Rovsing, psoas, obturador. TR (fondo de saco doloroso, masa). Tacto vaginal si corresponde. Puño percusion lumbar. Examen genital y testicular en hombre. Palpar hernias.
+- McBurney
+- Blumberg
+- Rovsing
+- Psoas
+- Obturador. TR (fondo de saco doloroso, masa). Tacto vaginal si corresponde. Puño percusion lumbar. Examen genital y testicular en hombre. Palpar hernias.
 
 ### Sintesis oral para decir en comision
 > "Paciente con dolor periumbilical que migra a FID + fiebre + anorexia + signos peritoneales = apendicitis aguda. Diferenciales: ginecologicos (ectopico, PIP, torsion, quiste hemorragico), colico renal, adenitis mesenterica, Meckel, Crohn. Pedire eco/TAC y descartare embarazo con beta-hCG."
@@ -606,7 +869,11 @@ McBurney, Blumberg, Rovsing, psoas, obturador. TR (fondo de saco doloroso, masa)
 6. ITU/PNA.
 
 ### Laboratorio inicial y que busco
-Hemograma + PCR (leucocitosis con desviacion), beta-hCG, OC, urocultivo, perfil hepatico si embarazada.
+- Hemograma + PCR (leucocitosis con desviacion)
+- Beta-hCG
+- OC
+- Urocultivo
+- Perfil hepatico si embarazada.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco abdominal** primer escalon en mujer fertil/joven/embarazada.
@@ -614,8 +881,8 @@ Hemograma + PCR (leucocitosis con desviacion), beta-hCG, OC, urocultivo, perfil 
 - **RNM abdomen** en embarazada si eco no concluyente.
 
 ### Manejo inicial por estabilidad
-- **Apendicitis no complicada**: hospitalizar, regimen 0, fluidos, analgesia, **ATB perioperatoria** (cefazolina 2 g EV o ceftriaxona + metronidazol), **apendicectomia laparoscopica** (estandar).
-- **Apendicitis perforada/peritonitis**: ATB amplio (pip-tazo o ceftriaxona + metro), reanimacion, **pabellon urgente**.
+- **Apendicitis no complicada**: hospitalizar, regimen 0, fluidos, analgesia, **ATB perioperatoria** (cefazolina **2 g EV preincision** o ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h**), **apendicectomia laparoscopica** (estandar).
+- **Apendicitis perforada/peritonitis**: ATB amplio (pip-tazo **4,5 g EV c/6-8 h** o ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h**), reanimacion, **pabellon urgente**.
 - **Plastron apendicular**: ATB y manejo conservador, apendicectomia diferida 6-8 semanas.
 - **Embarazada**: misma logica, derivar de inmediato.
 
@@ -633,21 +900,25 @@ Hemograma + PCR (leucocitosis con desviacion), beta-hCG, OC, urocultivo, perfil 
 Hernia inguinal/femoral. Definir **reducible / atascada / estrangulada**, lado, tipo (directa/indirecta/femoral) y comorbilidad. Femoral en mujer = ojo: alto riesgo estrangulacion.
 
 ### Como llega el paciente
-Aumento de volumen inguinal con esfuerzo o de pie, que reduce al recostarse. Si no reduce y duele: atascada. Si dolor + signos sistemicos: estrangulada.
+- Aumento de volumen inguinal con esfuerzo o de pie, que reduce al recostarse. Si no reduce y duele: atascada. Si dolor + signos sistemicos: estrangulada.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Esfuerzo, tos cronica, EPOC, HBP/constipacion | Aumento presion abdominal |
-| Cirugia inguinal previa | Recurrencia |
-| Ascitis | Hernia umbilical/inguinal complicada |
-| Embarazo, multipara | Hernia femoral |
+- **Esfuerzo, tos cronica, EPOC, HBP/constipacion**: Aumento presion abdominal
+- **Cirugia inguinal previa**: Recurrencia
+- **Ascitis**: Hernia umbilical/inguinal complicada
+- **Embarazo, multipara**: Hernia femoral
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, dolor, reduce o no, vomitos, distension, transito, fiebre.
+- Tiempo
+- Dolor
+- Reduce o no
+- Vomitos
+- Distension
+- Transito
+- Fiebre.
 
 ### Examen fisico dirigido
-**De pie y acostado**, con Valsalva. Localizar relacion con tuberculo pubiano: medial-superior = inguinal directa; lateral-superior = inguinal indirecta; medial-inferior = femoral. Reductibilidad, dolor, signos isquemicos. Testiculo y bolsa.
+- **De pie y acostado**, con Valsalva. Localizar relacion con tuberculo pubiano: medial-superior = inguinal directa; lateral-superior = inguinal indirecta; medial-inferior = femoral. Reductibilidad, dolor, signos isquemicos. Testiculo y bolsa.
 
 ### Sintesis oral para decir en comision
 > "Paciente con masa inguinal reducible, sin signos de complicacion: hernia inguinal [directa/indirecta]. Indico cirugia electiva con malla. Si fuera atascada/estrangulada o femoral, derivacion urgente."
@@ -661,7 +932,7 @@ Tiempo, dolor, reduce o no, vomitos, distension, transito, fiebre.
 6. Aneurisma femoral.
 
 ### Laboratorio inicial y que busco
-Solo preqx (hemograma, INR/TTPK, glicemia, funcion renal, ECG segun edad/comorbilidad).
+- Solo preqx (hemograma, INR/TTPK, glicemia, funcion renal, ECG segun edad/comorbilidad).
 
 ### Imagenes / procedimientos y en que orden
 - Diagnostico clinico. **Eco** si duda. TAC si masa atipica o complicacion.
@@ -669,7 +940,7 @@ Solo preqx (hemograma, INR/TTPK, glicemia, funcion renal, ECG segun edad/comorbi
 ### Manejo inicial por estabilidad
 - **Reducible**: cirugia electiva con malla (Lichtenstein, TEP/TAPP). Profilaxis con cefazolina 2 g EV preincision.
 - **Atascada**: intentar reduccion suave; si no reduce o duele intensamente, cirugia urgente. NO reducir si signos de estrangulacion.
-- **Estrangulada**: pabellon, ATB amplio, reseccion intestinal si necrosis.
+- **Estrangulada**: pabellon, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**, reseccion intestinal si necrosis.
 - Postop: vigilar hematoma, seroma, infeccion, RAO, dolor cronico, atrofia testicular, recurrencia.
 
 ### Links a patologias
@@ -686,23 +957,32 @@ Solo preqx (hemograma, INR/TTPK, glicemia, funcion renal, ECG segun edad/comorbi
 Ictericia con coluria/acolia + perfil colestasico = **ictericia obstructiva**. Causa benigna (coledocolitiasis) vs maligna (tumor periampular, Klatskin, vesicula, pancreas).
 
 ### Como llega el paciente
-Ictericia subita o progresiva, prurito, coluria, acolia, perdida de peso (sospecha tumor), fiebre (colangitis), dolor (litiasis).
+- Ictericia subita o progresiva, prurito, coluria, acolia, perdida de peso (sospecha tumor), fiebre (colangitis), dolor (litiasis).
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Edad, sexo | Tumores en mayores |
-| Litiasis biliar | Coledocolitiasis |
-| Baja de peso, anorexia, DM nueva | Cancer pancreas |
-| OH, hepatitis | Hepatica |
-| Hemoliticas, Gilbert | Prehepatica/no obstructiva |
-| Cirugia biliar, ERCP previo | Estenosis |
+- **Edad, sexo**: Tumores en mayores
+- **Litiasis biliar**: Coledocolitiasis
+- **Baja de peso, anorexia, DM nueva**: Cancer pancreas
+- **OH, hepatitis**: Hepatica
+- **Hemoliticas, Gilbert**: Prehepatica/no obstructiva
+- **Cirugia biliar, ERCP previo**: Estenosis
 
 ### Anamnesis proxima — agotar el motivo
-Inicio, dolor, fiebre, prurito, color de orina/deposiciones, baja de peso, masa palpable, sintomas digestivos.
+- Inicio
+- Dolor
+- Fiebre
+- Prurito
+- Color de orina/deposiciones
+- Baja de peso
+- Masa palpable
+- Sintomas digestivos.
 
 ### Examen fisico dirigido
-Ictericia (escleral, mucosas, piel), excoriaciones por prurito, signos de DHC (telangectasias, eritema palmar, ascitis, ginecomastia). **Vesicula palpable + ictericia indolora = signo de Courvoisier** (sospecha tumor periampular). Hepatomegalia, masa epigastrica, ganglio supraclavicular izq (Virchow).
+- Ictericia (escleral, mucosas, piel)
+- Excoriaciones por prurito
+- Signos de DHC (telangectasias, eritema palmar, ascitis, ginecomastia). **Vesicula palpable + ictericia indolora = signo de Courvoisier** (sospecha tumor periampular). Hepatomegalia
+- Masa epigastrica
+- Ganglio supraclavicular izq (Virchow).
 
 ### Sintesis oral para decir en comision
 > "Paciente con ictericia + coluria/acolia + perfil colestasico = obstruccion biliar. Diferenciales: coledocolitiasis (con dolor o fiebre), tumor periampular/cancer pancreatico/Klatskin/cancer vesicula (sin dolor + Courvoisier+). Pedire eco para ver via biliar y luego colangioRM o TAC trifasico de pancreas segun sospecha."
@@ -716,7 +996,17 @@ Ictericia (escleral, mucosas, piel), excoriaciones por prurito, signos de DHC (t
 6. Anemia hemolitica (no obstructiva, BT indirecta).
 
 ### Laboratorio inicial y que busco
-BT total y conjugada, FA, GGT, ALT/AST, INR/TTPK, hemograma, PCR, lipasa, glicemia, CA 19-9 si sospecha pancreas, AFP/CEA segun contexto.
+- BT total y conjugada
+- FA
+- GGT
+- ALT/AST
+- INR/TTPK
+- Hemograma
+- PCR
+- Lipasa
+- Glicemia
+- CA 19-9 si sospecha pancreas
+- AFP/CEA segun contexto.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco abdominal**: dilatacion via biliar, calculos, masa.
@@ -727,7 +1017,7 @@ BT total y conjugada, FA, GGT, ALT/AST, INR/TTPK, hemograma, PCR, lipasa, glicem
 
 ### Manejo inicial por estabilidad
 - **Coledocolitiasis sin colangitis**: hospitalizar, ATB profilactico solo si procedimiento, **ERCP + esfinterotomia + extraccion de calculo** y luego colecistectomia laparoscopica diferida.
-- **Colangitis**: ATB precoz (ceftriaxona 2 g + metronidazol o pip-tazo), reanimacion; si sepsis severa = drenaje biliar urgente (ERCP) en <24 h; UCI si Tokyo III.
+- **Colangitis**: ATB precoz (ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**), reanimacion; si sepsis severa = drenaje biliar urgente (ERCP) en <24 h; UCI si Tokyo III.
 - **Tumor**: derivar para etapificacion y comite oncologico; drenaje biliar paliativo (stent ERCP) si no resecable.
 - Manejo del prurito: colestiramina, antihistaminicos.
 
@@ -745,22 +1035,29 @@ BT total y conjugada, FA, GGT, ALT/AST, INR/TTPK, hemograma, PCR, lipasa, glicem
 Disfagia logica (solidos primero, luego liquidos) = **organica/cancer**; ilogica (paradojica, solidos y liquidos desde inicio) = **motora/acalasia**. EDA + biopsia salvo sospecha Zenker (esofagograma primero).
 
 ### Como llega el paciente
-Dificultad para tragar, dolor retroesternal, regurgitacion, baja de peso, halitosis. Edad y patron logico/ilogico orientan.
+- Dificultad para tragar, dolor retroesternal, regurgitacion, baja de peso, halitosis. Edad y patron logico/ilogico orientan.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Edad >50, OH, tabaco | Cancer escamoso |
-| Reflujo cronico, Barrett | Adenocarcinoma |
-| Esclerodermia, Chagas | Motoras |
-| Caquexia | Cancer |
-| Globo cervical, halitosis, regurgitacion comida no digerida | Zenker |
+- **Edad >50, OH, tabaco**: Cancer escamoso
+- **Reflujo cronico, Barrett**: Adenocarcinoma
+- **Esclerodermia, Chagas**: Motoras
+- **Caquexia**: Cancer
+- **Globo cervical, halitosis, regurgitacion comida no digerida**: Zenker
 
 ### Anamnesis proxima — agotar el motivo
-Logica vs ilogica, alta vs baja, progresiva vs episodica, baja de peso, regurgitacion, dolor toracico.
+- Logica vs ilogica
+- Alta vs baja
+- Progresiva vs episodica
+- Baja de peso
+- Regurgitacion
+- Dolor toracico.
 
 ### Examen fisico dirigido
-Estado nutricional, masa cervical, abdomen (Virchow, Krukenberg en mujer), boca, ganglios.
+- Estado nutricional
+- Masa cervical
+- Abdomen (Virchow, Krukenberg en mujer)
+- Boca
+- Ganglios.
 
 ### Sintesis oral para decir en comision
 > "Paciente con disfagia logica progresiva + baja de peso = cancer de esofago hasta probar lo contrario. Pedire EDA + biopsia. Si sospecha Zenker (regurgitacion, halitosis), pido **esofagograma con bario primero** para no perforar."
@@ -774,7 +1071,10 @@ Estado nutricional, masa cervical, abdomen (Virchow, Krukenberg en mujer), boca,
 6. Compresion extrinseca (mediastinal, masa cervical, bocio retroesternal).
 
 ### Laboratorio inicial y que busco
-Hemograma (anemia), albumina (nutricion), perfil hepatico, etapificacion segun confirmacion.
+- Hemograma (anemia)
+- Albumina (nutricion)
+- Perfil hepatico
+- Etapificacion segun confirmacion.
 
 ### Imagenes / procedimientos y en que orden
 - **EDA + biopsia**: gold standard para masa.
@@ -802,23 +1102,29 @@ Hemograma (anemia), albumina (nutricion), perfil hepatico, etapificacion segun c
 Diferenciar **tiroideo** (TSH, eco con TIRADS, PAF/Bethesda) de **no tiroideo** (linfoma, metastasis, congenito, infeccioso). En adulto >40 con masa solida persistente: cancer hasta probar lo contrario.
 
 ### Como llega el paciente
-Aumento de volumen cervical, indoloro o doloroso, sintomas compresivos (disfagia, disfonia, disnea), B (fiebre, sudoracion, baja peso), o hallazgo incidental.
+- Aumento de volumen cervical, indoloro o doloroso, sintomas compresivos (disfagia, disfonia, disnea), B (fiebre, sudoracion, baja peso), o hallazgo incidental.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Edad, sexo | Tipo histologico |
-| RT cervical en infancia | Cancer tiroides |
-| Cancer familiar (MEN, MTC) | Sindromes |
-| Tabaco, OH, VPH | Carcinoma escamoso ORL |
-| Sintomas B | Linfoma |
-| Viajes, contactos | TBC ganglionar |
+- **Edad, sexo**: Tipo histologico
+- **RT cervical en infancia**: Cancer tiroides
+- **Cancer familiar (MEN, MTC)**: Sindromes
+- **Tabaco, OH, VPH**: Carcinoma escamoso ORL
+- **Sintomas B**: Linfoma
+- **Viajes, contactos**: TBC ganglionar
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, crecimiento, dolor, sintomas compresivos, fiebre, hipo-/hipertiroidismo, lesiones bucales, sudores nocturnos, baja peso.
+- Tiempo
+- Crecimiento
+- Dolor
+- Sintomas compresivos
+- Fiebre
+- Hipo-/hipertiroidismo
+- Lesiones bucales
+- Sudores nocturnos
+- Baja peso.
 
 ### Examen fisico dirigido
-**Abrir boca y faringe**: 4D (dientes, dorso lengua, encias, faringe). Inspeccion y palpacion en regiones anatomicas: parotideas, submandibulares, cervicales (anterior, lateral, posterior), supraclaviculares. Tiroides (movil con deglucion, simetria, nodulos). Adenopatias bilaterales o supraclavicular = bandera roja.
+- **Abrir boca y faringe**: 4D (dientes, dorso lengua, encias, faringe). Inspeccion y palpacion en regiones anatomicas: parotideas, submandibulares, cervicales (anterior, lateral, posterior), supraclaviculares. Tiroides (movil con deglucion, simetria, nodulos). Adenopatias bilaterales o supraclavicular = bandera roja.
 
 ### Sintesis oral para decir en comision
 > "Paciente con masa cervical anterior central, movil con la deglucion: pensar tiroideo. Pedire TSH + eco con TIRADS y PAF si TIRADS 4-5. Si masa lateral, fija, indolora >2 cm en >40 y antecedente de tabaco/OH = cancer ORL primario hasta probar lo contrario; pedire TAC cuello + nasofibrolaringoscopia."
@@ -833,7 +1139,12 @@ Tiempo, crecimiento, dolor, sintomas compresivos, fiebre, hipo-/hipertiroidismo,
 7. Tumor de glandulas salivales.
 
 ### Laboratorio inicial y que busco
-TSH, T4 libre, calcitonina si MTC sospechoso, hemograma, LDH (linfoma), serologias segun sospecha.
+- TSH
+- T4 libre
+- Calcitonina si MTC sospechoso
+- Hemograma
+- LDH (linfoma)
+- Serologias segun sospecha.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco cervical-tiroidea con TIRADS** + PAF si nodulo TIRADS 4-5 o >1 cm con FR.
@@ -860,19 +1171,25 @@ TSH, T4 libre, calcitonina si MTC sospechoso, hemograma, LDH (linfoma), serologi
 Colecistitis aguda. Diagnostico Tokyo (clinica + lab + imagen). **Colecistectomia laparoscopica temprana (<72 h ideal, hasta 7-10 d)**; drenaje (colecistostomia) si alto riesgo qx.
 
 ### Como llega el paciente
-Dolor HCD continuo >6 h, fiebre, nauseas, vomitos, Murphy positivo. Posible irradiacion a dorso/escapula derecha.
+- Dolor HCD continuo >6 h, fiebre, nauseas, vomitos, Murphy positivo. Posible irradiacion a dorso/escapula derecha.
 
 ### Anamnesis remota dirigida
-Igual que [[#M05 Dolor HCD postprandial|M05]] + comorbilidades, riesgo qx, IS.
+- Igual que [[#M05 Dolor HCD postprandial|M05]] + comorbilidades
+- Riesgo qx
+- IS.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, intensidad, fiebre, ictericia (ojo coledocolitiasis o sindrome de Mirizzi), vomitos.
+- Tiempo
+- Intensidad
+- Fiebre
+- Ictericia (ojo coledocolitiasis o sindrome de Mirizzi)
+- Vomitos.
 
 ### Examen fisico dirigido
-**Murphy**: detencion inspiratoria al palpar HCD bajo el reborde costal. Signos de sepsis. Ictericia si Mirizzi/coledocolitiasis. Defensa local.
+- **Murphy**: detencion inspiratoria al palpar HCD bajo el reborde costal. Signos de sepsis. Ictericia si Mirizzi/coledocolitiasis. Defensa local.
 
 ### Sintesis oral para decir en comision
-> "Paciente con dolor HCD + fiebre + Murphy + leucocitosis + eco con vesicula >4 mm, doble pared, liquido = colecistitis aguda Tokyo II. Hospitalizo, regimen 0, fluidos, ATB (ceftriaxona + metro o pip-tazo), analgesia, **colecistectomia laparoscopica temprana**."
+> "Paciente con dolor HCD + fiebre + Murphy + leucocitosis + eco con vesicula >4 mm, doble pared, liquido = colecistitis aguda Tokyo II. Hospitalizo, regimen 0, fluidos, ATB (ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h o pip-tazo 4,5 g EV c/6-8 h), analgesia, **colecistectomia laparoscopica temprana**."
 
 ### Diferenciales priorizados
 1. [[#P11 Colecistitis aguda|Colecistitis aguda]].
@@ -884,7 +1201,12 @@ Tiempo, intensidad, fiebre, ictericia (ojo coledocolitiasis o sindrome de Mirizz
 7. IAM inferior.
 
 ### Laboratorio inicial y que busco
-Hemograma, PCR, perfil hepatico (puede tener ALT/AST levemente alteradas), lipasa, electrolitos, INR.
+- Hemograma
+- PCR
+- Perfil hepatico (puede tener ALT/AST levemente alteradas)
+- Lipasa
+- Electrolitos
+- INR.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco abdominal**: pared >4 mm, liquido perivesicular, calculo enclavado, Murphy ecografico.
@@ -892,8 +1214,8 @@ Hemograma, PCR, perfil hepatico (puede tener ALT/AST levemente alteradas), lipas
 - **Cintigrama HIDA** si eco no concluyente (raro local).
 
 ### Manejo inicial por estabilidad
-- **Tokyo I-II estable**: hospitalizar, regimen 0, fluidos, ATB EV, analgesia, **colecistectomia laparoscopica temprana** (<72 h ideal).
-- **Tokyo III (sepsis/shock)**: reanimacion, ATB amplio, **colecistostomia percutanea** o cirugia urgente segun riesgo.
+- **Tokyo I-II estable**: hospitalizar, regimen 0, fluidos, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h**, analgesia, **colecistectomia laparoscopica temprana** (<72 h ideal).
+- **Tokyo III (sepsis/shock)**: reanimacion, pip-tazo **4,5 g EV c/6-8 h** ± vancomicina **15-20 mg/kg EV c/8-12 h** si nosocomial/SARM, **colecistostomia percutanea** o cirugia urgente segun riesgo.
 - Alto riesgo qx: colecistostomia + manejo medico, cirugia diferida.
 
 ### Links a patologias
@@ -909,19 +1231,33 @@ Hemograma, PCR, perfil hepatico (puede tener ALT/AST levemente alteradas), lipas
 **Colangitis aguda**, criterios de Tokyo. Charcot (dolor HCD + fiebre + ictericia) o Reynolds (+ shock + alteracion conciencia). Sepsis biliar = drenaje urgente.
 
 ### Como llega el paciente
-Adulto mayor con ictericia, fiebre alta, calofrios, dolor HCD, hipotension, confusion.
+- Adulto mayor con ictericia, fiebre alta, calofrios, dolor HCD, hipotension, confusion.
 
 ### Anamnesis remota dirigida
-Litiasis biliar, ERCP/cirugia biliar previa, stents, tumor periampular, IS.
+- Litiasis biliar
+- ERCP/cirugia biliar previa
+- Stents
+- Tumor periampular
+- IS.
 
 ### Anamnesis proxima — agotar el motivo
-Charcot/Reynolds, deposiciones acolicas, coluria, baja de peso, dolor.
+- Charcot/Reynolds
+- Deposiciones acolicas
+- Coluria
+- Baja de peso
+- Dolor.
 
 ### Examen fisico dirigido
-Sepsis: fiebre o hipotermia, taquicardia, hipotension, llenado capilar lento, mottling, alteracion conciencia. Ictericia, Murphy.
+- Sepsis: fiebre o hipotermia
+- Taquicardia
+- Hipotension
+- Llenado capilar lento
+- Mottling
+- Alteracion conciencia. Ictericia
+- Murphy.
 
 ### Sintesis oral para decir en comision
-> "Paciente con ictericia + fiebre + dolor HCD + hipotension + alteracion conciencia = colangitis Tokyo III (Reynolds). Reanimacion, ATB amplio precoz, hemocultivos, **drenaje biliar urgente por ERCP** y UCI."
+> "Paciente con ictericia + fiebre + dolor HCD + hipotension + alteracion conciencia = colangitis Tokyo III (Reynolds). Reanimacion, pip-tazo 4,5 g EV c/6-8 h o ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h, hemocultivos, **drenaje biliar urgente por ERCP** y UCI."
 
 ### Diferenciales priorizados
 1. [[#P13 Colangitis aguda|Colangitis aguda]].
@@ -931,7 +1267,15 @@ Sepsis: fiebre o hipotermia, taquicardia, hipotension, llenado capilar lento, mo
 5. Sepsis de otro foco con disfuncion hepatica.
 
 ### Laboratorio inicial y que busco
-Hemograma, PCR, perfil hepatico, lipasa, INR, lactato, hemocultivos x 2 antes de ATB, gases, funcion renal.
+- Hemograma
+- PCR
+- Perfil hepatico
+- Lipasa
+- INR
+- Lactato
+- Hemocultivos x 2 antes de ATB
+- Gases
+- Funcion renal.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco**: dilatacion via biliar, calculo, masa.
@@ -940,9 +1284,9 @@ Hemograma, PCR, perfil hepatico, lipasa, INR, lactato, hemocultivos x 2 antes de
 - **ERCP** terapeutica.
 
 ### Manejo inicial por estabilidad
-- **Estable Tokyo I**: ATB EV, observacion, ERCP electiva 24-48 h.
+- **Estable Tokyo I**: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h**, observacion, ERCP electiva 24-48 h.
 - **Tokyo II**: igual + ERCP en <72 h.
-- **Tokyo III**: cristaloide 30 mL/kg, NA si PAM <65, ATB amplio (pip-tazo 4,5 g c/6-8 h ± vanco si nosocomial), **ERCP urgente <24 h** o drenaje percutaneo si no disponible, UCI.
+- **Tokyo III**: cristaloide 30 mL/kg, NA si PAM <65, ATB amplio (pip-tazo **4,5 g EV c/6-8 h** ± vancomicina **15-20 mg/kg EV c/8-12 h** si nosocomial/SARM), **ERCP urgente <24 h** o drenaje percutaneo si no disponible, UCI.
 - Colecistectomia diferida tras estabilizar.
 
 ### Links a patologias
@@ -958,16 +1302,33 @@ Hemograma, PCR, perfil hepatico, lipasa, INR, lactato, hemocultivos x 2 antes de
 **Pancreatitis aguda**: 2 de 3 (clinica, lipasa >3x, imagen). Etiologia biliar/OH/TG. Manejo = fluidos, analgesia, nutricion precoz; **no ATB profilactico** salvo necrosis infectada.
 
 ### Como llega el paciente
-Dolor epigastrico continuo intenso irradiado a dorso, vomitos, distension. Posible ictericia (biliar), antecedentes de OH o TG alto.
+- Dolor epigastrico continuo intenso irradiado a dorso, vomitos, distension. Posible ictericia (biliar), antecedentes de OH o TG alto.
 
 ### Anamnesis remota dirigida
-Litiasis biliar, OH, TG (>1000 mg/dL), farmacos (azatioprina, valproato, IECA, GLP1), CPRE reciente, trauma, hipercalcemia.
+- Litiasis biliar
+- OH
+- TG (>1000 mg/dL)
+- Farmacos (azatioprina, valproato, IECA, GLP1)
+- CPRE reciente
+- Trauma
+- Hipercalcemia.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, intensidad, posicion antialgica (genupectoral), vomitos, fiebre, ictericia, signos de shock.
+- Tiempo
+- Intensidad
+- Posicion antialgica (genupectoral)
+- Vomitos
+- Fiebre
+- Ictericia
+- Signos de shock.
 
 ### Examen fisico dirigido
-Distension, sensibilidad epigastrica, ileo, signos de Cullen (periumbilical) y Grey-Turner (flancos) en pancreatitis hemorragica grave. Buscar signos de DHC, ictericia, sepsis.
+- Distension
+- Sensibilidad epigastrica
+- Ileo
+- Signos de Cullen (periumbilical) y Grey-Turner (flancos) en pancreatitis hemorragica grave. Buscar signos de DHC
+- Ictericia
+- Sepsis.
 
 ### Sintesis oral para decir en comision
 > "Paciente con dolor epigastrico + lipasa >3x VN + TAC compatible = pancreatitis aguda. Etiologia mas probable [biliar/OH/TG]. Estratifico con BISAP/Marshall. Manejo: fluidos cristaloides agresivos primeras 24 h, analgesia, antiemetico, **nutricion enteral precoz** si tolera, sin ATB profilactico. Si biliar grave/colangitis = ERCP urgente; si TG = insulina + plasmaferesis si severa."
@@ -981,7 +1342,20 @@ Distension, sensibilidad epigastrica, ileo, signos de Cullen (periumbilical) y G
 6. Aneurisma aortico.
 
 ### Laboratorio inicial y que busco
-**Lipasa** (>3x VN), amilasa, hemograma, PCR (>150 a 48 h = grave), funcion renal, ELP, calcio, glicemia, perfil hepatico, TG, gases, lactato, LDH, BUN.
+- **Lipasa** (>3x VN)
+- Amilasa
+- Hemograma
+- PCR (>150 a 48 h = grave)
+- Funcion renal
+- ELP
+- Calcio
+- Glicemia
+- Perfil hepatico
+- TG
+- Gases
+- Lactato
+- LDH
+- BUN.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco abdominal**: descartar litiasis biliar siempre.
@@ -992,7 +1366,7 @@ Distension, sensibilidad epigastrica, ileo, signos de Cullen (periumbilical) y G
 - **Leve (Atlanta)**: hospitalizar, regimen 0 inicial, **fluidos cristaloides Ringer 5-10 mL/kg/h** ajustando, analgesia (metamizol/morfina titulada), antiemetico, **nutricion enteral en 24-48 h** apenas tolere; alta cuando tolera, sin dolor, sin SIRS.
 - **Moderada/grave**: monitoreo intensivo, fluidos titulados, analgesia, **nutricion enteral por SNY** si no tolera VO, vigilar disfuncion organica, UCI si Marshall ≥2.
 - **Biliar con colangitis o coledocolitiasis persistente**: ERCP en <24-72 h.
-- **Coleccion infectada/necrosis infectada**: drenaje percutaneo o endoscopico, ATB (carbapenem o pip-tazo), abordaje "step-up".
+- **Coleccion infectada/necrosis infectada**: drenaje percutaneo o endoscopico, ATB (meropenem **1 g EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**), abordaje "step-up".
 - **Pancreatitis biliar leve**: colecistectomia laparoscopica en la misma hospitalizacion.
 - **Hipertrigliceridemica**: insulina EV + plasmaferesis si grave.
 
@@ -1009,21 +1383,30 @@ Distension, sensibilidad epigastrica, ileo, signos de Cullen (periumbilical) y G
 Adulto >50 con cambio de habito intestinal, anemia ferropenica, baja peso, rectorragia o test FIT(+) = **cancer colorrectal hasta probar lo contrario**. Colonoscopia + biopsia.
 
 ### Como llega el paciente
-Cambio en frecuencia/forma, baja peso, astenia, sangrado oculto/macroscopico, dolor abdominal, masa palpable, obstruccion.
+- Cambio en frecuencia/forma, baja peso, astenia, sangrado oculto/macroscopico, dolor abdominal, masa palpable, obstruccion.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Edad >50, antecedente familiar CCR/Lynch/PAF | Riesgo |
-| EII, polipos previos | Riesgo |
-| RT pelviana | Riesgo |
-| Tabaco, dieta carne roja, obesidad | Riesgo |
+- **Edad >50, antecedente familiar CCR/Lynch/PAF**: Riesgo
+- **EII, polipos previos**: Riesgo
+- **RT pelviana**: Riesgo
+- **Tabaco, dieta carne roja, obesidad**: Riesgo
 
 ### Anamnesis proxima — agotar el motivo
-Tipo de cambio, sangre, mucosidad, tenesmo, dolor, baja peso, sintomas obstructivos.
+- Tipo de cambio
+- Sangre
+- Mucosidad
+- Tenesmo
+- Dolor
+- Baja peso
+- Sintomas obstructivos.
 
 ### Examen fisico dirigido
-Estado general, palidez, masa abdominal, hepatomegalia (metastasis), TR (masa rectal, sangre), ganglios.
+- Estado general
+- Palidez
+- Masa abdominal
+- Hepatomegalia (metastasis)
+- TR (masa rectal, sangre)
+- Ganglios.
 
 ### Sintesis oral para decir en comision
 > "Paciente >50 con cambio habito + anemia ferropenica = cancer colorrectal hasta probar lo contrario. Pedire colonoscopia + biopsia, CEA, TAC TAP. Si recto, RM pelvis. Etapifico TNM y derivo por GES."
@@ -1036,7 +1419,13 @@ Estado general, palidez, masa abdominal, hepatomegalia (metastasis), TR (masa re
 5. Hipotiroidismo, farmacos.
 
 ### Laboratorio inicial y que busco
-Hemograma, ferritina/saturacion, **CEA**, perfil hepatico, funcion renal, INR, FOBT/FIT.
+- Hemograma
+- Ferritina/saturacion
+- **CEA**
+- Perfil hepatico
+- Funcion renal
+- INR
+- FOBT/FIT.
 
 ### Imagenes / procedimientos y en que orden
 - **Colonoscopia + biopsia**: gold standard.
@@ -1063,16 +1452,37 @@ Hemograma, ferritina/saturacion, **CEA**, perfil hepatico, funcion renal, INR, F
 Sangrado por recto. Definir **estabilidad**, edad, red flags. <50: hemorroides/fisura mas comun. >50 o red flags: cancer hasta probar lo contrario. Si inestable: pensar HDA enmascarada.
 
 ### Como llega el paciente
-Sangre roja con/sobre las deposiciones (anal bajo), mezclada (colorrectal), oscura (transito alto). Hipotension si grave.
+- Sangre roja con/sobre las deposiciones (anal bajo), mezclada (colorrectal), oscura (transito alto). Hipotension si grave.
 
 ### Anamnesis remota dirigida
-Edad, FOBT/colonoscopia, AINE, anticoagulantes, EII, diverticulosis, RT, hemorroides, cancer familiar.
+- Edad
+- FOBT/colonoscopia
+- AINE
+- Anticoagulantes
+- EII
+- Diverticulosis
+- RT
+- Hemorroides
+- Cancer familiar.
 
 ### Anamnesis proxima — agotar el motivo
-Cantidad, frecuencia, color, mezcla con deposicion, dolor anal (fisura), tenesmo, masa, baja peso, melena, sintomas hemodinamicos.
+- Cantidad
+- Frecuencia
+- Color
+- Mezcla con deposicion
+- Dolor anal (fisura)
+- Tenesmo
+- Masa
+- Baja peso
+- Melena
+- Sintomas hemodinamicos.
 
 ### Examen fisico dirigido
-Vitales (taqui/hipotension = grave), TR (masa, sangre, hemorroides), inspeccion anal (fisura, hemorroide), abdomen, anoscopia.
+- Vitales (taqui/hipotension = grave)
+- TR (masa, sangre, hemorroides)
+- Inspeccion anal (fisura, hemorroide)
+- Abdomen
+- Anoscopia.
 
 ### Sintesis oral para decir en comision
 > "Paciente con rectorragia, estable, >50, con anemia: pensar cancer colorrectal y solicitar colonoscopia. Si inestable, transfundir, EDA primero para descartar HDA, luego colonoscopia/angioTAC."
@@ -1086,7 +1496,13 @@ Vitales (taqui/hipotension = grave), TR (masa, sangre, hemorroides), inspeccion 
 6. HDA masiva con transito rapido.
 
 ### Laboratorio inicial y que busco
-Hemograma, funcion renal, ELP, INR/TTPK, grupo y Rh, lactato si grave, BUN/creatinina (BUN alto orienta a HDA).
+- Hemograma
+- Funcion renal
+- ELP
+- INR/TTPK
+- Grupo y Rh
+- Lactato si grave
+- BUN/creatinina (BUN alto orienta a HDA).
 
 ### Imagenes / procedimientos y en que orden
 - **Colonoscopia** (preparada): diagnostica y terapeutica.
@@ -1112,21 +1528,32 @@ Hemograma, funcion renal, ELP, INR/TTPK, grupo y Rh, lactato si grave, BUN/creat
 Melena cronica + baja peso + EDA con lesion = **cancer gastrico**. Borrmann, biopsia, etapificacion, GES.
 
 ### Como llega el paciente
-Hombre >50 con saciedad precoz, anorexia, baja peso, melena intermitente, dolor epigastrico.
+- Hombre >50 con saciedad precoz, anorexia, baja peso, melena intermitente, dolor epigastrico.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| H. pylori, atrofia gastrica, anemia perniciosa | Riesgo |
-| Cancer familiar (Lynch, sindrome difuso) | Riesgo |
-| Tabaco, dieta sal/ahumados | Riesgo |
-| Cirugia gastrica previa | Riesgo cancer remanente |
+- **H. pylori, atrofia gastrica, anemia perniciosa**: Riesgo
+- **Cancer familiar (Lynch, sindrome difuso)**: Riesgo
+- **Tabaco, dieta sal/ahumados**: Riesgo
+- **Cirugia gastrica previa**: Riesgo cancer remanente
 
 ### Anamnesis proxima — agotar el motivo
-Saciedad, vomitos (estenosis pilorica), disfagia, dolor, baja peso, melena/anemia.
+- Saciedad
+- Vomitos (estenosis pilorica)
+- Disfagia
+- Dolor
+- Baja peso
+- Melena/anemia.
 
 ### Examen fisico dirigido
-Caquexia, palidez, masa epigastrica (Borrmann), Virchow (supraclavicular izq), hepatomegalia, ascitis, Krukenberg (mujer), nodulo umbilical de Sister Mary Joseph, bazuqueo gastrico (estenosis pilorica).
+- Caquexia
+- Palidez
+- Masa epigastrica (Borrmann)
+- Virchow (supraclavicular izq)
+- Hepatomegalia
+- Ascitis
+- Krukenberg (mujer)
+- Nodulo umbilical de Sister Mary Joseph
+- Bazuqueo gastrico (estenosis pilorica).
 
 ### Sintesis oral para decir en comision
 > "Paciente con melena + baja peso + EDA con masa: cancer gastrico. Biopsia, Borrmann, TAC TAP, EUS, etapificacion TNM, GES y plan multidisciplinario (gastrectomia segun ubicacion, neoadyuvancia)."
@@ -1139,7 +1566,12 @@ Caquexia, palidez, masa epigastrica (Borrmann), Virchow (supraclavicular izq), h
 5. Cancer pancreas con afectacion gastrica.
 
 ### Laboratorio inicial y que busco
-Hemograma (anemia ferropenica), albumina, perfil hepatico, CEA/CA 19-9, perfil renal, FA.
+- Hemograma (anemia ferropenica)
+- Albumina
+- Perfil hepatico
+- CEA/CA 19-9
+- Perfil renal
+- FA.
 
 ### Imagenes / procedimientos y en que orden
 - **EDA con biopsia** (>6 muestras del borde y centro).
@@ -1165,22 +1597,29 @@ Hemograma (anemia ferropenica), albumina, perfil hepatico, CEA/CA 19-9, perfil r
 **HDA**: hematemesis y/o melena. Estabilizar primero, **EDA <24 h** (<12 h si variceal). Forrest clasifica ulcera. Glasgow-Blatchford bajo riesgo = ambulatorio.
 
 ### Como llega el paciente
-Vomito en borra de cafe / sangre fresca, melena, posible compromiso hemodinamico.
+- Vomito en borra de cafe / sangre fresca, melena, posible compromiso hemodinamico.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| AINE, esteroides, ASA, anticoagulante | Ulcera |
-| H. pylori, ulcera previa, cancer | Causa |
-| OH, DHC, varices | Variceal |
-| Vomitos previos | Mallory-Weiss |
-| Reflujo cronico | Esofagitis |
+- **AINE, esteroides, ASA, anticoagulante**: Ulcera
+- **H. pylori, ulcera previa, cancer**: Causa
+- **OH, DHC, varices**: Variceal
+- **Vomitos previos**: Mallory-Weiss
+- **Reflujo cronico**: Esofagitis
 
 ### Anamnesis proxima — agotar el motivo
-Cantidad, frecuencia, sintomas hemodinamicos (lipotimia, ortostatismo), dolor epigastrico, baja peso, melena vs hematemesis.
+- Cantidad
+- Frecuencia
+- Sintomas hemodinamicos (lipotimia, ortostatismo)
+- Dolor epigastrico
+- Baja peso
+- Melena vs hematemesis.
 
 ### Examen fisico dirigido
-Vitales (shock), palidez, signos de DHC (asterixis, ascitis, telangectasias, ginecomastia), TR (melena), abdomen.
+- Vitales (shock)
+- Palidez
+- Signos de DHC (asterixis, ascitis, telangectasias, ginecomastia)
+- TR (melena)
+- Abdomen.
 
 ### Sintesis oral para decir en comision
 > "Paciente con HDA, [estable/inestable]. Manejo: 2 vias gruesas, cristaloide, transfundir si Hb <7 (o <8 cardiopata), **omeprazol 80 mg bolo + 8 mg/h en infusion**, ondansetron, EDA <24 h. Si DHC: **terlipresina/somatostatina + ATB profilactico (ceftriaxona 1 g/d 7 d)** + EDA <12 h."
@@ -1195,7 +1634,14 @@ Vitales (shock), palidez, signos de DHC (asterixis, ascitis, telangectasias, gin
 7. Fistula aortoenterica (post-aneurisma o cirugia aortica).
 
 ### Laboratorio inicial y que busco
-Hemograma, INR/TTPK, grupo y Rh, BUN/creatinina, ELP, perfil hepatico, gases, lactato.
+- Hemograma
+- INR/TTPK
+- Grupo y Rh
+- BUN/creatinina
+- ELP
+- Perfil hepatico
+- Gases
+- Lactato.
 
 ### Imagenes / procedimientos y en que orden
 - **EDA** diagnostica + terapeutica.
@@ -1222,13 +1668,22 @@ Hemograma, INR/TTPK, grupo y Rh, BUN/creatinina, ELP, perfil hepatico, gases, la
 ATLS: **xABCDE** (control hemorragia exsanguinante, via aerea con control cervical, ventilacion, circulacion, deficit, exposicion). Lesiones letales toracicas (hemo/neumotorax tension, taponamiento, torax volante, contusion, herida abierta) en evaluacion primaria.
 
 ### Como llega el paciente
-Mecanismo de alta energia. Dolor, deformidad, sangrado, alteracion conciencia, shock.
+- Mecanismo de alta energia. Dolor, deformidad, sangrado, alteracion conciencia, shock.
 
 ### Anamnesis remota dirigida (AMPLE)
-A: alergias. M: medicamentos. P: patologias previas. L: ultima ingesta. E: eventos.
+- **Alergias**: medicamentos, latex, alimentos, contraste.
+- **Medicamentos**: anticoagulantes, antiagregantes, betabloqueadores, insulina, corticoides.
+- **Patologias previas**: cardiopatia, DHC, ERC, DM, embarazo, marcapaso.
+- **Last meal / ultima ingesta**: hora y tipo de alimento.
+- **Eventos**: mecanismo, hora, energia, perdida de conciencia, terceros lesionados.
 
 ### Anamnesis proxima — agotar el motivo
-Mecanismo, hora, perdida conciencia, vomito, amnesia, signos focales.
+- Mecanismo
+- Hora
+- Perdida conciencia
+- Vomito
+- Amnesia
+- Signos focales.
 
 ### Examen fisico dirigido
 - **x**: control hemorragia masiva externa (presion, torniquete, hemostatico).
@@ -1255,7 +1710,18 @@ Mecanismo, hora, perdida conciencia, vomito, amnesia, signos focales.
 8. Fractura pelvis inestable → faja pelvica, REBOA, embolizacion.
 
 ### Laboratorio inicial y que busco
-Hemograma, grupo y Rh, INR/TTPK, fibrinogeno, lactato, gases, BUN/creatinina, beta-hCG, ELP, glicemia, troponina, etanolemia/screening si aplica.
+- Hemograma
+- Grupo y Rh
+- INR/TTPK
+- Fibrinogeno
+- Lactato
+- Gases
+- BUN/creatinina
+- Beta-hCG
+- ELP
+- Glicemia
+- Troponina
+- Etanolemia/screening si aplica.
 
 ### Imagenes / procedimientos y en que orden
 - **eFAST** (FAST extendido): pericardio, peritoneo, neumo/hemotorax.
@@ -1283,22 +1749,29 @@ Hemograma, grupo y Rh, INR/TTPK, fibrinogeno, lactato, gases, BUN/creatinina, be
 Aseo prolijo, irrigacion, evaluar profundidad/tendones/nervios. Cierre primario si <6-12 h en cara, cierre diferido en mordeduras humanas/perro/gato. Profilaxis tetanica y rabica.
 
 ### Como llega el paciente
-Herida de variable etiologia: contusa, cortante, mordedura, punzante, por arma blanca/fuego.
+- Herida de variable etiologia: contusa, cortante, mordedura, punzante, por arma blanca/fuego.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Esquema vacunal tetanos | Profilaxis |
-| Animal conocido/observable, mordedura provocada | Rabia |
-| DM, IS, vasculopatia | Riesgo infeccion |
-| Alergias | ATB |
-| Lateralidad/mano dominante | Tendones |
+- **Esquema vacunal tetanos**: Profilaxis
+- **Animal conocido/observable, mordedura provocada**: Rabia
+- **DM, IS, vasculopatia**: Riesgo infeccion
+- **Alergias**: ATB
+- **Lateralidad/mano dominante**: Tendones
 
 ### Anamnesis proxima — agotar el motivo
-Mecanismo, tiempo desde el evento, contaminacion, dolor, perdida de funcion, sangrado.
+- Mecanismo
+- Tiempo desde el evento
+- Contaminacion
+- Dolor
+- Perdida de funcion
+- Sangrado.
 
 ### Examen fisico dirigido
-Inspeccion (extension, profundidad, exposicion ósea, tendinosa o vascular), examen neurovascular distal, movilidad activa/pasiva, signos de infeccion, cuerpos extraños.
+- Inspeccion (extension, profundidad, exposicion ósea, tendinosa o vascular)
+- Examen neurovascular distal
+- Movilidad activa/pasiva
+- Signos de infeccion
+- Cuerpos extraños.
 
 ### Sintesis oral para decir en comision
 > "Herida de X, hace Y horas, en zona Z. Aseo abundante con SF (>500 mL), evaluar tendones/nervios/vasos, hemostasia, cierre primario si <12 h en cara o <6 h en otras zonas y no contaminada; cierre diferido si tardio o mordedura. Profilaxis tetanica segun esquema. ATB si mordedura, contaminada, IS, DM o cara."
@@ -1311,7 +1784,9 @@ Inspeccion (extension, profundidad, exposicion ósea, tendinosa o vascular), exa
 5. Rabdomiolisis si aplastamiento.
 
 ### Laboratorio inicial y que busco
-Solo si extenso o IS: hemograma, glicemia, INR si necesita sutura compleja.
+- Solo si extenso o IS: hemograma
+- Glicemia
+- INR si necesita sutura compleja.
 
 ### Imagenes / procedimientos y en que orden
 - **Rx** si sospecha cuerpo extraño/fractura.
@@ -1342,16 +1817,32 @@ Solo si extenso o IS: hemograma, glicemia, INR si necesita sutura compleja.
 **Volvulo sigmoideo** (anciano, megacolon, institucionalizado). Rx asa dilatada en grano de cafe; descompresion endoscopica si no peritonitis; cirugia si isquemia.
 
 ### Como llega el paciente
-Anciano con distension marcada, dolor colico, obstipacion, vomitos tardios.
+- Anciano con distension marcada, dolor colico, obstipacion, vomitos tardios.
 
 ### Anamnesis remota dirigida
-Constipacion cronica, megacolon, neurologicos, Chagas, Parkinson, demencia, AVE, opioides, anticolinergicos.
+- Constipacion cronica
+- Megacolon
+- Neurologicos
+- Chagas
+- Parkinson
+- Demencia
+- AVE
+- Opioides
+- Anticolinergicos.
 
 ### Anamnesis proxima — agotar el motivo
-Inicio, dolor (continuo + peritonismo = isquemia), vomitos, transito, fiebre.
+- Inicio
+- Dolor (continuo + peritonismo = isquemia)
+- Vomitos
+- Transito
+- Fiebre.
 
 ### Examen fisico dirigido
-Distension severa, timpanismo, peristalsis ausente o lucha, signos peritoneales en complicado, TR.
+- Distension severa
+- Timpanismo
+- Peristalsis ausente o lucha
+- Signos peritoneales en complicado
+- TR.
 
 ### Sintesis oral para decir en comision
 > "Anciano con distension, Rx en grano de cafe = volvulo sigmoideo. Si no hay peritonitis ni isquemia, **sigmoidoscopia descompresiva** + sonda rectal. Si peritonitis o isquemia: pabellon."
@@ -1364,7 +1855,11 @@ Distension severa, timpanismo, peristalsis ausente o lucha, signos peritoneales 
 5. Bridas.
 
 ### Laboratorio inicial y que busco
-Hemograma, lactato, ELP, funcion renal, INR.
+- Hemograma
+- Lactato
+- ELP
+- Funcion renal
+- INR.
 
 ### Imagenes / procedimientos y en que orden
 - **Rx abdomen**: asa dilatada con apex hacia cuadrante superior derecho ("grano de cafe").
@@ -1387,19 +1882,35 @@ Hemograma, lactato, ELP, funcion renal, INR.
 **Viscera perforada / ulcera perforada**. Inicio brusco epigastrico, abdomen en tabla, neumoperitoneo. Pabellon urgente.
 
 ### Como llega el paciente
-Dolor brusco "puñalada", abdomen en tabla, taquicardia, posible shock, fiebre tardia.
+- Dolor brusco "puñalada", abdomen en tabla, taquicardia, posible shock, fiebre tardia.
 
 ### Anamnesis remota dirigida
-AINE, ASA, esteroides, ulcera previa, H. pylori, diverticulitis, cancer.
+- AINE
+- ASA
+- Esteroides
+- Ulcera previa
+- H. pylori
+- Diverticulitis
+- Cancer.
 
 ### Anamnesis proxima — agotar el motivo
-Brusco, intensidad, posicion antialgica (inmovil), vomito, fiebre, transito.
+- Brusco
+- Intensidad
+- Posicion antialgica (inmovil)
+- Vomito
+- Fiebre
+- Transito.
 
 ### Examen fisico dirigido
-Abdomen en tabla, defensa, Blumberg, percusion dolorosa, ausencia de RHA, perdida matidez hepatica.
+- Abdomen en tabla
+- Defensa
+- Blumberg
+- Percusion dolorosa
+- Ausencia de RHA
+- Perdida matidez hepatica.
 
 ### Sintesis oral para decir en comision
-> "Inicio brusco con abdomen en tabla = viscera perforada hasta probar lo contrario. Pido **Rx torax de pie** buscando neumoperitoneo subdiafragmatico, TAC si dudas. Reanimacion, ATB amplio, **pabellon urgente**."
+> "Inicio brusco con abdomen en tabla = viscera perforada hasta probar lo contrario. Pido **Rx torax de pie** buscando neumoperitoneo subdiafragmatico, TAC si dudas. Reanimacion, pip-tazo 4,5 g EV c/6-8 h o ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h, **pabellon urgente**."
 
 ### Diferenciales priorizados
 1. [[#P14 Ulcera perforada y viscera perforada|Ulcera perforada]] (gastrica/duodenal).
@@ -1409,14 +1920,20 @@ Abdomen en tabla, defensa, Blumberg, percusion dolorosa, ausencia de RHA, perdid
 5. Pancreatitis severa, isquemia.
 
 ### Laboratorio inicial y que busco
-Hemograma, lactato, gases, INR, grupo, lipasa, perfil hepatico.
+- Hemograma
+- Lactato
+- Gases
+- INR
+- Grupo
+- Lipasa
+- Perfil hepatico.
 
 ### Imagenes / procedimientos y en que orden
 - **Rx torax de pie**: aire subdiafragmatico.
 - **TAC abdomen-pelvis con contraste**: ubica perforacion.
 
 ### Manejo inicial por estabilidad
-- ABCDE, 2 vias, cristaloide, **ATB amplio (pip-tazo 4,5 g EV o ceftriaxona 2 g + metronidazol 500 mg EV)**, **IBP EV**, SNG, sonda Foley, analgesia, **pabellon urgente** (sutura de Graham, omentoplastia, lavado, drenaje).
+- ABCDE, 2 vias, cristaloide, **ATB amplio** (pip-tazo **4,5 g EV c/6-8 h** o ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h**), **IBP EV**, SNG, sonda Foley, analgesia, **pabellon urgente** (sutura de Graham, omentoplastia, lavado, drenaje).
 - UCI postop si sepsis.
 
 ### Links a patologias
@@ -1432,16 +1949,31 @@ Hemograma, lactato, gases, INR, grupo, lipasa, perfil hepatico.
 **EAOP**: claudicacion intermitente, FRCV. Si dolor reposo + frialdad/palidez = **isquemia critica**; 6P agudos = **isquemia aguda** (emergencia).
 
 ### Como llega el paciente
-Dolor en pantorrilla/muslo al caminar que cede en reposo (claudicacion); o dolor reposo nocturno, lesiones traficas, cambio color.
+- Dolor en pantorrilla/muslo al caminar que cede en reposo (claudicacion); o dolor reposo nocturno, lesiones traficas, cambio color.
 
 ### Anamnesis remota dirigida
-Tabaco, DM, HTA, DLP, FA, IAM/AVE previo, cardiopatia.
+- Tabaco
+- DM
+- HTA
+- DLP
+- FA
+- IAM/AVE previo
+- Cardiopatia.
 
 ### Anamnesis proxima — agotar el motivo
-Distancia de claudicacion, dolor en reposo, lesiones, cambio color subito.
+- Distancia de claudicacion
+- Dolor en reposo
+- Lesiones
+- Cambio color subito.
 
 ### Examen fisico dirigido
-Pulsos distales (femoral, popliteo, tibial posterior, pedio), llenado capilar, temperatura, color, lesiones, ulceras, gangrena. **Indice tobillo-brazo (ITB)**.
+- Pulsos distales (femoral, popliteo, tibial posterior, pedio)
+- Llenado capilar
+- Temperatura
+- Color
+- Lesiones
+- Ulceras
+- Gangrena. **Indice tobillo-brazo (ITB)**.
 
 ### Sintesis oral para decir en comision
 > "Paciente fumador con claudicacion + ITB <0,9 = EAOP. Si dolor reposo + ITB <0,4 = isquemia critica. Si subito 6P = isquemia aguda → heparina EV inmediata + revascularizacion urgente."
@@ -1454,7 +1986,11 @@ Pulsos distales (femoral, popliteo, tibial posterior, pedio), llenado capilar, t
 5. Estenosis raquidea.
 
 ### Laboratorio inicial y que busco
-Lipidico, glicemia, HbA1c, funcion renal, hemograma.
+- Lipidico
+- Glicemia
+- HbA1c
+- Funcion renal
+- Hemograma.
 
 ### Imagenes / procedimientos y en que orden
 - **ITB** y onda Doppler.
@@ -1479,16 +2015,27 @@ Lipidico, glicemia, HbA1c, funcion renal, hemograma.
 **Isquemia mesenterica aguda**: dolor desproporcionado al examen, lactato alto, FA/TACO, mortalidad alta. AngioTAC inmediato.
 
 ### Como llega el paciente
-Anciano con FA o TACO, dolor abdominal subito intenso, examen pobre inicial; despues evoluciona con peritonitis y shock.
+- Anciano con FA o TACO, dolor abdominal subito intenso, examen pobre inicial; despues evoluciona con peritonitis y shock.
 
 ### Anamnesis remota dirigida
-FA, TACO/anticoagulacion, IAM reciente, valvulopatia, aterosclerosis, hipercoagulabilidad.
+- FA
+- TACO/anticoagulacion
+- IAM reciente
+- Valvulopatia
+- Aterosclerosis
+- Hipercoagulabilidad.
 
 ### Anamnesis proxima — agotar el motivo
-Inicio, dolor desproporcionado, vomitos, deposiciones (sangre tardia), shock.
+- Inicio
+- Dolor desproporcionado
+- Vomitos
+- Deposiciones (sangre tardia)
+- Shock.
 
 ### Examen fisico dirigido
-Inicialmente examen tranquilo con dolor severo. Despues distension, peritonismo, shock.
+- Inicialmente examen tranquilo con dolor severo. Despues distension
+- Peritonismo
+- Shock.
 
 ### Sintesis oral para decir en comision
 > "Anciano FA con dolor abdominal desproporcionado + lactato alto = isquemia mesenterica. Pido **angioTAC** inmediato. Reanimacion, ATB, anticoagulacion, derivacion para revascularizacion endovascular o cirugia con reseccion de intestino necrotico."
@@ -1501,14 +2048,20 @@ Inicialmente examen tranquilo con dolor severo. Despues distension, peritonismo,
 5. Obstruccion estrangulada.
 
 ### Laboratorio inicial y que busco
-Hemograma, lactato (alto = malo), gases, ELP, INR, lipasa, troponina (descartar IAM).
+- Hemograma
+- Lactato (alto = malo)
+- Gases
+- ELP
+- INR
+- Lipasa
+- Troponina (descartar IAM).
 
 ### Imagenes / procedimientos y en que orden
 - **AngioTAC abdomen** trifasico.
 - Angiografia diagnostica/terapeutica.
 
 ### Manejo inicial por estabilidad
-- ABCDE, ATB amplio, **anticoagulacion heparina** EV, reanimacion, **revascularizacion** (trombectomia, by-pass, stent), reseccion intestino isquemico, second-look laparotomia 24-48 h.
+- ABCDE, pip-tazo **4,5 g EV c/6-8 h**, **anticoagulacion heparina** EV (bolo **80 U/kg** + BIC **18 U/kg/h**), reanimacion, **revascularizacion** (trombectomia, by-pass, stent), reseccion intestino isquemico, second-look laparotomia 24-48 h.
 
 ### Links a patologias
 [[#P27 Isquemia mesenterica|isquemia mesenterica]] · [[#P01 Abdomen agudo indiferenciado|abdomen agudo]].
@@ -1523,16 +2076,25 @@ Hemograma, lactato (alto = malo), gases, ELP, INR, lipasa, troponina (descartar 
 **Melanoma**: ABCDE para sospecha. **Biopsia excisional** (margen 1-2 mm). **Breslow** (espesor) y ulceracion son los pronosticos clave.
 
 ### Como llega el paciente
-Lesion nueva o cambiante, prurito, sangrado, lentigo en cara o lunar atipico.
+- Lesion nueva o cambiante, prurito, sangrado, lentigo en cara o lunar atipico.
 
 ### Anamnesis remota dirigida
-Fototipo, exposicion solar/quemaduras, antecedente personal/familiar de melanoma, IS, cantidad de nevos.
+- Fototipo
+- Exposicion solar/quemaduras
+- Antecedente personal/familiar de melanoma
+- IS
+- Cantidad de nevos.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, crecimiento, sangrado, prurito, cambio color, satelites.
+- Tiempo
+- Crecimiento
+- Sangrado
+- Prurito
+- Cambio color
+- Satelites.
 
 ### Examen fisico dirigido
-**ABCDE**: Asimetria, Bordes irregulares, Color heterogeneo, Diametro >6 mm, Evolucion. Buscar adenopatias regionales y otras lesiones (campo de cancerizacion).
+- **ABCDE**: Asimetria, Bordes irregulares, Color heterogeneo, Diametro >6 mm, Evolucion. Buscar adenopatias regionales y otras lesiones (campo de cancerizacion).
 
 ### Sintesis oral para decir en comision
 > "Lesion pigmentada con ABCDE positivo = melanoma sospechoso. Hago **biopsia excisional** con margen 1-2 mm para Breslow, mitosis y ulceracion. Si confirma, ampliacion segun Breslow + ganglio centinela si Breslow >0,8 mm o ulcerada. Etapificacion TNM."
@@ -1545,7 +2107,8 @@ Tiempo, crecimiento, sangrado, prurito, cambio color, satelites.
 5. Nevo displasico benigno.
 
 ### Laboratorio inicial y que busco
-LDH (etapificacion), perfil basico antes de cirugia.
+- LDH (etapificacion)
+- Perfil basico antes de cirugia.
 
 ### Imagenes / procedimientos y en que orden
 - **Biopsia excisional** (no PAF, no shave si pigmentada sospechosa).
@@ -1575,16 +2138,28 @@ LDH (etapificacion), perfil basico antes de cirugia.
 **Cancer de vesicula** hallado en biopsia post-colecistectomia. Conducta segun T (TNM): T1a observa, **T1b/T2 = re-reseccion** (segmentos IVb/V + linfadenectomia portal).
 
 ### Como llega el paciente
-Hallazgo en anatomia patologica de pieza operatoria por colelitiasis o polipo.
+- Hallazgo en anatomia patologica de pieza operatoria por colelitiasis o polipo.
 
 ### Anamnesis remota dirigida
-Edad, sexo (mujer >60, mapuche, indigenas chilenas), litiasis cronica, polipo, vesicula porcelana, colangitis esclerosante.
+- Edad
+- Sexo (mujer >60, mapuche, indigenas chilenas)
+- Litiasis cronica
+- Polipo
+- Vesicula porcelana
+- Colangitis esclerosante.
 
 ### Anamnesis proxima — agotar el motivo
-Sintomas residuales, baja peso, ictericia, dolor.
+- Sintomas residuales
+- Baja peso
+- Ictericia
+- Dolor.
 
 ### Examen fisico dirigido
-Cicatriz operatoria, ictericia, masa, hepatomegalia, ascitis.
+- Cicatriz operatoria
+- Ictericia
+- Masa
+- Hepatomegalia
+- Ascitis.
 
 ### Sintesis oral para decir en comision
 > "Cancer vesicular incidental, T [a/b/2]. Si T1a (mucosa) = colecistectomia es suficiente. T1b o mas = re-reseccion con segmentos IVb/V hepaticos + linfadenectomia portal. Etapificacion TAC TAP, derivacion oncologica."
@@ -1595,7 +2170,10 @@ Cicatriz operatoria, ictericia, masa, hepatomegalia, ascitis.
 3. Hepatocarcinoma con compromiso vesicular.
 
 ### Laboratorio inicial y que busco
-Perfil hepatico, CA 19-9, CEA, hemograma.
+- Perfil hepatico
+- CA 19-9
+- CEA
+- Hemograma.
 
 ### Imagenes / procedimientos y en que orden
 - TAC TAP, RNM hepatobiliar, PET en algunos casos.
@@ -1620,16 +2198,38 @@ Perfil hepatico, CA 19-9, CEA, hemograma.
 **TEP / TVP**: Wells, D-dimero (si baja probabilidad), angioTAC, eco Doppler. Anticoagular precozmente; trombolisis si TEP masivo (shock).
 
 ### Como llega el paciente
-Disnea subita, dolor toracico pleuritico, tos, hemoptisis, pierna hinchada/dolorosa, taquicardia.
+- Disnea subita, dolor toracico pleuritico, tos, hemoptisis, pierna hinchada/dolorosa, taquicardia.
 
 ### Anamnesis remota dirigida
-Cirugia reciente, inmovilizacion, cancer, ACO, embarazo, viaje largo, trombofilia, TVP previa, FA.
+- Cirugia reciente
+- Inmovilizacion
+- Cancer
+- ACO
+- Embarazo
+- Viaje largo
+- Trombofilia
+- TVP previa
+- FA.
 
 ### Anamnesis proxima — agotar el motivo
-Inicio (subito), disnea, dolor toracico, hemoptisis, sintomas hemodinamicos, dolor/edema unilateral pierna.
+- Inicio (subito)
+- Disnea
+- Dolor toracico
+- Hemoptisis
+- Sintomas hemodinamicos
+- Dolor/edema unilateral pierna.
 
 ### Examen fisico dirigido
-Taquipnea, taquicardia, hipoxemia, S3, R2 acentuado, pierna asimetrica, dolor pantorrilla, signo de Homans (no especifico), edema, calor.
+- Taquipnea
+- Taquicardia
+- Hipoxemia
+- S3
+- R2 acentuado
+- Pierna asimetrica
+- Dolor pantorrilla
+- Signo de Homans (no especifico)
+- Edema
+- Calor.
 
 ### Sintesis oral para decir en comision
 > "Paciente con disnea subita + edema unilateral pierna + factor de riesgo = TVP/TEP. Aplico Wells; si baja probabilidad, D-dimero. Si alta o D-dimero+, **angioTAC** y eco Doppler. Anticoagulo con HBPM y/o anticoagulante oral; trombolisis si TEP masivo."
@@ -1643,7 +2243,13 @@ Taquipnea, taquicardia, hipoxemia, S3, R2 acentuado, pierna asimetrica, dolor pa
 6. Disecion aortica.
 
 ### Laboratorio inicial y que busco
-D-dimero, gases, troponina, BNP, hemograma, INR, BUN/creatinina.
+- D-dimero
+- Gases
+- Troponina
+- BNP
+- Hemograma
+- INR
+- BUN/creatinina.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco Doppler venoso** miembro inferior.
@@ -1669,16 +2275,32 @@ D-dimero, gases, troponina, BNP, hemograma, INR, BUN/creatinina.
 **5W**: Wind (atelectasia, neumonia 24-48 h), Water (ITU, foley 3-5 d), Wound (infeccion herida 5-7 d), Walking (TVP/TEP 5-7 d), Wonder drugs (farmacos, hipertermia maligna). Revisar siempre vias, sondas y herida.
 
 ### Como llega el paciente
-Postoperado con fiebre. Identificar tiempo POP, foco infeccioso, signos de sepsis.
+- Postoperado con fiebre. Identificar tiempo POP, foco infeccioso, signos de sepsis.
 
 ### Anamnesis remota dirigida
-Tipo de cirugia, contaminacion (limpia, limpia-contaminada, contaminada, sucia), comorbilidad, ATB usados, alergias.
+- Tipo de cirugia
+- Contaminacion (limpia, limpia-contaminada, contaminada, sucia)
+- Comorbilidad
+- ATB usados
+- Alergias.
 
 ### Anamnesis proxima — agotar el motivo
-Fiebre desde cuando, asociados (tos, expectoracion, disuria, eritema herida, drenaje, dolor pierna, dolor torax, escalofrios), funcion intestinal/diuresis.
+- Fiebre desde cuando
+- Asociados (tos, expectoracion, disuria, eritema herida, drenaje, dolor pierna, dolor torax, escalofrios)
+- Funcion intestinal/diuresis.
 
 ### Examen fisico dirigido
-Vitales, examen completo de cabeza a pies: boca, oidos, pulmones, abdomen, herida, drenajes, vias venosas (flebitis), sondas, **siempre piernas**, examen genital.
+- Vitales
+- Examen completo de cabeza a pies: boca
+- Oidos
+- Pulmones
+- Abdomen
+- Herida
+- Drenajes
+- Vias venosas (flebitis)
+- Sondas
+- **siempre piernas**
+- Examen genital.
 
 ### Sintesis oral para decir en comision
 > "Postoperado dia X con fiebre. Reviso 5W: pulmones (atelectasia/neumonia), orina (sonda y ITU), herida (eritema/secrecion), piernas (TVP), vias (flebitis), boca, drenajes. Hemograma, PCR, hemocultivos x 2, urocultivo, cultivo herida si supura, Rx torax, eco si sospecha coleccion."
@@ -1692,7 +2314,14 @@ Vitales, examen completo de cabeza a pies: boca, oidos, pulmones, abdomen, herid
 6. [[#P40 Sepsis y shock septico|Sepsis]].
 
 ### Laboratorio inicial y que busco
-Hemograma, PCR, hemocultivos x 2, urocultivo, OC, lactato, gases, perfil hepatico/renal.
+- Hemograma
+- PCR
+- Hemocultivos x 2
+- Urocultivo
+- OC
+- Lactato
+- Gases
+- Perfil hepatico/renal.
 
 ### Imagenes / procedimientos y en que orden
 - Rx torax, eco abdominal, **TAC abdomen-pelvis con contraste** si coleccion/dehiscencia.
@@ -1716,16 +2345,34 @@ Hemograma, PCR, hemocultivos x 2, urocultivo, OC, lactato, gases, perfil hepatic
 **Tumor periampular / cancer pancreatico cabeza**. Courvoisier+ (vesicula palpable indolora). TAC pancreas, colangioRM. Whipple si resecable; stent biliar paliativo si no.
 
 ### Como llega el paciente
-Adulto >60a con ictericia progresiva indolora, baja peso, prurito, anorexia, DM nueva, esteatorrea.
+- Adulto >60a con ictericia progresiva indolora, baja peso, prurito, anorexia, DM nueva, esteatorrea.
 
 ### Anamnesis remota dirigida
-Tabaco, OH, DM cronica, pancreatitis cronica, antecedente familiar, BRCA2, Lynch.
+- Tabaco
+- OH
+- DM cronica
+- Pancreatitis cronica
+- Antecedente familiar
+- BRCA2
+- Lynch.
 
 ### Anamnesis proxima — agotar el motivo
-Ictericia, prurito, baja peso, dolor (raro/tardio), heces acolicas, coluria, masa, sintomas digestivos.
+- Ictericia
+- Prurito
+- Baja peso
+- Dolor (raro/tardio)
+- Heces acolicas
+- Coluria
+- Masa
+- Sintomas digestivos.
 
 ### Examen fisico dirigido
-Caquexia, ictericia, **vesicula palpable indolora (Courvoisier)**, hepatomegalia, masa epigastrica, Virchow.
+- Caquexia
+- Ictericia
+- **vesicula palpable indolora (Courvoisier)**
+- Hepatomegalia
+- Masa epigastrica
+- Virchow.
 
 ### Sintesis oral para decir en comision
 > "Paciente con ictericia indolora + baja peso + Courvoisier = tumor periampular/cancer pancreas. Pido **TAC pancreas trifasico** + colangioRM, CA 19-9. Si resecable = Whipple. Si no = ERCP con stent biliar paliativo + QT segun perfomance."
@@ -1737,7 +2384,12 @@ Caquexia, ictericia, **vesicula palpable indolora (Courvoisier)**, hepatomegalia
 4. Hepatitis cronica/cirrosis (rara como Courvoisier+).
 
 ### Laboratorio inicial y que busco
-Perfil hepatico colestasico, CA 19-9, CEA, INR, glicemia, hemograma.
+- Perfil hepatico colestasico
+- CA 19-9
+- CEA
+- INR
+- Glicemia
+- Hemograma.
 
 ### Imagenes / procedimientos y en que orden
 - TAC pancreas trifasico, colangioRM, EUS + biopsia, PET si dudas.
@@ -1762,16 +2414,21 @@ Perfil hepatico colestasico, CA 19-9, CEA, INR, glicemia, hemograma.
 Polipo vesicular: **colecistectomia** si ≥10 mm, sintomatico, crecimiento, sesil, edad >50, asociado a colelitiasis o PSC.
 
 ### Como llega el paciente
-Hallazgo eco. Asintomatico o con colico biliar.
+- Hallazgo eco. Asintomatico o con colico biliar.
 
 ### Anamnesis remota dirigida
-PSC, colelitiasis, edad, antecedentes biliares, factores riesgo cancer vesicula.
+- PSC
+- Colelitiasis
+- Edad
+- Antecedentes biliares
+- Factores riesgo cancer vesicula.
 
 ### Anamnesis proxima — agotar el motivo
-Sintomas biliares, dispepsia.
+- Sintomas biliares
+- Dispepsia.
 
 ### Examen fisico dirigido
-Habitualmente normal.
+- Habitualmente normal.
 
 ### Sintesis oral para decir en comision
 > "Polipo vesicular. Si ≥10 mm, sintomatico, crecimiento, sesil, edad >50, PSC o asociado a calculos = **colecistectomia laparoscopica**. <6 mm asintomatico = control eco 6-12 m. 6-9 mm = control 6-12 m + reevaluar criterios."
@@ -1783,7 +2440,7 @@ Habitualmente normal.
 4. Pseudopolipo (barro).
 
 ### Laboratorio inicial y que busco
-Perfil hepatico si sintomatico.
+- Perfil hepatico si sintomatico.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco abdominal** seguimiento.
@@ -1805,19 +2462,31 @@ Perfil hepatico si sintomatico.
 Tres entidades: **paroniquia** (pliegue ungueal), **panadizo** (pulpejo), **tenosinovitis flexora** (Kanavel — emergencia mano).
 
 ### Como llega el paciente
-Dolor pulsatil en dedo, eritema, edema, pus, posible fiebre, perdida funcion.
+- Dolor pulsatil en dedo, eritema, edema, pus, posible fiebre, perdida funcion.
 
 ### Anamnesis remota dirigida
-DM, IS, manipulacion uñera, mordedura, herida punzante, profesion.
+- DM
+- IS
+- Manipulacion uñera
+- Mordedura
+- Herida punzante
+- Profesion.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, dolor, secrecion, fiebre, dificultad para movilizar, contacto con pus o herida punzante.
+- Tiempo
+- Dolor
+- Secrecion
+- Fiebre
+- Dificultad para movilizar
+- Contacto con pus o herida punzante.
 
 ### Examen fisico dirigido
-Inspeccion: paroniquia (eritema periungueal, pus), panadizo (pulpejo tenso), tenosinovitis flexora (signos de Kanavel: dedo en flexion, dolor con extension pasiva, dolor a lo largo de vaina, edema fusiforme).
+- Inspeccion: paroniquia (eritema periungueal, pus)
+- Panadizo (pulpejo tenso)
+- Tenosinovitis flexora (signos de Kanavel: dedo en flexion, dolor con extension pasiva, dolor a lo largo de vaina, edema fusiforme).
 
 ### Sintesis oral para decir en comision
-> "Paroniquia con coleccion = drenaje + ATB VO. Panadizo = drenaje quirurgico (incision lateral, no boca de pez) + ATB. Si Kanavel = emergencia mano, drenaje vaina + ATB EV."
+> "Paroniquia con coleccion = drenaje + cefalexina 500 mg VO c/6 h. Panadizo = drenaje quirurgico (incision lateral, no boca de pez) + flucloxacilina 500 mg VO c/8 h. Si Kanavel = emergencia mano, drenaje vaina + cefazolina 2 g EV c/8 h."
 
 ### Diferenciales priorizados
 1. [[#P44 Paroniquia panadizo y tenosinovitis|Paroniquia / panadizo / tenosinovitis flexora]].
@@ -1827,7 +2496,7 @@ Inspeccion: paroniquia (eritema periungueal, pus), panadizo (pulpejo tenso), ten
 5. Onicomicosis (cronica).
 
 ### Laboratorio inicial y que busco
-Solo si severa o IS.
+- Solo si severa o IS.
 
 ### Imagenes / procedimientos y en que orden
 - Rx si sospecha osteomielitis o cuerpo extraño.
@@ -1835,7 +2504,7 @@ Solo si severa o IS.
 ### Manejo inicial por estabilidad
 - **Paroniquia**: compresas tibias + drenaje si pus + **flucloxacilina 500 mg VO c/8 h x 5-7 d** (alternativa: cefadroxilo).
 - **Panadizo**: drenaje quirurgico con incision lateral, no transversa palmar; **flucloxacilina 500 mg c/8 h** o cefazolina 1-2 g EV si grave.
-- **Tenosinovitis flexora (Kanavel)**: cirugia de mano, drenaje vaina, ATB EV (cefazolina 2 g + considerar vancomicina si SARM).
+- **Tenosinovitis flexora (Kanavel)**: cirugia de mano, drenaje vaina, cefazolina **2 g EV c/8 h**; considerar vancomicina **15-20 mg/kg EV c/8-12 h** si SARM/IS/purulencia grave.
 
 ### Links a patologias
 [[#P37 Piel y partes blandas|piel/partes blandas]] · [[#P44 Paroniquia panadizo y tenosinovitis|paroniquia/panadizo/tenosinovitis]].
@@ -1850,13 +2519,24 @@ Solo si severa o IS.
 ABCDE, **proteger via aerea precozmente** si quemadura facial/inhalacion, calculo SCQ con regla de los 9, profundidad, **Parkland 4 mL × kg × %SCQ** (Ringer lactato; mitad en primeras 8 h desde la quemadura), analgesia, traslado a unidad de quemados.
 
 ### Como llega el paciente
-Quemadura termica/quimica/electrica/radiacion. Posible compromiso via aerea, dolor, lesiones extensas, shock.
+- Quemadura termica/quimica/electrica/radiacion. Posible compromiso via aerea, dolor, lesiones extensas, shock.
 
 ### Anamnesis remota dirigida
-Mecanismo, agente, tiempo, espacio cerrado, perdida conciencia, consumo OH, lesiones asociadas, vacunacion tetanica, comorbilidad.
+- Mecanismo
+- Agente
+- Tiempo
+- Espacio cerrado
+- Perdida conciencia
+- Consumo OH
+- Lesiones asociadas
+- Vacunacion tetanica
+- Comorbilidad.
 
 ### Anamnesis proxima — agotar el motivo
-Hora, profundidad estimada, dolor, sintomas respiratorios (estridor, tos, esputo carbonaceo).
+- Hora
+- Profundidad estimada
+- Dolor
+- Sintomas respiratorios (estridor, tos, esputo carbonaceo).
 
 ### Examen fisico dirigido
 - Via aerea (cara, vibrisas, hollin orofaringeo, ronquera, estridor).
@@ -1874,7 +2554,14 @@ Hora, profundidad estimada, dolor, sintomas respiratorios (estridor, tos, esputo
 4. Inhalacion (CO, cianuro).
 
 ### Laboratorio inicial y que busco
-Hemograma, gases (incluir CO si inhalacion), CK (electrica), funcion renal, ELP, glicemia, INR, lactato.
+- Hemograma
+- Gases (incluir CO si inhalacion)
+- CK (electrica)
+- Funcion renal
+- ELP
+- Glicemia
+- INR
+- Lactato.
 
 ### Imagenes / procedimientos y en que orden
 - Rx torax, ECG (electrica), broncoscopia si inhalacion.
@@ -1899,19 +2586,38 @@ Hemograma, gases (incluir CO si inhalacion), CK (electrica), funcion renal, ELP,
 ## M33 Dolor desproporcionado piel
 
 ### Resumen rapido
-**Fasceitis necrotizante / Fournier**. Dolor desproporcionado, sepsis, ampollas/crepito/anestesia. Diagnostico clinico → **pabellon urgente** + ATB amplio. LRINEC apoya pero no descarta.
+**Fasceitis necrotizante / Fournier**. Dolor desproporcionado, sepsis, ampollas/crepito/anestesia. Diagnostico clinico → **pabellon urgente** + pip-tazo 4,5 g EV c/6-8 h + clindamicina 600-900 mg EV c/8 h + vancomicina 15-20 mg/kg EV c/8-12 h. LRINEC apoya pero no descarta.
 
 ### Como llega el paciente
-DM/IS/alcohol con dolor severo en extremidad o perine, eritema mal delimitado, fiebre, taquicardia, hipotension, eventual shock.
+- DM/IS/alcohol con dolor severo en extremidad o perine, eritema mal delimitado, fiebre, taquicardia, hipotension, eventual shock.
 
 ### Anamnesis remota dirigida
-DM, IS, OH, cirrosis, herida previa, mordedura, cirugia perianal/genitourinaria, RT.
+- DM
+- IS
+- OH
+- Cirrosis
+- Herida previa
+- Mordedura
+- Cirugia perianal/genitourinaria
+- RT.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, dolor desproporcionado, fiebre, calofrios, secrecion, anestesia cutanea, crepito.
+- Tiempo
+- Dolor desproporcionado
+- Fiebre
+- Calofrios
+- Secrecion
+- Anestesia cutanea
+- Crepito.
 
 ### Examen fisico dirigido
-Dolor desproporcionado, eritema con bordes mal definidos, ampollas hemorragicas, anestesia, crepito, secrecion fetida tipo "agua sucia", sepsis. En perine: necrosis escrotal/perineal (Fournier).
+- Dolor desproporcionado
+- Eritema con bordes mal definidos
+- Ampollas hemorragicas
+- Anestesia
+- Crepito
+- Secrecion fetida tipo "agua sucia"
+- Sepsis. En perine: necrosis escrotal/perineal (Fournier).
 
 ### Sintesis oral para decir en comision
 > "DM con dolor desproporcionado + ampollas + sepsis = fasceitis necrotizante / Fournier. ABCDE, hemocultivos, **pabellon urgente** sin esperar TAC, **pip-tazo 4,5 g + clindamicina 600-900 mg + vancomicina 15 mg/kg EV**, debridamiento agresivo, UCI, segundo aseo en 24 h."
@@ -1924,7 +2630,16 @@ Dolor desproporcionado, eritema con bordes mal definidos, ampollas hemorragicas,
 5. Pioderma gangrenoso (no infeccioso).
 
 ### Laboratorio inicial y que busco
-Hemograma, PCR, glicemia, ELP, funcion renal, lactato, gases, hemocultivos x 2, INR, CK.
+- Hemograma
+- PCR
+- Glicemia
+- ELP
+- Funcion renal
+- Lactato
+- Gases
+- Hemocultivos x 2
+- INR
+- CK.
 
 ### Imagenes / procedimientos y en que orden
 - **Diagnostico clinico**.
@@ -1932,7 +2647,7 @@ Hemograma, PCR, glicemia, ELP, funcion renal, lactato, gases, hemocultivos x 2, 
 - LRINEC ≥6 apoya, no descarta.
 
 ### Manejo inicial por estabilidad
-- ABCDE, reanimacion sepsis, **ATB amplio precoz** (pip-tazo + clinda + vanco; alternativa meropenem + clinda + vanco), **pabellon urgente para debridamiento**, UCI, segundo y tercer aseo, manejo glicemia, antitetanos.
+- ABCDE, reanimacion sepsis, **ATB amplio precoz** (pip-tazo **4,5 g EV c/6-8 h** + clindamicina **600-900 mg EV c/8 h** + vancomicina **15-20 mg/kg EV c/8-12 h**; alternativa meropenem **1 g EV c/8 h** + clindamicina + vancomicina), **pabellon urgente para debridamiento**, UCI, segundo y tercer aseo, manejo glicemia, antitetanos.
 - Considerar Ig EV si shock toxico estreptococico.
 
 ### Links a patologias
@@ -1948,16 +2663,31 @@ Hemograma, PCR, glicemia, ELP, funcion renal, lactato, gases, hemocultivos x 2, 
 Diferenciar **incidental benigno** (hemangioma, FNH, adenoma) de **maligno** (HCC en cirrotico, metastasis en oncologico). Imagen trifasica (TAC/RNM). AFP en sospecha HCC.
 
 ### Como llega el paciente
-Hallazgo en eco/TAC. Dolor HCD (raro), saciedad, baja peso si maligno.
+- Hallazgo en eco/TAC. Dolor HCD (raro), saciedad, baja peso si maligno.
 
 ### Anamnesis remota dirigida
-Cirrosis, hepatitis B/C, OH, NAFLD, ACO (adenoma), embarazos, cancer previo, exposicion a toxicos.
+- Cirrosis
+- Hepatitis B/C
+- OH
+- NAFLD
+- ACO (adenoma)
+- Embarazos
+- Cancer previo
+- Exposicion a toxicos.
 
 ### Anamnesis proxima — agotar el motivo
-Sintomas constitucionales, dolor, cambio de peso, ictericia.
+- Sintomas constitucionales
+- Dolor
+- Cambio de peso
+- Ictericia.
 
 ### Examen fisico dirigido
-Hepatomegalia, masa, signos de DHC, ictericia, ascitis, ganglios.
+- Hepatomegalia
+- Masa
+- Signos de DHC
+- Ictericia
+- Ascitis
+- Ganglios.
 
 ### Sintesis oral para decir en comision
 > "Nodulo hepatico, paciente con/sin cirrosis. Pido **TAC trifasico o RNM con contraste hepatoespecifico** + AFP. Si patron en cirrotico = HCC; en sano joven = considerar hemangioma/FNH/adenoma. Cancer previo = pensar metastasis."
@@ -1968,7 +2698,12 @@ Hepatomegalia, masa, signos de DHC, ictericia, ascitis, ganglios.
 3. Absceso hepatico (piogeno/amebiano).
 
 ### Laboratorio inicial y que busco
-Perfil hepatico, AFP, CEA, CA 19-9 segun contexto, hemograma, hepatitis B/C.
+- Perfil hepatico
+- AFP
+- CEA
+- CA 19-9 segun contexto
+- Hemograma
+- Hepatitis B/C.
 
 ### Imagenes / procedimientos y en que orden
 - TAC trifasico / RNM contraste hepatobiliar (Eovist).
@@ -1995,16 +2730,34 @@ Perfil hepatico, AFP, CEA, CA 19-9 segun contexto, hemograma, hepatitis B/C.
 Nodulo pulmonar: **Fleischner** segun tamaño/riesgo. Sindrome pleural: toracocentesis + Light. Neumotorax/derrame con compromiso = pleurostomia.
 
 ### Como llega el paciente
-Hallazgo Rx/TAC, disnea, tos, dolor pleuritico.
+- Hallazgo Rx/TAC, disnea, tos, dolor pleuritico.
 
 ### Anamnesis remota dirigida
-Tabaco, exposicion (asbesto, silice), TBC, cancer previo, ICC, hipoalbuminemia, sintomas B.
+- Tabaco
+- Exposicion (asbesto, silice)
+- TBC
+- Cancer previo
+- ICC
+- Hipoalbuminemia
+- Sintomas B.
 
 ### Anamnesis proxima — agotar el motivo
-Disnea, dolor, tos, esputo, fiebre, baja peso, viajes, contactos.
+- Disnea
+- Dolor
+- Tos
+- Esputo
+- Fiebre
+- Baja peso
+- Viajes
+- Contactos.
 
 ### Examen fisico dirigido
-Vibraciones, percusion, MP disminuido, frote, lateralizacion traqueal (neumotorax tension), saturacion.
+- Vibraciones
+- Percusion
+- MP disminuido
+- Frote
+- Lateralizacion traqueal (neumotorax tension)
+- Saturacion.
 
 ### Sintesis oral para decir en comision
 > "Nodulo solitario, segun Fleischner y riesgo: vigilancia o PET/biopsia. Derrame pleural: toracocentesis con Light (proteinas, LDH), bioquimica, citologia. Si neumotorax tension = descompresion + pleurostomia."
@@ -2015,7 +2768,10 @@ Vibraciones, percusion, MP disminuido, frote, lateralizacion traqueal (neumotora
 3. Derrame paraneumonico/empiema/maligno/cardiaco/hepatico/renal.
 
 ### Laboratorio inicial y que busco
-Hemograma, perfil basico, PCR; en derrame: liquido pleural (proteinas, LDH, glucosa, pH, citologico, ADA, cultivos).
+- Hemograma
+- Perfil basico
+- PCR
+- En derrame: liquido pleural (proteinas, LDH, glucosa, pH, citologico, ADA, cultivos).
 
 ### Imagenes / procedimientos y en que orden
 - **Rx torax + TAC torax** (caracterizar nodulo y derrame).
@@ -2025,7 +2781,7 @@ Hemograma, perfil basico, PCR; en derrame: liquido pleural (proteinas, LDH, gluc
 ### Manejo inicial por estabilidad
 - Nodulo solido <6 mm bajo riesgo: control por Fleischner.
 - Solido >8 mm o subsolido sospechoso: PET-CT, biopsia.
-- Empiema/derrame complicado: pleurostomia 24-32 Fr + ATB; videotoracoscopia si tabicado.
+- Empiema/derrame complicado: pleurostomia 24-32 Fr + ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o ampicilina/sulbactam **3 g EV c/6 h**; videotoracoscopia si tabicado.
 - Neumotorax: pleurostomia 5° EIC LAA con trampa de agua si grande/sintomatico.
 
 ### Links a patologias
@@ -2041,19 +2797,39 @@ Hemograma, perfil basico, PCR; en derrame: liquido pleural (proteinas, LDH, gluc
 Infeccion + neuropatia + EAOP. Wagner/Texas, ATB, debridamiento, descarga, evaluacion vascular. Osteomielitis: probe-to-bone (+) o RM. Amputacion segun extension/perfusion.
 
 ### Como llega el paciente
-DM cronico con ulcera, eritema, secrecion, mal olor, fiebre, dolor (a veces ausente por neuropatia).
+- DM cronico con ulcera, eritema, secrecion, mal olor, fiebre, dolor (a veces ausente por neuropatia).
 
 ### Anamnesis remota dirigida
-DM tiempo y control, neuropatia, EAOP, ulceras previas, tabaco, RT, ERC, cardiopatia.
+- DM tiempo y control
+- Neuropatia
+- EAOP
+- Ulceras previas
+- Tabaco
+- RT
+- ERC
+- Cardiopatia.
 
 ### Anamnesis proxima — agotar el motivo
-Ulcera (tiempo, cuidado), trauma, calzado, fiebre, secrecion, dolor en reposo (isquemia).
+- Ulcera (tiempo, cuidado)
+- Trauma
+- Calzado
+- Fiebre
+- Secrecion
+- Dolor en reposo (isquemia).
 
 ### Examen fisico dirigido
-Ulcera (profundidad, exposicion ósea/tendones), eritema, calor, secrecion, crepito (gas), pulsos pedios/tibiales, ITB, sensibilidad (monofilamento, vibracion), deformidades.
+- Ulcera (profundidad, exposicion ósea/tendones)
+- Eritema
+- Calor
+- Secrecion
+- Crepito (gas)
+- Pulsos pedios/tibiales
+- ITB
+- Sensibilidad (monofilamento, vibracion)
+- Deformidades.
 
 ### Sintesis oral para decir en comision
-> "DM con ulcera infectada Wagner X. ATB segun severidad (leve VO, severa EV amplio), debridamiento, descarga, evaluacion vascular (ITB, eco Doppler), control glicemico estricto. Si osteomielitis = ATB prolongado + reseccion ósea."
+> "DM con ulcera infectada Wagner X. Leve: amoxi/clav 875/125 mg VO c/12 h; moderada/severa: ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h o pip-tazo 4,5 g EV c/6-8 h. Debridamiento, descarga, evaluacion vascular (ITB, eco Doppler), control glicemico estricto. Si osteomielitis = ATB prolongado + reseccion ósea."
 
 ### Diferenciales priorizados
 1. [[#P67 Pie diabetico|Pie diabetico infectado]].
@@ -2063,7 +2839,15 @@ Ulcera (profundidad, exposicion ósea/tendones), eritema, calor, secrecion, crep
 5. [[#P38 Fasceitis necrotizante y Fournier|Fasceitis]].
 
 ### Laboratorio inicial y que busco
-Hemograma, PCR, VHS, glicemia/HbA1c, funcion renal, ELP, hemocultivos si sepsis, cultivos profundos (no superficiales), Rx pie.
+- Hemograma
+- PCR
+- VHS
+- Glicemia/HbA1c
+- Funcion renal
+- ELP
+- Hemocultivos si sepsis
+- Cultivos profundos (no superficiales)
+- Rx pie.
 
 ### Imagenes / procedimientos y en que orden
 - Rx pie (osteomielitis, gas, fractura).
@@ -2072,7 +2856,7 @@ Hemograma, PCR, VHS, glicemia/HbA1c, funcion renal, ELP, hemocultivos si sepsis,
 
 ### Manejo inicial por estabilidad
 - **Leve (IDSA 1-2)**: amoxi/clav 875/125 VO c/12 h o cefalexina por 7-14 d.
-- **Moderada/severa**: ceftriaxona + metronidazol o pip-tazo 4,5 g EV c/8 h ± vancomicina si SARM/grave.
+- **Moderada/severa**: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h** ± vancomicina **15-20 mg/kg EV c/8-12 h** si SARM/grave.
 - **Debridamiento**, descarga (descalce, plantilla, bota).
 - Control glicemico, ferritina, HbA1c.
 - Vascular: revascularizar antes de cerrar plan.
@@ -2091,23 +2875,30 @@ Hemograma, PCR, VHS, glicemia/HbA1c, funcion renal, ELP, hemocultivos si sepsis,
 Hematuria macroscopica = **cancer urotelial hasta probar lo contrario** (especialmente fumador, >50, total indolora). UroTAC + cistoscopia + citologia.
 
 ### Como llega el paciente
-Orina con sangre, con/sin coagulos, asintomatica o con dolor/RAO por coagulos.
+- Orina con sangre, con/sin coagulos, asintomatica o con dolor/RAO por coagulos.
 
 ### Anamnesis remota dirigida
-| Antecedente | Por que importa |
-|---|---|
-| Tabaco, edad >50, hombre | Cancer vesical |
-| Arsenico (norte de Chile), tintes/anilinas, ciclofosfamida | Cancer vesical |
-| Litiasis previa, ITU recurrente | Diferencial |
-| HBP conocida | Diferencial / mimico |
-| Anticoagulantes, AINE | Modifica patron |
-| RT pelviana | Cistitis actinica/cancer |
+- **Tabaco, edad >50, hombre**: Cancer vesical
+- **Arsenico (norte de Chile), tintes/anilinas, ciclofosfamida**: Cancer vesical
+- **Litiasis previa, ITU recurrente**: Diferencial
+- **HBP conocida**: Diferencial / mimico
+- **Anticoagulantes, AINE**: Modifica patron
+- **RT pelviana**: Cistitis actinica/cancer
 
 ### Anamnesis proxima — agotar el motivo
-Inicio (terminal = cuello vesical/prostata; inicial = uretra; total = vejiga/superior), coagulos (vesical), dolor lumbar (calculo, tumor), disuria (ITU, prostatitis), baja peso, sintomas LUTS.
+- Inicio (terminal = cuello vesical/prostata; inicial = uretra; total = vejiga/superior)
+- Coagulos (vesical)
+- Dolor lumbar (calculo, tumor)
+- Disuria (ITU, prostatitis)
+- Baja peso
+- Sintomas LUTS.
 
 ### Examen fisico dirigido
-Globo, masa lumbar/abdominal, tacto rectal (prostata, masa), examen genital, ganglios.
+- Globo
+- Masa lumbar/abdominal
+- Tacto rectal (prostata, masa)
+- Examen genital
+- Ganglios.
 
 ### Sintesis oral para decir en comision
 > "Paciente fumador con hematuria total indolora = cancer urotelial vesical hasta probar lo contrario. Pido **uroTAC** + **cistoscopia** + **citologia urinaria** + OC/urocultivo. GES 72 cancer vesical."
@@ -2122,7 +2913,13 @@ Globo, masa lumbar/abdominal, tacto rectal (prostata, masa), examen genital, gan
 7. [[#P53 Trauma uretral y cistostomia|Trauma uretral]].
 
 ### Laboratorio inicial y que busco
-**OC + urocultivo**, citologia urinaria, hemograma, INR (si TACO), creatinina, PSA, BUN.
+- **OC + urocultivo**
+- Citologia urinaria
+- Hemograma
+- INR (si TACO)
+- Creatinina
+- PSA
+- BUN.
 
 ### Imagenes / procedimientos y en que orden
 - **UroTAC** (TC trifasica) gold standard.
@@ -2148,16 +2945,28 @@ Globo, masa lumbar/abdominal, tacto rectal (prostata, masa), examen genital, gan
 APE elevado: **repetir** + APE libre + tacto rectal. Causas (prostatitis, ITU, eyaculacion, RAO, instrumentacion, bicicleta). Si persiste o hay sospecha, **RM multiparametrica** y biopsia dirigida.
 
 ### Como llega el paciente
-Hallazgo en screening o LUTS. Asintomatico habitualmente.
+- Hallazgo en screening o LUTS. Asintomatico habitualmente.
 
 ### Anamnesis remota dirigida
-Edad, antecedente familiar de cancer prostata, BRCA, etnia, ITU/prostatitis, instrumentacion (sonda/biopsia), sintomas LUTS, RAO, eyaculacion reciente, bicicleta.
+- Edad
+- Antecedente familiar de cancer prostata
+- BRCA
+- Etnia
+- ITU/prostatitis
+- Instrumentacion (sonda/biopsia)
+- Sintomas LUTS
+- RAO
+- Eyaculacion reciente
+- Bicicleta.
 
 ### Anamnesis proxima — agotar el motivo
-Sintomas LUTS, dolor pelvico, hematuria, hemospermia.
+- Sintomas LUTS
+- Dolor pelvico
+- Hematuria
+- Hemospermia.
 
 ### Examen fisico dirigido
-**TR**: tamaño, consistencia (lisa = HBP; nodulo, dura, irregular = cancer), simetria.
+- **TR**: tamaño, consistencia (lisa = HBP; nodulo, dura, irregular = cancer), simetria.
 
 ### Sintesis oral para decir en comision
 > "APE elevado, primero repito APE en 4-6 sem evitando factores confusores (eyaculacion 48 h, sin instrumentacion, sin ITU). Calculo APE libre. Si persiste alto o TR sospechoso = **RM multiparametrica (PI-RADS)** y biopsia dirigida. Si confirma cancer, Gleason/ISUP/TNM, riesgo y plan."
@@ -2170,7 +2979,12 @@ Sintomas LUTS, dolor pelvico, hematuria, hemospermia.
 5. Causas funcionales (eyaculacion, bicicleta).
 
 ### Laboratorio inicial y que busco
-APE total, **APE libre** (>25% favorece HBP), creatinina, OC, urocultivo, FA si sospecha metastasis osea.
+- APE total
+- **APE libre** (>25% favorece HBP)
+- Creatinina
+- OC
+- Urocultivo
+- FA si sospecha metastasis osea.
 
 ### Imagenes / procedimientos y en que orden
 - **RNM prostatica multiparametrica** con PI-RADS.
@@ -2195,16 +3009,32 @@ APE total, **APE libre** (>25% favorece HBP), creatinina, OC, urocultivo, FA si 
 **Colico renal**: paciente inquieto, dolor colico flanco-genital, hematuria. Analgesia agresiva, **pieloTAC** (eco si embarazo), criterios de hospitalizacion: dolor refractario, AKI, monorrenia, sepsis.
 
 ### Como llega el paciente
-Dolor lumbar tipo colico irradiado a fosa iliaca, ingle, genitales; nauseas, vomitos, hematuria, polaquiuria.
+- Dolor lumbar tipo colico irradiado a fosa iliaca, ingle, genitales; nauseas, vomitos, hematuria, polaquiuria.
 
 ### Anamnesis remota dirigida
-Litiasis previa, deshidratacion, dieta (oxalato, sodio, proteinas), DM, hiperparatiroidismo, gota, ITU, monorrenia, embarazo, ciclos QT.
+- Litiasis previa
+- Deshidratacion
+- Dieta (oxalato, sodio, proteinas)
+- DM
+- Hiperparatiroidismo
+- Gota
+- ITU
+- Monorrenia
+- Embarazo
+- Ciclos QT.
 
 ### Anamnesis proxima — agotar el motivo
-Inicio, intensidad, fiebre (sospecha pionefrosis), oliguria/anuria (obstruccion bilateral o monorreno), vomitos.
+- Inicio
+- Intensidad
+- Fiebre (sospecha pionefrosis)
+- Oliguria/anuria (obstruccion bilateral o monorreno)
+- Vomitos.
 
 ### Examen fisico dirigido
-Inquietud motora, puño percusion lumbar, examen abdominal (descartar AAA en >60), examen genital.
+- Inquietud motora
+- Puño percusion lumbar
+- Examen abdominal (descartar AAA en >60)
+- Examen genital.
 
 ### Sintesis oral para decir en comision
 > "Paciente con colico renal tipico + microhematuria. Analgesia (ketoprofeno 100 mg EV o metamizol 1-2 g EV; opioide si refractario), **pieloTAC** sin contraste (oro). Si fiebre/AKI = hospitalizar. Si calculo <5 mm = expulsion espontanea con tamsulosina; 5-10 mm = considerar tamsulosina + control; >10 mm o impactado = derivar (ureteroscopia, LEC)."
@@ -2218,7 +3048,14 @@ Inquietud motora, puño percusion lumbar, examen abdominal (descartar AAA en >60
 6. Quiste ovarico complicado.
 
 ### Laboratorio inicial y que busco
-OC + urocultivo, hemograma, PCR, creatinina/BUN, ELP, beta-hCG, calcio/PTH si recurrente, acido urico.
+- OC + urocultivo
+- Hemograma
+- PCR
+- Creatinina/BUN
+- ELP
+- Beta-hCG
+- Calcio/PTH si recurrente
+- Acido urico.
 
 ### Imagenes / procedimientos y en que orden
 - **PieloTAC** sin contraste (gold standard).
@@ -2228,7 +3065,7 @@ OC + urocultivo, hemograma, PCR, creatinina/BUN, ELP, beta-hCG, calcio/PTH si re
 ### Manejo inicial por estabilidad
 - **Estable**: analgesia agresiva, hidratacion, antiemetico, **tamsulosina 0,4 mg VO/dia** (ureter distal <10 mm), control segun calculo.
 - **Hospitalizar** si: dolor refractario, vomitos persistentes, AKI, monorrenia, sepsis, embarazo, calculo >10 mm.
-- **Sepsis + obstruccion = drenaje urgente JJ o nefrostomia + ATB**, calculo despues.
+- **Sepsis + obstruccion = drenaje urgente JJ o nefrostomia + ceftriaxona 2 g EV c/24 h o pip-tazo 4,5 g EV c/6-8 h**, calculo despues.
 - **AINE contraindicado en AKI/ERC severa, embarazo 3T, alergia, ulcera activa**.
 
 ### Links a patologias
@@ -2244,16 +3081,34 @@ OC + urocultivo, hemograma, PCR, creatinina/BUN, ELP, beta-hCG, calcio/PTH si re
 **Retencion aguda de orina**: globo vesical, dolor suprapubico, no orina. Causa #1 = HBP. Sondaje uretrovesical; si trauma uretral con sangre en meato → uretrografia antes.
 
 ### Como llega el paciente
-Dolor suprapubico, no puede orinar, ansiedad, antecedente HBP/cirugia/anestesia/farmacos.
+- Dolor suprapubico, no puede orinar, ansiedad, antecedente HBP/cirugia/anestesia/farmacos.
 
 ### Anamnesis remota dirigida
-HBP, LUTS, RAO previa, instrumentacion, anestesia raquidea, cirugia reciente, opioides/anticolinergicos, alcohol, ITU, hematuria, trauma pelvico/perineal.
+- HBP
+- LUTS
+- RAO previa
+- Instrumentacion
+- Anestesia raquidea
+- Cirugia reciente
+- Opioides/anticolinergicos
+- Alcohol
+- ITU
+- Hematuria
+- Trauma pelvico/perineal.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, dolor, hematuria, fiebre, traumatismo.
+- Tiempo
+- Dolor
+- Hematuria
+- Fiebre
+- Traumatismo.
 
 ### Examen fisico dirigido
-Globo vesical (matidez/masa suprapubica), TR (prostata), examen genital, sangre en meato (no sondar), perine.
+- Globo vesical (matidez/masa suprapubica)
+- TR (prostata)
+- Examen genital
+- Sangre en meato (no sondar)
+- Perine.
 
 ### Sintesis oral para decir en comision
 > "RAO con globo vesical. Si sin trauma: sonda uretrovesical 16-18 Fr (Coude si HBP grande). Vacio gradual o continuo, vigilar diuresis postobstructiva. Tamsulosina 0,4 mg/dia. Retiro de sonda 3-7 dias. Si fracasa = cirugia."
@@ -2267,7 +3122,9 @@ Globo vesical (matidez/masa suprapubica), TR (prostata), examen genital, sangre 
 6. Farmacos.
 
 ### Laboratorio inicial y que busco
-Creatinina, OC + urocultivo, PSA solo despues de drenar y resolver.
+- Creatinina
+- OC + urocultivo
+- PSA solo despues de drenar y resolver.
 
 ### Imagenes / procedimientos y en que orden
 - Eco vesical (residuo, globo).
@@ -2295,16 +3152,26 @@ Creatinina, OC + urocultivo, PSA solo despues de drenar y resolver.
 Masa testicular = **cancer hasta probar lo contrario**. Eco Doppler, AFP/beta-hCG/LDH, TAC TAP, **orquiectomia inguinal radical (no PAF, no acceso escrotal)**.
 
 ### Como llega el paciente
-Hombre joven (15-35 a) con masa indolora o aumento de volumen, sensacion de pesadez.
+- Hombre joven (15-35 a) con masa indolora o aumento de volumen, sensacion de pesadez.
 
 ### Anamnesis remota dirigida
-Criptorquidia (orquidopexia previa), Klinefelter, hipospadias, antecedente familiar de cancer testicular, exposicion in utero a estrogenos.
+- Criptorquidia (orquidopexia previa)
+- Klinefelter
+- Hipospadias
+- Antecedente familiar de cancer testicular
+- Exposicion in utero a estrogenos.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, crecimiento, dolor, ginecomastia, baja peso, sintomas respiratorios (metastasis pulmonar), dolor lumbar (retroperitoneal).
+- Tiempo
+- Crecimiento
+- Dolor
+- Ginecomastia
+- Baja peso
+- Sintomas respiratorios (metastasis pulmonar)
+- Dolor lumbar (retroperitoneal).
 
 ### Examen fisico dirigido
-**Palpacion bimanual** comparando con contralateral: nodulo duro, intratesticular, no transilumina. Diferenciar de hidrocele, varicocele, espermatocele. Buscar adenopatias supraclaviculares, ginecomastia.
+- **Palpacion bimanual** comparando con contralateral: nodulo duro, intratesticular, no transilumina. Diferenciar de hidrocele, varicocele, espermatocele. Buscar adenopatias supraclaviculares, ginecomastia.
 
 ### Sintesis oral para decir en comision
 > "Hombre joven con masa testicular dura, intratesticular, no transilumina. Pido **eco Doppler escrotal** + **AFP, beta-hCG, LDH**. Etapificacion con TAC TAP. **Orquiectomia inguinal radical** con clampaje precoz de cordon, no PAF, no acceso escrotal."
@@ -2318,7 +3185,10 @@ Tiempo, crecimiento, dolor, ginecomastia, baja peso, sintomas respiratorios (met
 6. [[#P55 Dolor testicular agudo y torsion|Torsion]] (dolor agudo, no masa).
 
 ### Laboratorio inicial y que busco
-**AFP** (no seminoma), **beta-hCG** (no seminoma, raro seminoma), **LDH** (carga tumoral). Hemograma, perfil basico.
+- **AFP** (no seminoma)
+- **beta-hCG** (no seminoma, raro seminoma)
+- **LDH** (carga tumoral). Hemograma
+- Perfil basico.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco Doppler escrotal** primer paso.
@@ -2342,22 +3212,38 @@ Tiempo, crecimiento, dolor, ginecomastia, baja peso, sintomas respiratorios (met
 ## M42 Dolor lumbar + fiebre
 
 ### Resumen rapido
-**PNA / pionefrosis / litiasis infectada**. Sepsis urinaria + obstruccion = **drenaje urgente** (JJ o nefrostomia) + ATB. UCI si shock.
+**PNA / pionefrosis / litiasis infectada**. Sepsis urinaria + obstruccion = **drenaje urgente** (JJ o nefrostomia) + ceftriaxona 2 g EV c/24 h o pip-tazo 4,5 g EV c/6-8 h si grave. UCI si shock.
 
 ### Como llega el paciente
-Fiebre alta, calofrios, dolor lumbar, vomitos, deshidratacion, posible shock. Mujer joven con PNA o anciano con litiasis impactada infectada.
+- Fiebre alta, calofrios, dolor lumbar, vomitos, deshidratacion, posible shock. Mujer joven con PNA o anciano con litiasis impactada infectada.
 
 ### Anamnesis remota dirigida
-Litiasis previa, JJ, nefrostomia, ITU recurrente, DM, embarazo, IS.
+- Litiasis previa
+- JJ
+- Nefrostomia
+- ITU recurrente
+- DM
+- Embarazo
+- IS.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, fiebre, calofrios, sintomas urinarios, dolor lumbar, vomitos, oliguria.
+- Tiempo
+- Fiebre
+- Calofrios
+- Sintomas urinarios
+- Dolor lumbar
+- Vomitos
+- Oliguria.
 
 ### Examen fisico dirigido
-Vitales (sepsis), puño percusion lumbar +, abdomen, examen genital, signos de deshidratacion.
+- Vitales (sepsis)
+- Puño percusion lumbar +
+- Abdomen
+- Examen genital
+- Signos de deshidratacion.
 
 ### Sintesis oral para decir en comision
-> "Sepsis urinaria con dolor lumbar y antecedente de litiasis = pionefrosis hasta probar lo contrario. Hemocultivos, urocultivo, ATB amplio (ceftriaxona o pip-tazo) precoz, fluidos, **drenaje urgente JJ o nefrostomia**, UCI si shock. Manejo del calculo despues."
+> "Sepsis urinaria con dolor lumbar y antecedente de litiasis = pionefrosis hasta probar lo contrario. Hemocultivos, urocultivo, ATB precoz (ceftriaxona 2 g EV c/24 h o pip-tazo 4,5 g EV c/6-8 h; agregar amikacina 15-20 mg/kg EV x 1 si shock/multi-R), fluidos, **drenaje urgente JJ o nefrostomia**, UCI si shock. Manejo del calculo despues."
 
 ### Diferenciales priorizados
 1. [[#P52 Litiasis infectada y pionefrosis|Pionefrosis / litiasis infectada]].
@@ -2367,7 +3253,16 @@ Vitales (sepsis), puño percusion lumbar +, abdomen, examen genital, signos de d
 5. [[#P40 Sepsis y shock septico|Sepsis de otro foco]].
 
 ### Laboratorio inicial y que busco
-Hemograma, PCR, **hemocultivos x 2**, urocultivo, OC, lactato, gases, BUN/creatinina, ELP, glicemia.
+- Hemograma
+- PCR
+- **hemocultivos x 2**
+- Urocultivo
+- OC
+- Lactato
+- Gases
+- BUN/creatinina
+- ELP
+- Glicemia.
 
 ### Imagenes / procedimientos y en que orden
 - **PieloTAC** o TAC con contraste (si funcion renal lo permite): obstruccion, calculo, gas, absceso.
@@ -2392,16 +3287,32 @@ Hemograma, PCR, **hemocultivos x 2**, urocultivo, OC, lactato, gases, BUN/creati
 **HBP** con LUTS. IPSS, TR, PSA, uroflujometria, residuo, eco. Tratamiento medico (alfabloqueador, 5ARI) o quirurgico (RTU-P, HoLEP, adenomectomia).
 
 ### Como llega el paciente
-Hombre >50 con sintomas miccionales: vaciado (chorro debil, vacilacion, esfuerzo, intermitencia, goteo, residuo) y/o llenado (frecuencia, urgencia, nicturia, urgeincontinencia).
+- Hombre >50 con sintomas miccionales: vaciado (chorro debil, vacilacion, esfuerzo, intermitencia, goteo, residuo) y/o llenado (frecuencia, urgencia, nicturia, urgeincontinencia).
 
 ### Anamnesis remota dirigida
-DM, HTA, cardiopatia, ACV, parkinson (vejiga neurogenica), instrumentacion uretral, RT pelviana, farmacos.
+- DM
+- HTA
+- Cardiopatia
+- ACV
+- Parkinson (vejiga neurogenica)
+- Instrumentacion uretral
+- RT pelviana
+- Farmacos.
 
 ### Anamnesis proxima — agotar el motivo
-Sintomas LUTS, IPSS, hematuria, RAO previa, ITU, dolor.
+- Sintomas LUTS
+- IPSS
+- Hematuria
+- RAO previa
+- ITU
+- Dolor.
 
 ### Examen fisico dirigido
-Globo, TR (tamaño, consistencia, nodulo), examen perineal, sensibilidad perineal, tono esfinter.
+- Globo
+- TR (tamaño, consistencia, nodulo)
+- Examen perineal
+- Sensibilidad perineal
+- Tono esfinter.
 
 ### Sintesis oral para decir en comision
 > "Hombre 60 con LUTS moderado, IPSS 12, prostata grande lisa al TR, PSA 4. Pido OC, urocultivo, creatinina, uroflujometria con residuo, eco. Inicio **tamsulosina 0,4 mg/dia**; si prostata >40 cc, agrego **dutasteride 0,5 mg/dia**. Cirugia si refractario, RAO recurrente, hematuria persistente, calculos vesicales o uropatia obstructiva."
@@ -2415,7 +3326,11 @@ Globo, TR (tamaño, consistencia, nodulo), examen perineal, sensibilidad perinea
 6. Cancer vesical en piso.
 
 ### Laboratorio inicial y que busco
-OC, urocultivo, creatinina, **PSA**, glicemia.
+- OC
+- Urocultivo
+- Creatinina
+- **PSA**
+- Glicemia.
 
 ### Imagenes / procedimientos y en que orden
 - **Uroflujometria + residuo postmiccional**.
@@ -2442,16 +3357,25 @@ OC, urocultivo, creatinina, **PSA**, glicemia.
 **Torsion testicular** = emergencia (<6 h conserva). Adolescente/joven, dolor agudo, testiculo alto/horizontal, ausencia de reflejo cremasteriano. Si alta sospecha = pabellon **sin esperar eco**.
 
 ### Como llega el paciente
-Adolescente/joven con dolor testicular subito, intenso, nauseas, posible vomito.
+- Adolescente/joven con dolor testicular subito, intenso, nauseas, posible vomito.
 
 ### Anamnesis remota dirigida
-Episodios previos, criptorquidia, traumatismo, deportes.
+- Episodios previos
+- Criptorquidia
+- Traumatismo
+- Deportes.
 
 ### Anamnesis proxima — agotar el motivo
-Inicio (subito = torsion; gradual = orquiepididimitis), traumatismo, fiebre, sintomas urinarios.
+- Inicio (subito = torsion; gradual = orquiepididimitis)
+- Traumatismo
+- Fiebre
+- Sintomas urinarios.
 
 ### Examen fisico dirigido
-Testiculo alto, horizontal, doloroso, sin reflejo cremasteriano. Prehn negativo (elevar testiculo NO alivia). Eritema escrotal tardio.
+- Testiculo alto
+- Horizontal
+- Doloroso
+- Sin reflejo cremasteriano. Prehn negativo (elevar testiculo NO alivia). Eritema escrotal tardio.
 
 ### Sintesis oral para decir en comision
 > "Adolescente con dolor testicular subito, testiculo alto sin reflejo cremasteriano = torsion. Si alta sospecha y no hay eco rapidamente disponible: **pabellon**. Eco Doppler solo si no retrasa. **Orquidopexia bilateral**; si necrosado: orquiectomia."
@@ -2465,7 +3389,8 @@ Testiculo alto, horizontal, doloroso, sin reflejo cremasteriano. Prehn negativo 
 6. Hernia inguinoescrotal complicada.
 
 ### Laboratorio inicial y que busco
-OC + urocultivo (orquiepididimitis), hemograma.
+- OC + urocultivo (orquiepididimitis)
+- Hemograma.
 
 ### Imagenes / procedimientos y en que orden
 - **Eco Doppler testicular** (solo si no retrasa cirugia): ausencia de flujo = torsion.
@@ -2489,16 +3414,33 @@ OC + urocultivo (orquiepididimitis), hemograma.
 **Uretritis ITS** (gonocoo / clamidia). NAAT, manejo sindromatico, tratar pareja, screening VIH/sifilis. Diferenciar de prostatitis.
 
 ### Como llega el paciente
-Hombre con secrecion uretral, disuria, prurito uretral; mujer con sintomas urinarios bajos (pero hablar de uretritis es mas tipico de hombres).
+- Hombre con secrecion uretral, disuria, prurito uretral; mujer con sintomas urinarios bajos (pero hablar de uretritis es mas tipico de hombres).
 
 ### Anamnesis remota dirigida
-Conducta sexual, parejas nuevas/multiples, sin condon, ITS previas, VIH, dolor pelvico, instrumentacion.
+- Conducta sexual
+- Parejas nuevas/multiples
+- Sin condon
+- ITS previas
+- VIH
+- Dolor pelvico
+- Instrumentacion.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo, secrecion (purulenta = gonococo; serosa = clamidia), dolor, fiebre, sintomas sistemicos, dolor testicular, sintomas perianales.
+- Tiempo
+- Secrecion (purulenta = gonococo; serosa = clamidia)
+- Dolor
+- Fiebre
+- Sintomas sistemicos
+- Dolor testicular
+- Sintomas perianales.
 
 ### Examen fisico dirigido
-Genital: secrecion, eritema; testiculos (orquiepididimitis), perine (chancro), boca/faringe, ano.
+- Genital: secrecion
+- Eritema
+- Testiculos (orquiepididimitis)
+- Perine (chancro)
+- Boca/faringe
+- Ano.
 
 ### Sintesis oral para decir en comision
 > "Hombre joven con uretritis = ITS. Pido **NAAT gonococo + clamidia**, VIH, sifilis (RPR/VDRL), HBV. Tratamiento sindromatico: **ceftriaxona 500 mg IM x 1 dosis + doxiciclina 100 mg VO c/12 h x 7 d**. Tratar pareja. Notificar."
@@ -2511,7 +3453,12 @@ Genital: secrecion, eritema; testiculos (orquiepididimitis), perine (chancro), b
 5. Reactivas (Reiter).
 
 ### Laboratorio inicial y que busco
-NAAT, VIH, sifilis, HBV/HCV, OC + urocultivo, hemograma si fiebre.
+- NAAT
+- VIH
+- Sifilis
+- HBV/HCV
+- OC + urocultivo
+- Hemograma si fiebre.
 
 ### Imagenes / procedimientos y en que orden
 - Habitualmente no se requieren.
@@ -2535,16 +3482,24 @@ NAAT, VIH, sifilis, HBV/HCV, OC + urocultivo, hemograma si fiebre.
 **Bosniak**: I y II benignos (control); IIF vigilancia; III/IV cirugia (alto riesgo cancer renal).
 
 ### Como llega el paciente
-Hallazgo en eco/TAC por otra causa.
+- Hallazgo en eco/TAC por otra causa.
 
 ### Anamnesis remota dirigida
-Edad, ERC, antecedentes oncologicos, riñon poliquistico familiar, hematuria.
+- Edad
+- ERC
+- Antecedentes oncologicos
+- Riñon poliquistico familiar
+- Hematuria.
 
 ### Anamnesis proxima — agotar el motivo
-Sintomas urinarios, dolor lumbar, hematuria, baja peso.
+- Sintomas urinarios
+- Dolor lumbar
+- Hematuria
+- Baja peso.
 
 ### Examen fisico dirigido
-Habitualmente normal; masa lumbar si grande.
+- Habitualmente normal
+- Masa lumbar si grande.
 
 ### Sintesis oral para decir en comision
 > "Quiste renal incidental. Si por eco no es claramente simple, pido **TAC con contraste o RNM**. Clasifico Bosniak: I y II = control; IIF = control imagenologico anual; III = cirugia conservadora; IV = cancer renal hasta probar lo contrario, nefrectomia parcial/radical."
@@ -2557,7 +3512,10 @@ Habitualmente normal; masa lumbar si grande.
 5. Pseudoquiste post-traumatico.
 
 ### Laboratorio inicial y que busco
-Creatinina, OC, hemograma; estudios oncologicos si Bosniak III/IV.
+- Creatinina
+- OC
+- Hemograma
+- Estudios oncologicos si Bosniak III/IV.
 
 ### Imagenes / procedimientos y en que orden
 - Eco para detectar.
@@ -2583,16 +3541,36 @@ Creatinina, OC, hemograma; estudios oncologicos si Bosniak III/IV.
 Evaluacion preanestesica: **ASA**, capacidad funcional (METs), examenes dirigidos, optimizacion de comorbilidad, ayuno, alergias, farmacos, antecedentes anestesicos.
 
 ### Como llega el paciente
-Paciente programado o de urgencia con comorbilidad (HTA, DM, cardiopatia, EPOC, ERC, anticoagulado, obeso, OSA).
+- Paciente programado o de urgencia con comorbilidad (HTA, DM, cardiopatia, EPOC, ERC, anticoagulado, obeso, OSA).
 
 ### Anamnesis remota dirigida
-Comorbilidades, grado control, capacidad funcional (subir 2 pisos = 4 METs), eventos cardiovasculares, fragilidad, ASA basal, anestesias previas y sus complicaciones (HTM, despertar, NVPO).
+- Comorbilidades
+- Grado control
+- Capacidad funcional (subir 2 pisos = 4 METs)
+- Eventos cardiovasculares
+- Fragilidad
+- ASA basal
+- Anestesias previas y sus complicaciones (HTM, despertar, NVPO).
 
 ### Anamnesis proxima — agotar el motivo
-Tipo de cirugia y urgencia, ayuno, alergias, farmacos (anticoagulantes, antiagregantes, IECA, ADO, GLP1, hipoglicemiantes), embarazo, drogas/OH/tabaco, ITS, alergia latex.
+- Tipo de cirugia y urgencia
+- Ayuno
+- Alergias
+- Farmacos (anticoagulantes, antiagregantes, IECA, ADO, GLP1, hipoglicemiantes)
+- Embarazo
+- Drogas/OH/tabaco
+- ITS
+- Alergia latex.
 
 ### Examen fisico dirigido
-Vitales, peso/talla/IMC, via aerea (Mallampati, apertura oral, distancia tiromentoniana, movilidad cervical, dientes, barba), ACP, pulmonar, abdominal, neurologico, sitios de acceso vascular y neuroaxial.
+- Vitales
+- Peso/talla/IMC
+- Via aerea (Mallampati, apertura oral, distancia tiromentoniana, movilidad cervical, dientes, barba)
+- ACP
+- Pulmonar
+- Abdominal
+- Neurologico
+- Sitios de acceso vascular y neuroaxial.
 
 ### Sintesis oral para decir en comision
 > "Paciente para [cirugia], ASA [II/III/IV] por [comorbilidad]. Capacidad funcional [≥/<4 METs]. Solicito ECG, hemograma, perfil bioquimico, ELP, glicemia, INR si TACO; si MET <4 + cirugia mayor, evaluacion cardiologica. Optimizo comorbilidad antes de electiva."
@@ -2605,7 +3583,15 @@ Vitales, peso/talla/IMC, via aerea (Mallampati, apertura oral, distancia tiromen
 5. Riesgo NVPO (Apfel).
 
 ### Laboratorio inicial y que busco
-Segun edad/comorbilidad: hemograma, bioquimica, ELP, glicemia, INR/TTPK, ECG, Rx torax si aplica, gases, eco/coronariografia segun perfil.
+- Segun edad/comorbilidad: hemograma
+- Bioquimica
+- ELP
+- Glicemia
+- INR/TTPK
+- ECG
+- Rx torax si aplica
+- Gases
+- Eco/coronariografia segun perfil.
 
 ### Imagenes / procedimientos y en que orden
 - Segun riesgo cardiovascular y tipo de cirugia.
@@ -2632,13 +3618,21 @@ Segun edad/comorbilidad: hemograma, bioquimica, ELP, glicemia, INR/TTPK, ECG, Rx
 **LEMON / Mallampati / Cormack**. Plan A/B/C/D, videolaringoscopio, supraglotico, cricotiroidotomia. Capnografia confirma tubo.
 
 ### Como llega el paciente
-Paciente para anestesia general; predictores anatomicos o antecedentes.
+- Paciente para anestesia general; predictores anatomicos o antecedentes.
 
 ### Anamnesis remota dirigida
-Intubaciones dificiles previas, tumores cuello, RT, SAOS, artritis cervical, embarazo, obesidad, traqueotomia, sindromes (Pierre-Robin, Treacher-Collins).
+- Intubaciones dificiles previas
+- Tumores cuello
+- RT
+- SAOS
+- Artritis cervical
+- Embarazo
+- Obesidad
+- Traqueotomia
+- Sindromes (Pierre-Robin, Treacher-Collins).
 
 ### Anamnesis proxima — agotar el motivo
-Sintomas via aerea (estridor, ortopnea, ronquera).
+- Sintomas via aerea (estridor, ortopnea, ronquera).
 
 ### Examen fisico dirigido
 - **L**ook (caracteristicas anatomicas, barba, micrognatia, macroglosia, tumor).
@@ -2657,7 +3651,7 @@ Sintomas via aerea (estridor, ortopnea, ronquera).
 3. Distorsion postraumatica.
 
 ### Laboratorio inicial y que busco
-Segun cirugia.
+- Segun cirugia.
 
 ### Imagenes / procedimientos y en que orden
 - TAC cuello/laringe si tumor/absceso.
@@ -2681,16 +3675,27 @@ Segun cirugia.
 **Anafilaxia perioperatoria**. Adrenalina **primero**, retirar gatillante, fluidos, oxigeno, broncodilatador, corticoide/antihistaminico (coadyuvantes), UCI/UTI.
 
 ### Como llega el paciente
-Hipotension subita post induccion, broncoespasmo, eritema, edema, compromiso via aerea, taquicardia.
+- Hipotension subita post induccion, broncoespasmo, eritema, edema, compromiso via aerea, taquicardia.
 
 ### Anamnesis remota dirigida
-Alergias (latex, BNM, ATB, contraste, antiseptico), atopia, alimentos (mariscos), espina bifida (latex), anestesias previas con reacciones, mastocitosis.
+- Alergias (latex, BNM, ATB, contraste, antiseptico)
+- Atopia
+- Alimentos (mariscos)
+- Espina bifida (latex)
+- Anestesias previas con reacciones
+- Mastocitosis.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo desde gatillante, sintomas (cutaneos, respiratorios, cardiovasculares).
+- Tiempo desde gatillante
+- Sintomas (cutaneos, respiratorios, cardiovasculares).
 
 ### Examen fisico dirigido
-Vitales, eritema, edema labios/parpados, broncoespasmo, hipotension, urticaria.
+- Vitales
+- Eritema
+- Edema labios/parpados
+- Broncoespasmo
+- Hipotension
+- Urticaria.
 
 ### Sintesis oral para decir en comision
 > "Anafilaxia grado III: hipotension + broncoespasmo. **Adrenalina IM 0,5 mg muslo (o EV titulado 10-100 mcg en pabellon)**, retiro gatillante, oxigeno 100%, **cristaloide 30 mL/kg**, broncodilatador (salbutamol nebulizado), corticoide (hidrocortisona 200 mg EV), antihistaminico (clorfenamina 10 mg + ranitidina). Pedir ayuda. UCI."
@@ -2704,7 +3709,10 @@ Vitales, eritema, edema labios/parpados, broncoespasmo, hipotension, urticaria.
 6. Sepsis.
 
 ### Laboratorio inicial y que busco
-Triptasa serica (1, 4, 24 h) confirma; gases, ELP, lactato.
+- Triptasa serica (1, 4, 24 h) confirma
+- Gases
+- ELP
+- Lactato.
 
 ### Imagenes / procedimientos y en que orden
 - Confirmar via aerea, capnografia.
@@ -2731,16 +3739,28 @@ Triptasa serica (1, 4, 24 h) confirma; gases, ELP, lactato.
 **Raquidea / epidural**. Indicaciones (cirugia infraumbilical, cesarea, postop), contraindicaciones absolutas (rechazo, infeccion local, coagulopatia, shock, HTE), relativas (anticoagulado, plaquetas <80K, sepsis, deformidad).
 
 ### Como llega el paciente
-Paciente para cirugia infraumbilical/parto/RTU/extremidad inferior.
+- Paciente para cirugia infraumbilical/parto/RTU/extremidad inferior.
 
 ### Anamnesis remota dirigida
-Anticoagulantes (HBPM 12 h, HNF 4 h, ASA permite, clopidogrel 7 d, DOAC 24-72 h), plaquetas, INR, coagulopatia, infeccion en sitio puncion, cirugia columna previa, sepsis, neuropatia, columna deformada.
+- Anticoagulantes (HBPM 12 h, HNF 4 h, ASA permite, clopidogrel 7 d, DOAC 24-72 h)
+- Plaquetas
+- INR
+- Coagulopatia
+- Infeccion en sitio puncion
+- Cirugia columna previa
+- Sepsis
+- Neuropatia
+- Columna deformada.
 
 ### Anamnesis proxima — agotar el motivo
-Sintomas neurologicos basales, dolor lumbar, alergias, expectativa.
+- Sintomas neurologicos basales
+- Dolor lumbar
+- Alergias
+- Expectativa.
 
 ### Examen fisico dirigido
-Columna (puntos de reparo, escoliosis, infeccion), neurologico de base.
+- Columna (puntos de reparo, escoliosis, infeccion)
+- Neurologico de base.
 
 ### Sintesis oral para decir en comision
 > "Paciente para [RTU/cesarea]. Raquidea con bupivacaina 0,5% hiperbarica 10-15 mg + fentanilo 25 mcg, en L3-L4 con tecnica aseptica. Vigilar PA, bradicardia, **sindrome post-RTU** si reabsorcion glicina. Reposo, control miccional, parche de sangre si cefalea pospuncion."
@@ -2751,10 +3771,13 @@ Columna (puntos de reparo, escoliosis, infeccion), neurologico de base.
 - Espinal-epidural combinada (CSE).
 
 ### Laboratorio inicial y que busco
-Hemograma, plaquetas, INR/TTPK, segun comorbilidad.
+- Hemograma
+- Plaquetas
+- INR/TTPK
+- Segun comorbilidad.
 
 ### Imagenes / procedimientos y en que orden
-Solo si patologia espinal compleja.
+- Solo si patologia espinal compleja.
 
 ### Manejo inicial por estabilidad
 - Posicion (sentado o decubito lateral), aseptica, anestesico local + opioide ± clonidina.
@@ -2775,16 +3798,30 @@ Solo si patologia espinal compleja.
 **Analgesia multimodal**: paracetamol + AINE + opioide segun escalera + bloqueos regionales. EVA, BIC, rescates. Ajustar en anciano/ERC.
 
 ### Como llega el paciente
-Postoperatorio con dolor variable.
+- Postoperatorio con dolor variable.
 
 ### Anamnesis remota dirigida
-ERC, hepatopatia, alergias, dolor cronico previo, opioide cronico, edad, fragilidad.
+- ERC
+- Hepatopatia
+- Alergias
+- Dolor cronico previo
+- Opioide cronico
+- Edad
+- Fragilidad.
 
 ### Anamnesis proxima — agotar el motivo
-EVA, ubicacion, caracter, factor agravante, respuesta a analgesia.
+- EVA
+- Ubicacion
+- Caracter
+- Factor agravante
+- Respuesta a analgesia.
 
 ### Examen fisico dirigido
-Vitales, sitio quirurgico, signos de complicacion, sedacion, depresion respiratoria.
+- Vitales
+- Sitio quirurgico
+- Signos de complicacion
+- Sedacion
+- Depresion respiratoria.
 
 ### Sintesis oral para decir en comision
 > "Postop con EVA 7. Multimodal: paracetamol 1 g EV c/6 h + ketoprofeno 100 mg EV c/8 h (si no contra) + morfina 2-4 mg EV titulada como rescate o BIC con PCA. Si abdominal mayor, considerar **TAP block** o epidural. Reevaluar EVA cada 4 h."
@@ -2797,7 +3834,7 @@ Vitales, sitio quirurgico, signos de complicacion, sedacion, depresion respirato
 5. Globo, distension.
 
 ### Laboratorio inicial y que busco
-Solo si sospecha complicacion.
+- Solo si sospecha complicacion.
 
 ### Imagenes / procedimientos y en que orden
 - Si dolor desproporcionado: descartar complicacion (eco, TAC).
@@ -2827,16 +3864,25 @@ Solo si sospecha complicacion.
 **ACLS adulto**: RCP de calidad, desfibrilar si ritmo desfibrilable, **adrenalina 1 mg EV c/3-5 min**, amiodarona 300 mg EV/IO en FV/TV refractaria, H y T (causas reversibles), capnografia/ETCO2 evalua calidad.
 
 ### Como llega el paciente
-Inconsciencia, ausencia de pulso, no respira o respira anormalmente. Puede ser intraop (Veress, vagal, anafilaxia, LAST).
+- Inconsciencia, ausencia de pulso, no respira o respira anormalmente. Puede ser intraop (Veress, vagal, anafilaxia, LAST).
 
 ### Anamnesis remota dirigida
-Causa probable, comorbilidad cardiaca/respiratoria/metabolica, drogas (anestesicos, anestesicos locales, opioides), marcapaso/desfibrilador, alergias.
+- Causa probable
+- Comorbilidad cardiaca/respiratoria/metabolica
+- Drogas (anestesicos, anestesicos locales, opioides)
+- Marcapaso/desfibrilador
+- Alergias.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo desde colapso, ritmo previo, RCP previo, contexto (intraop, hospitalizado, extrahospitalario), eventos disparadores (induccion anestesica, parto, manipulacion).
+- Tiempo desde colapso
+- Ritmo previo
+- RCP previo
+- Contexto (intraop, hospitalizado, extrahospitalario)
+- Eventos disparadores (induccion anestesica, parto, manipulacion).
 
 ### Examen fisico dirigido
-Pulso central <10 s, ritmo en monitor.
+- Pulso central <10 s
+- Ritmo en monitor.
 
 ### Sintesis oral para decir en comision
 > "PCR adulto. RCP 30:2 con compresiones 100-120/min, profundidad 5-6 cm, retroceso completo. Conecto monitor: si **FV/TVsP** → desfibrilar 200 J bifasico, RCP 2 min, reevaluar; **adrenalina 1 mg EV c/3-5 min**; amiodarona 300 mg si FV refractaria. Si asistolia/AESP → adrenalina precoz, RCP, buscar **H y T**. Capnografia confirma tubo y mide perfusion (ETCO2 >10)."
@@ -2846,7 +3892,12 @@ Pulso central <10 s, ritmo en monitor.
 **5T**: trombosis (TEP/IAM), tension neumotorax, taponamiento, toxicos, trauma.
 
 ### Laboratorio inicial y que busco
-Gases, ELP, glicemia, lactato, troponina, INR.
+- Gases
+- ELP
+- Glicemia
+- Lactato
+- Troponina
+- INR.
 
 ### Imagenes / procedimientos y en que orden
 - Eco (taponamiento, TEP, hipovolemia).
@@ -2873,16 +3924,24 @@ Gases, ELP, glicemia, lactato, troponina, INR.
 **SIR (Secuencia de Intubacion Rapida)**: 7P. Preoxigenar, droga sedante + paralizante en bolo, sin ventilar idealmente, presion cricoidea segun protocolo, intubacion rapida, confirmacion.
 
 ### Como llega el paciente
-Paciente con estomago lleno: trauma, obstruccion intestinal, embarazo >20 sem, peritonitis, TEC, quemado.
+- Paciente con estomago lleno: trauma, obstruccion intestinal, embarazo >20 sem, peritonitis, TEC, quemado.
 
 ### Anamnesis remota dirigida
-Comorbilidad, alergia, predictores VAD, ultima ingesta, farmacos.
+- Comorbilidad
+- Alergia
+- Predictores VAD
+- Ultima ingesta
+- Farmacos.
 
 ### Anamnesis proxima — agotar el motivo
-Razon de urgencia, riesgo aspiracion.
+- Razon de urgencia
+- Riesgo aspiracion.
 
 ### Examen fisico dirigido
-Via aerea, vitales, sat, vena.
+- Via aerea
+- Vitales
+- Sat
+- Vena.
 
 ### Sintesis oral para decir en comision
 > "Paciente con estomago lleno → SIR. **7P**: Preparacion (carro, capnografia, aspiracion Yankauer, plan B), Preoxigenacion (3-5 min FiO2 100%), Pretratamiento opcional (lidocaina, fentanilo), Paralisis con induccion (etomidato 0,3 mg/kg + succinilcolina 1-1,5 mg/kg o rocuronio 1,2 mg/kg), Posicion (olfateo + cabecera 25°), Pasaje del tubo + Postintubacion (capnografia, auscultacion, fijar)."
@@ -2895,7 +3954,7 @@ Via aerea, vitales, sat, vena.
 - Rocuronio 1,2 mg/kg como alternativa (sugammadex 16 mg/kg revierte).
 
 ### Laboratorio inicial y que busco
-Segun cirugia.
+- Segun cirugia.
 
 ### Imagenes / procedimientos y en que orden
 - Ninguno especifico.
@@ -2920,16 +3979,27 @@ Segun cirugia.
 **LAST**: prevencion (dosis maxima, aspiracion antes de inyectar, fraccionado), sintomas SNC (parestesias, mareo, convulsiones) y CV (arritmia, paro). **Detener inyeccion, ayuda, via aerea, benzodiazepina, Intralipid 20%**.
 
 ### Como llega el paciente
-Paciente recibiendo bloqueo regional/peridural/infiltracion que presenta sabor metalico, parestesias, mareo, convulsiones, arritmias o PCR.
+- Paciente recibiendo bloqueo regional/peridural/infiltracion que presenta sabor metalico, parestesias, mareo, convulsiones, arritmias o PCR.
 
 ### Anamnesis remota dirigida
-Anestesico usado (lidocaina, bupivacaina, ropivacaina), dosis acumulada, sitio, peso, ERC, hepatopatia.
+- Anestesico usado (lidocaina, bupivacaina, ropivacaina)
+- Dosis acumulada
+- Sitio
+- Peso
+- ERC
+- Hepatopatia.
 
 ### Anamnesis proxima — agotar el motivo
-Tiempo desde inyeccion, sintomas, dosis y concentracion.
+- Tiempo desde inyeccion
+- Sintomas
+- Dosis y concentracion.
 
 ### Examen fisico dirigido
-Conciencia, convulsiones, ritmo, PA, sat.
+- Conciencia
+- Convulsiones
+- Ritmo
+- PA
+- Sat.
 
 ### Sintesis oral para decir en comision
 > "Sospecha LAST: detengo inyeccion, ayuda, **manejo via aerea + O2 100%**, **benzodiacepina (midazolam 1-2 mg EV o lorazepam 2 mg EV) para convulsiones**, **Intralipid 20% bolo 1,5 mL/kg en 1 min + infusion 0,25 mL/kg/min** (max acumulado 12 mL/kg). Si PCR: ACLS modificado (sin lidocaina, dosis menores de adrenalina, NO vasopresina). UCI."
@@ -2942,7 +4012,11 @@ Conciencia, convulsiones, ritmo, PA, sat.
 5. Reaccion vasovagal.
 
 ### Laboratorio inicial y que busco
-Gases, ELP, niveles plasmaticos si disponibles, ECG, troponina.
+- Gases
+- ELP
+- Niveles plasmaticos si disponibles
+- ECG
+- Troponina.
 
 ### Imagenes / procedimientos y en que orden
 - ECG.
@@ -2975,37 +4049,83 @@ Gases, ELP, niveles plasmaticos si disponibles, ECG, troponina.
 **Motivos donde aparece**: [[#M01 Dolor abdominal difuso abdomen agudo|M01]] · [[#M22 Dolor abdominal + peritonismo|M22]] · [[#M24 Dolor abdominal en FA TACO anciano|M24]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor abdominal de horas a dias. Decidir sindrome en los primeros 5 min: inflamatorio, obstructivo, perforativo, vascular, hemorragico, medico (IAM inferior, cetoacidosis, neumonia basal).
+- Dolor abdominal de horas a dias. Decidir sindrome en los primeros 5 min: inflamatorio, obstructivo, perforativo, vascular, hemorragico, medico (IAM inferior, cetoacidosis, neumonia basal).
 
 ### Anamnesis remota dirigida
-Edad, sexo, FUR, cirugias, AINE, ACO, OH, FA/TACO, litiasis biliar, comorbilidad, IS.
+- Edad
+- Sexo
+- FUR
+- Cirugias
+- AINE
+- ACO
+- OH
+- FA/TACO
+- Litiasis biliar
+- Comorbilidad
+- IS.
 
 ### Anamnesis proxima — agotar el sintoma
-Inicio (subito = perforacion/vascular; progresivo = inflamatorio), localizacion, migracion, caracter, asociados (vomitos, transito, fiebre, sangrado, ictericia, sintomas urinarios/ginecologicos).
+- Inicio (subito = perforacion/vascular; progresivo = inflamatorio)
+- Localizacion
+- Migracion
+- Caracter
+- Asociados (vomitos, transito, fiebre, sangrado, ictericia, sintomas urinarios/ginecologicos).
 
 ### Examen fisico dirigido
-Vitales, perfusion, abdomen (inspeccion, auscultacion, palpacion, percusion), signos peritoneales, maniobras (Murphy, McBurney, Rovsing, psoas), TR, examen genital, hernias, puño percusion lumbar.
+- Vitales
+- Perfusion
+- Abdomen (inspeccion, auscultacion, palpacion, percusion)
+- Signos peritoneales
+- Maniobras (Murphy, McBurney, Rovsing, psoas)
+- TR
+- Examen genital
+- Hernias
+- Puño percusion lumbar.
 
 ### Sintesis y razonamiento clinico
 > "Tengo paciente con dolor abdominal compatible con sindrome [X]. Diferenciales son [A, B, C]. Pido [examen] buscando [hallazgo] para decidir [conducta]."
 
 ### Laboratorio
-Hemograma, PCR, BUN/creatinina, ELP, perfil hepatico, lipasa, lactato, INR, grupo y Rh, **beta-hCG**, OC, ECG si epigastrico/HCD.
+- Hemograma
+- PCR
+- BUN/creatinina
+- ELP
+- Perfil hepatico
+- Lipasa
+- Lactato
+- INR
+- Grupo y Rh
+- **beta-hCG**
+- OC
+- ECG si epigastrico/HCD.
 
 ### Imagenes
-Rx torax-abdomen (rapido), eco (biliar/ginecologico/joven), TAC abdomen-pelvis con contraste (gold standard adulto), angioTAC si vascular.
+- Rx torax-abdomen (rapido)
+- Eco (biliar/ginecologico/joven)
+- TAC abdomen-pelvis con contraste (gold standard adulto)
+- AngioTAC si vascular.
 
 ### Diagnostico
-Sindromatico antes que etiologico; etiologico tras imagen.
+- Sindromatico antes que etiologico; etiologico tras imagen.
 
 ### Manejo inicial — asegura el 6
-NPO, fluidos cristaloide, analgesia (paracetamol + metamizol o ketoprofeno; titular morfina), antiemetico, ATB segun foco, sonda Foley si severo.
+- **Destino**: hospitalizar si peritonismo, sepsis, vomitos persistentes, dolor refractario, comorbilidad/anciano o diagnostico quirurgico probable; ambulatorio solo si examen tranquilo, dolor controlado, examenes negativos y control 24-48 h.
+- **Regimen/reposo**: **regimen 0** hasta descartar pabellon; reposo relativo.
+- **Accesos/monitor**: 1-2 vias EV; monitor y sonda Foley si shock/sepsis o reanimacion.
+- **Fluidos**: Ringer lactato o SF segun volemia; si shock/sepsis, cristaloide **30 mL/kg** y reevaluacion dinamica.
+- **Analgesia**: paracetamol **1 g EV c/6-8 h** + metamizol **1-2 g EV c/6-8 h**; ketoprofeno **50-100 mg EV c/8-12 h** si no AKI/HDA/TACO; morfina **2-4 mg EV titulada** si dolor severo.
+- **Antiemetico**: ondansetron **4 mg EV c/8 h**.
+- **ATB**: no rutinario si no hay foco infeccioso; si peritonitis/perforacion/sepsis abdominal, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h** si grave/nosocomial.
+- **Control de foco**: pabellon sin demorar imagen si peritonitis difusa, viscera perforada, isquemia, hemoperitoneo o hernia estrangulada.
 
 ### Manejo definitivo — para el 7
-Pabellon en peritonitis difusa, viscera perforada, hemoperitoneo, hernia estrangulada, isquemia. Resto, manejar etiologia.
+- Pabellon en peritonitis difusa, viscera perforada, hemoperitoneo, hernia estrangulada, isquemia. Resto, manejar etiologia.
 
 ### Complicaciones y pronostico
-Sepsis, shock, falla organo, mortalidad alta si retraso.
+- Sepsis
+- Shock
+- Falla organo
+- Mortalidad alta si retraso.
 
 ### Perlas de examen
 - Verbalizar siempre la sintesis sindromatica.
@@ -3017,13 +4137,24 @@ Sepsis, shock, falla organo, mortalidad alta si retraso.
 **Motivos**: [[#M07 Dolor abdominal FID|M07]] · [[#M01 Dolor abdominal difuso abdomen agudo|M01]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor periumbilical migratorio a FID + anorexia + nauseas + fiebre baja. En embarazada el apendice asciende: dolor en HCD/flanco.
+- Dolor periumbilical migratorio a FID + anorexia + nauseas + fiebre baja. En embarazada el apendice asciende: dolor en HCD/flanco.
 
 ### Anamnesis remota dirigida
-Edad, sexo, FUR, apendicectomia previa (excluye), EII, antecedente de Meckel, sintomas urinarios.
+- Edad
+- Sexo
+- FUR
+- Apendicectomia previa (excluye)
+- EII
+- Antecedente de Meckel
+- Sintomas urinarios.
 
 ### Anamnesis proxima
-Tiempo (clasico 24-48 h), migracion, vomito post dolor, anorexia, fiebre, transito.
+- Tiempo (clasico 24-48 h)
+- Migracion
+- Vomito post dolor
+- Anorexia
+- Fiebre
+- Transito.
 
 ### Examen fisico dirigido
 - **McBurney**: dolor en union 1/3 externo y 2/3 internos de la linea ombligo-EIAS derecha.
@@ -3039,7 +4170,10 @@ Tiempo (clasico 24-48 h), migracion, vomito post dolor, anorexia, fiebre, transi
 > "Adulto con dolor periumbilical migratorio a FID + anorexia + signos peritoneales = apendicitis aguda. Diferenciales: ginecologicos, colico renal, adenitis, Meckel, Crohn."
 
 ### Laboratorio
-Hemograma + PCR (leucocitosis con desviacion), beta-hCG, OC, perfil hepatico si embarazada.
+- Hemograma + PCR (leucocitosis con desviacion)
+- Beta-hCG
+- OC
+- Perfil hepatico si embarazada.
 
 ### Imagenes
 - **Eco abdominal** primer paso en mujer fertil/joven/embarazada: apendice no compresible >6 mm, sin peristalsis, dolor a la compresion focal.
@@ -3047,16 +4181,29 @@ Hemograma + PCR (leucocitosis con desviacion), beta-hCG, OC, perfil hepatico si 
 - **RNM abdomen** en embarazada si eco no concluyente.
 
 ### Diagnostico
-Clinico + apoyo lab/imagen. Alvarado/AIR como apoyo.
+- Clinico + apoyo lab/imagen. Alvarado/AIR como apoyo.
 
 ### Manejo inicial — asegura el 6
-NPO, fluidos, analgesia, **ATB perioperatoria** (cefazolina 2 g EV o ceftriaxona 2 g + metronidazol 500 mg).
+- **Destino**: hospitalizar en cirugia.
+- **Regimen**: **regimen 0**, reposo relativo, consentimiento y preoperatorio.
+- **Soporte**: via EV, cristaloide de mantencion, corregir ELP; sonda Foley solo si sepsis/shock o control diuresis.
+- **Analgesia**: paracetamol **1 g EV c/6-8 h** + metamizol **1-2 g EV c/6-8 h**; morfina **2-4 mg EV titulada** si dolor severo.
+- **Antiemetico**: ondansetron **4 mg EV c/8 h**.
+- **ATB perioperatorio**:
+  - No complicada: cefazolina **2 g EV** 30-60 min preincision **o** ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** si se usa esquema abdominal.
+  - Perforada/peritonitis/absceso: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**; ajustar duracion a control de foco.
+- **Conducta**: apendicectomia laparoscopica temprana; no dar alta sin plan quirurgico salvo seleccion muy especifica.
 
 ### Manejo definitivo — para el 7
-**Apendicectomia laparoscopica** (estandar). Conflicto fuente local vs guia actual: hay evidencia de manejo ATB en no complicada en seleccionados (algunas guias WSES), pero **conducta prudente en Chile = apendicectomia**.
+- **Apendicectomia laparoscopica** (estandar). Conflicto fuente local vs guia actual: hay evidencia de manejo ATB en no complicada en seleccionados (algunas guias WSES), pero **conducta prudente en Chile = apendicectomia**.
 
 ### Complicaciones y pronostico
-Perforacion, peritonitis difusa, plastron, absceso, infeccion herida, ileo postop. Sin cirugia: mortalidad alta en perforada.
+- Perforacion
+- Peritonitis difusa
+- Plastron
+- Absceso
+- Infeccion herida
+- Ileo postop. Sin cirugia: mortalidad alta en perforada.
 
 ### Clasificaciones que si o si hay que saber
 - **Alvarado** (MANTRELS, max 10):
@@ -3087,25 +4234,45 @@ No GES.
 **Motivos**: [[#M07 Dolor abdominal FID|M07]] · [[#M01 Dolor abdominal difuso abdomen agudo|M01]] · [[#M02 Dolor FII hipogastrio + fiebre|M02]].
 
 ### Motivo de consulta y forma de presentacion
-Mujer fertil con dolor abdominal-pelvico bajo. Diferenciales clave en pretitulo de cirugia.
+- Mujer fertil con dolor abdominal-pelvico bajo. Diferenciales clave en pretitulo de cirugia.
 
 ### Anamnesis remota dirigida
-FUR, ciclos, ACO, DIU, ETS, embarazos previos, ectopico previo, cirugia, fertilidad.
+- FUR
+- Ciclos
+- ACO
+- DIU
+- ETS
+- Embarazos previos
+- Ectopico previo
+- Cirugia
+- Fertilidad.
 
 ### Anamnesis proxima
-Tiempo, lateralidad, sangrado vaginal, flujo, fiebre, dispareunia, sintomas urinarios.
+- Tiempo
+- Lateralidad
+- Sangrado vaginal
+- Flujo
+- Fiebre
+- Dispareunia
+- Sintomas urinarios.
 
 ### Examen fisico dirigido
-Abdomen, especulo, tacto vaginal (movilizacion cervical dolorosa, fondos de saco, masa).
+- Abdomen
+- Especulo
+- Tacto vaginal (movilizacion cervical dolorosa, fondos de saco, masa).
 
 ### Sintesis y razonamiento clinico
 > "Mujer fertil con dolor pelvico, FUR retrasada → ectopico hasta probar lo contrario. PIP si flujo + fiebre + movilizacion cervical dolorosa. Quiste hemorragico/torsion ovarica si dolor unilateral subito."
 
 ### Laboratorio
-Beta-hCG, hemograma, PCR, OC, NAAT gonococo/clamidia.
+- Beta-hCG
+- Hemograma
+- PCR
+- OC
+- NAAT gonococo/clamidia.
 
 ### Imagenes
-Eco transvaginal y transabdominal.
+- Eco transvaginal y transabdominal.
 
 ### Diagnostico
 - Embarazo ectopico: beta-hCG + eco (ausencia de saco intrauterino, masa anexial, liquido).
@@ -3119,10 +4286,12 @@ Eco transvaginal y transabdominal.
 - Torsion: pabellon, destorsion + ovariopexia.
 
 ### Manejo definitivo — para el 7
-Segun causa.
+- Segun causa.
 
 ### Complicaciones
-Ectopico roto = shock; PIP = abscesos tubo-ovaricos, infertilidad.
+- Ectopico roto = shock
+- PIP = abscesos tubo-ovaricos
+- Infertilidad.
 
 ### Perlas
 - En toda mujer fertil con dolor abdominal: beta-hCG.
@@ -3133,37 +4302,53 @@ Ectopico roto = shock; PIP = abscesos tubo-ovaricos, infertilidad.
 **Motivos**: [[#M07 Dolor abdominal FID|M07]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor FID/periumbilical, sangrado digestivo bajo indoloro (niño/adolescente), obstruccion. **Regla del 2**: 2% poblacion, 2 pies de valvula ileocecal, 2 pulgadas largo, 2% sintomatico, 2 tejidos heterotopicos (gastrico, pancreatico).
+- Dolor FID/periumbilical, sangrado digestivo bajo indoloro (niño/adolescente), obstruccion. **Regla del 2**: 2% poblacion, 2 pies de valvula ileocecal, 2 pulgadas largo, 2% sintomatico, 2 tejidos heterotopicos (gastrico, pancreatico).
 
 ### Anamnesis remota dirigida
-Joven, sangrado oculto, anemia.
+- Joven
+- Sangrado oculto
+- Anemia.
 
 ### Anamnesis proxima
-Sangrado indoloro abundante, dolor, vomitos.
+- Sangrado indoloro abundante
+- Dolor
+- Vomitos.
 
 ### Examen fisico dirigido
-Abdomen, TR (sangre).
+- Abdomen
+- TR (sangre).
 
 ### Sintesis y razonamiento clinico
 > "Niño/joven con HDB indolora abundante = Meckel hasta probar lo contrario."
 
 ### Laboratorio
-Hemograma (anemia).
+- Hemograma (anemia).
 
 ### Imagenes
-**Cintigrama con Tc99m pertecnetato** (deteccion de mucosa gastrica), TAC, angiografia, capsula endoscopica.
+- **Cintigrama con Tc99m pertecnetato** (deteccion de mucosa gastrica)
+- TAC
+- Angiografia
+- Capsula endoscopica.
 
 ### Diagnostico
-Imagen + clinica. Diagnostico definitivo: cirugia.
+- Imagen + clinica. Diagnostico definitivo: cirugia.
 
 ### Manejo inicial — asegura el 6
-Estabilizar, transfundir si grave.
+- **Destino**: urgencia/hospitalizar si HDB abundante, anemia sintomatica, inestabilidad, obstruccion o peritonitis.
+- **Soporte**: 2 vias venosas, cristaloide si hipotension, grupo/Rh y pruebas cruzadas.
+- **Transfusion**: globulos rojos si Hb <7 g/dL, <8 g/dL si cardiopata o sangrado activo con mala tolerancia.
+- **Regimen**: regimen 0 si sangrado activo importante, obstruccion o probable pabellon.
+- **Diagnostico dirigido**: cintigrama Tc99m si estable y sospecha de Meckel; TAC/angiografia si sangrado activo o complicacion.
+- **ATB**: no de rutina; usar ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** solo si perforacion, peritonitis o cirugia contaminada.
 
 ### Manejo definitivo — para el 7
-Reseccion del diverticulo o segmento ileal.
+- Reseccion del diverticulo o segmento ileal.
 
 ### Complicaciones
-Sangrado masivo, obstruccion (intususcepcion), inflamacion (mimetiza apendicitis), perforacion.
+- Sangrado masivo
+- Obstruccion (intususcepcion)
+- Inflamacion (mimetiza apendicitis)
+- Perforacion.
 
 ### Perlas
 - En apendicectomia con apendice normal: explorar 60 cm proximales para descartar Meckel.
@@ -3173,37 +4358,46 @@ Sangrado masivo, obstruccion (intususcepcion), inflamacion (mimetiza apendicitis
 **Motivos**: [[#M07 Dolor abdominal FID|M07]] · [[#M02 Dolor FII hipogastrio + fiebre|M02]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor abdominal localizado, sin fiebre alta ni leucocitosis marcada; mimetiza apendicitis o diverticulitis. Joven o tras cuadro viral.
+- Dolor abdominal localizado, sin fiebre alta ni leucocitosis marcada; mimetiza apendicitis o diverticulitis. Joven o tras cuadro viral.
 
 ### Anamnesis remota dirigida
-Cuadro viral previo (adenitis), obesidad/esfuerzo (apendagitis).
+- Cuadro viral previo (adenitis)
+- Obesidad/esfuerzo (apendagitis).
 
 ### Anamnesis proxima
-Dolor localizado puntiforme, sin migracion ni anorexia marcada.
+- Dolor localizado puntiforme
+- Sin migracion ni anorexia marcada.
 
 ### Examen fisico dirigido
-Dolor localizado al palpar, sin peritonismo difuso.
+- Dolor localizado al palpar
+- Sin peritonismo difuso.
 
 ### Sintesis y razonamiento clinico
 > "Adulto con dolor localizado tipico, TAC con apendice/sigma normales y signo de apendice grasa inflamada/adenopatias mesentericas = apendagitis/adenitis."
 
 ### Laboratorio
-Hemograma, PCR.
+- Hemograma
+- PCR.
 
 ### Imagenes
-**TAC con contraste**: apendice epiploico inflamado (lesion ovoidea grasa con halo, anillo hiperdenso) o adenopatias mesentericas reactivas.
+- **TAC con contraste**: apendice epiploico inflamado (lesion ovoidea grasa con halo, anillo hiperdenso) o adenopatias mesentericas reactivas.
 
 ### Diagnostico
-Imagenologico.
+- Imagenologico.
 
 ### Manejo inicial — asegura el 6
-Manejo conservador: AINE, observacion, alta.
+- **Destino**: ambulatorio si TAC descarta apendicitis/diverticulitis y no hay peritonitis, fiebre alta ni sepsis.
+- **Reposo/regimen**: reposo relativo, hidratacion VO, dieta segun tolerancia.
+- **Analgesia**: AINE si no hay contraindicacion, por ejemplo ibuprofeno **400 mg VO c/8 h** o ketoprofeno **50 mg VO c/8-12 h** por pocos dias; paracetamol **1 g VO c/8 h** si evita AINE.
+- **ATB**: no indicados en apendagitis epiploica/adenitis mesenterica no complicada.
+- **Control**: reevaluar en 24-48 h o antes si fiebre, dolor progresivo, vomitos persistentes o signos peritoneales.
 
 ### Manejo definitivo — para el 7
-Autolimitado en 1-2 semanas.
+- Autolimitado en 1-2 semanas.
 
 ### Complicaciones
-Raras; descartar apendicitis/diverticulitis.
+- Raras
+- Descartar apendicitis/diverticulitis.
 
 ### Perlas
 - Diferenciales que evitan cirugia innecesaria.
@@ -3213,32 +4407,56 @@ Raras; descartar apendicitis/diverticulitis.
 **Motivos**: [[#M03 Distension + vomitos + obstipacion|M03]] · [[#M21 Distension + grano de cafe|M21]] · [[#M15 Cambio habito intestinal anemia|M15]].
 
 ### Motivo de consulta y forma de presentacion
-Distension, vomitos, dolor colico, obstipacion. Alta = vomitos precoces biliosos; baja = distension marcada, vomitos tardios fecaloides.
+- Distension, vomitos, dolor colico, obstipacion. Alta = vomitos precoces biliosos; baja = distension marcada, vomitos tardios fecaloides.
 
 ### Anamnesis remota dirigida
-Cirugias previas (bridas, causa #1 en delgado), hernias, cancer/cambio habito, FA, RT.
+- Cirugias previas (bridas, causa #1 en delgado)
+- Hernias
+- Cancer/cambio habito
+- FA
+- RT.
 
 ### Anamnesis proxima
-Tiempo, ultima deposicion/gases, vomitos, dolor.
+- Tiempo
+- Ultima deposicion/gases
+- Vomitos
+- Dolor.
 
 ### Examen fisico dirigido
-Distension, cicatrices, hernias en TODAS las regiones, peristalsis (lucha vs silencio = ileo/peritonitis), TR.
+- Distension
+- Cicatrices
+- Hernias en TODAS las regiones
+- Peristalsis (lucha vs silencio = ileo/peritonitis)
+- TR.
 
 ### Sintesis y razonamiento clinico
 > "Distension + vomitos + obstipacion = obstruccion. Diferenciales: bridas, hernia complicada, cancer, volvulo, ileo. Pido Rx + TAC para nivel, causa y signos de estrangulacion."
 
 ### Laboratorio
-Hemograma, PCR, BUN/creatinina, ELP, gases, lactato, INR.
+- Hemograma
+- PCR
+- BUN/creatinina
+- ELP
+- Gases
+- Lactato
+- INR.
 
 ### Imagenes
 - Rx abdomen pie/decubito: niveles, asas dilatadas (>3 cm delgado, >6 cm colon, >9 cm ciego).
 - **TAC con contraste**: zona de transicion, causa, signos de isquemia (engrosamiento, neumatosis, gas portal, mala captacion).
 
 ### Diagnostico
-Mecanica vs ileo, simple vs estrangulada, alta vs baja, asa cerrada (volvulo, hernia).
+- Mecanica vs ileo, simple vs estrangulada, alta vs baja, asa cerrada (volvulo, hernia).
 
 ### Manejo inicial — asegura el 6
-**Drip and suck**: NPO, **SNG aspiracion**, fluidos, ELP, sonda Foley, analgesia, antiemetico, ATB si sospecha estrangulacion/perforacion.
+- **Destino**: hospitalizar siempre; intermedio/UCI si sepsis, lactato alto, AKI o deshidratacion severa.
+- **Regimen**: **regimen 0**.
+- **Sonda**: **SNG a caida libre/aspiracion** si vomitos, distension o obstruccion alta; no olvidarla en "drip and suck".
+- **Fluidos/ELP**: cristaloide EV, corregir hipoK/hipoCl/alcalosis metabolica, controlar balance.
+- **Monitorizacion**: sonda Foley si severo para diuresis; controles seriados de dolor, distension, fiebre, lactato.
+- **Analgesia/antiemetico**: paracetamol 1 g EV c/6-8 h + metamizol 1-2 g EV c/6-8 h; ondansetron 4 mg EV c/8 h.
+- **ATB**: no en obstruccion simple; si estrangulacion, perforacion, peritonitis o sepsis: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**.
+- **Pabellon urgente**: asa cerrada, peritonitis, hernia estrangulada, lactato alto con dolor continuo, neumatosis/gas portal, perforacion o fracaso de manejo conservador.
 
 ### Manejo definitivo — para el 7
 - **Bridas**: 24-72 h conservador si no estrangulada; cirugia si fracaso.
@@ -3248,7 +4466,11 @@ Mecanica vs ileo, simple vs estrangulada, alta vs baja, asa cerrada (volvulo, he
 - **Ileo paralitico**: tratar causa (hipoK, opioides, sepsis, postop).
 
 ### Complicaciones
-Perforacion, sepsis, isquemia, sindrome compartimental abdominal, fistulas.
+- Perforacion
+- Sepsis
+- Isquemia
+- Sindrome compartimental abdominal
+- Fistulas.
 
 ### Errores que bajan puntos
 - No revisar hernias.
@@ -3263,39 +4485,60 @@ Perforacion, sepsis, isquemia, sindrome compartimental abdominal, fistulas.
 **Motivos**: [[#M21 Distension + grano de cafe|M21]] · [[#M03 Distension + vomitos + obstipacion|M03]].
 
 ### Motivo de consulta y forma de presentacion
-Anciano con megacolon/constipacion cronica, distension severa, dolor colico, obstipacion.
+- Anciano con megacolon/constipacion cronica, distension severa, dolor colico, obstipacion.
 
 ### Anamnesis remota dirigida
-Edad, institucionalizacion, demencia, Parkinson, AVE, opioides, anticolinergicos.
+- Edad
+- Institucionalizacion
+- Demencia
+- Parkinson
+- AVE
+- Opioides
+- Anticolinergicos.
 
 ### Anamnesis proxima
-Distension subita o progresiva, vomitos tardios, transito ausente.
+- Distension subita o progresiva
+- Vomitos tardios
+- Transito ausente.
 
 ### Examen fisico dirigido
-Distension severa, timpanismo, peristalsis ausente; peritonismo si isquemia/perforacion.
+- Distension severa
+- Timpanismo
+- Peristalsis ausente
+- Peritonismo si isquemia/perforacion.
 
 ### Sintesis y razonamiento clinico
 > "Anciano con distension severa + Rx grano de cafe = volvulo sigmoideo. Sin peritonitis = sigmoidoscopia descompresiva. Con peritonitis o isquemia = pabellon."
 
 ### Laboratorio
-Hemograma, lactato, ELP, INR.
+- Hemograma
+- Lactato
+- ELP
+- INR.
 
 ### Imagenes
 - Rx: asa dilatada con apex hacia HCD, **signo del grano de cafe**.
 - TAC: signo del torbellino, descarta isquemia.
 
 ### Diagnostico
-Imagenologico + clinica.
+- Imagenologico + clinica.
 
 ### Manejo inicial — asegura el 6
-- **Sin peritonitis**: sigmoidoscopia descompresiva + sonda rectal.
-- **Con peritonitis/isquemia**: pabellon urgente, Hartmann o reseccion + anastomosis.
+- **Destino**: hospitalizar; intermedio/UCI si sepsis, lactato alto, isquemia o perforacion.
+- **Regimen/soporte**: regimen 0, via EV, cristaloide, corregir ELP, analgesia y antiemetico.
+- **Sin peritonitis ni isquemia**: sigmoidoscopia flexible descompresiva + **sonda rectal** para mantener descompresion.
+- **ATB**: no siempre necesarios si descompresion simple y sin isquemia; si fiebre, leucocitosis, sepsis, isquemia o perforacion usar ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**.
+- **Con peritonitis/isquemia/perforacion**: pabellon urgente; Hartmann o reseccion + anastomosis segun estabilidad y contaminacion.
+- **Post descompresion exitosa**: planificar sigmoidectomia electiva durante la misma hospitalizacion o precoz, por alta recurrencia.
 
 ### Manejo definitivo — para el 7
-**Sigmoidectomia electiva** post descompresion (recurrencia 50-70%).
+- **Sigmoidectomia electiva** post descompresion (recurrencia 50-70%).
 
 ### Complicaciones
-Isquemia, perforacion, peritonitis fecaloide, recurrencia.
+- Isquemia
+- Perforacion
+- Peritonitis fecaloide
+- Recurrencia.
 
 ### Perlas
 - "Grano de cafe + sigmoidoscopia descompresiva + electiva despues" — Zuniga.
@@ -3306,28 +4549,44 @@ Isquemia, perforacion, peritonitis fecaloide, recurrencia.
 **Motivos**: [[#M02 Dolor FII hipogastrio + fiebre|M02]] · [[#M01 Dolor abdominal difuso abdomen agudo|M01]].
 
 ### Motivo de consulta y forma de presentacion
-Adulto >50 con dolor FII + fiebre + cambio transito. Puede haber masa palpable, peritonismo localizado o sepsis.
+- Adulto >50 con dolor FII + fiebre + cambio transito. Puede haber masa palpable, peritonismo localizado o sepsis.
 
 ### Anamnesis remota dirigida
-Episodios previos, edad, AINE, IS, dieta, cancer familiar.
+- Episodios previos
+- Edad
+- AINE
+- IS
+- Dieta
+- Cancer familiar.
 
 ### Anamnesis proxima
-Tiempo, fiebre, sintomas urinarios (fistula vesical → fecaluria/neumaturia), transito, dolor.
+- Tiempo
+- Fiebre
+- Sintomas urinarios (fistula vesical → fecaluria/neumaturia)
+- Transito
+- Dolor.
 
 ### Examen fisico dirigido
-Dolor FII, masa, peritonismo local/difuso, TR.
+- Dolor FII
+- Masa
+- Peritonismo local/difuso
+- TR.
 
 ### Sintesis y razonamiento clinico
 > "Paciente >50 con dolor FII + fiebre = diverticulitis aguda. Pido TAC con contraste para Hinchey y descartar absceso/peritonitis. Diferencial: cancer colorrectal."
 
 ### Laboratorio
-Hemograma + PCR, BUN/creatinina, ELP, OC, hemocultivos si sepsis.
+- Hemograma + PCR
+- BUN/creatinina
+- ELP
+- OC
+- Hemocultivos si sepsis.
 
 ### Imagenes
-**TAC abdomen-pelvis con contraste**: confirma, clasifica Hinchey, descarta absceso.
+- **TAC abdomen-pelvis con contraste**: confirma, clasifica Hinchey, descarta absceso.
 
 ### Diagnostico
-TAC + clinica.
+- TAC + clinica.
 
 ### Clasificaciones que si o si hay que saber
 - **Hinchey**:
@@ -3338,17 +4597,30 @@ TAC + clinica.
   - **IV**: peritonitis fecaloidea.
 
 ### Manejo inicial — asegura el 6
-- **Hinchey 0/Ia ambulatorio si tolera VO**: amoxi/clav 875/125 c/12 h x 7-10 d o cipro + metronidazol; dieta liquida; control 48-72 h.
-- **Ib/II**: hospitalizar, ATB EV (ceftriaxona + metronidazol o pip-tazo), drenaje percutaneo si absceso ≥4 cm.
-- **III/IV**: pabellon urgente (Hartmann clasico; alternativa lavado laparoscopico/reseccion + anastomosis con ostomia).
-- Sepsis: bundle.
+- **Hinchey 0/Ia, estable, inmunocompetente, tolera VO**:
+  - Ambulatorio si sin sepsis, sin comorbilidad relevante y con control 48-72 h.
+  - Dieta liquida/blanda, hidratacion, analgesia.
+  - ATB de examen si fiebre/cuadro claro: amoxi/clav **875/125 mg VO c/12 h x 7-10 d**; alternativa ciprofloxacino **500 mg VO c/12 h** + metronidazol **500 mg VO c/8 h x 7-10 d**.
+  - Nota actual: en diverticulitis no complicada leve sin inflamacion sistemica puede observarse sin ATB, pero en pretitulo chileno con fiebre suele esperarse esquema VO.
+- **Hospitalizar** si dolor intenso, vomitos, sepsis, anciano, IS/corticoides, falla VO, comorbilidad, absceso o duda diagnostica.
+- **Hinchey Ib/II**:
+  - Regimen 0 relativo, via EV, fluidos, analgesia.
+  - ATB EV: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**.
+  - Drenaje percutaneo si absceso **≥4-5 cm** o no responde.
+- **Hinchey III/IV**:
+  - Reanimacion, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**, pabellon urgente.
+  - Hartmann clasico; alternativa reseccion + anastomosis protegida segun estabilidad/contaminacion.
+- **Sepsis/shock**: bundle 1 hora, UCI y control de foco.
 
 ### Manejo definitivo — para el 7
 - Cirugia electiva en recurrente (≥2-3 episodios), complicaciones (fistula, estenosis), inmunosuprimido, joven con episodio severo.
 - **Colonoscopia 4-8 sem** post episodio para descartar cancer (especialmente complicada).
 
 ### Complicaciones
-Absceso, fistula vesical/vaginal/cutanea, estenosis, perforacion.
+- Absceso
+- Fistula vesical/vaginal/cutanea
+- Estenosis
+- Perforacion.
 
 ### GES
 No tiene GES propio; CCR si.
@@ -3366,26 +4638,35 @@ No tiene GES propio; CCR si.
 **Motivos**: [[#M08 Aumento de volumen inguinal reducible|M08]] · [[#M03 Distension + vomitos + obstipacion|M03]].
 
 ### Motivo de consulta y forma de presentacion
-Aumento de volumen inguinal, reducible, doloroso al esfuerzo. Estrangulada: dolor + signos sepsis + obstruccion.
+- Aumento de volumen inguinal, reducible, doloroso al esfuerzo. Estrangulada: dolor + signos sepsis + obstruccion.
 
 ### Anamnesis remota dirigida
-Esfuerzo, EPOC, HBP, constipacion, ascitis, embarazo, cirugias previas.
+- Esfuerzo
+- EPOC
+- HBP
+- Constipacion
+- Ascitis
+- Embarazo
+- Cirugias previas.
 
 ### Anamnesis proxima
-Tiempo, dolor, reductible/no, vomitos, fiebre.
+- Tiempo
+- Dolor
+- Reductible/no
+- Vomitos
+- Fiebre.
 
 ### Examen fisico dirigido
-De pie y acostado, Valsalva. Localizar respecto al tuberculo del pubis y los vasos epigastricos inferiores.
+- De pie y acostado
+- Valsalva. Localizar respecto al tuberculo del pubis y los vasos epigastricos inferiores.
 
-| Variable | **Directa** | **Indirecta** | **Femoral** |
-|---|---|---|---|
-| Origen anatomico | Triangulo de Hesselbach (debilidad fascia transversalis) | Anillo inguinal profundo (persistencia conducto peritoneo-vaginal) | Anillo femoral (debajo del ligamento inguinal) |
-| Posicion respecto a vasos epigastricos inferiores | **Medial** | **Lateral** | Medial al ligamento inguinal y bajo el |
-| Posicion respecto al tuberculo pubico | **Medial-superior** | **Lateral-superior** | **Medial-inferior** |
-| Sexo predominante | Hombre adulto/anciano | Hombre joven (mas frecuente global) | **Mujer** mayor / multipara |
-| Riesgo estrangulacion | Bajo (saco amplio) | Moderado | **Alto** (anillo rigido) → operar siempre |
-| Cubierta | No atraviesa anillo profundo | **Atraviesa anillo profundo y conducto inguinal**, puede llegar a escroto | Sale por anillo femoral, junto a vena femoral |
-| Reductibilidad | Suele reducir facil con decubito | Reduce, puede prolapsar al esfuerzo | Mas dificil, puede ser pequena y dolorosa |
+- **Origen anatomico**: Triangulo de Hesselbach (debilidad fascia transversalis) — Anillo inguinal profundo (persistencia conducto peritoneo-vaginal) — Anillo femoral (debajo del ligamento inguinal)
+- **Posicion respecto a vasos epigastricos inferiores**: **Medial** — **Lateral** — Medial al ligamento inguinal y bajo el
+- **Posicion respecto al tuberculo pubico**: **Medial-superior** — **Lateral-superior** — **Medial-inferior**
+- **Sexo predominante**: Hombre adulto/anciano — Hombre joven (mas frecuente global) — **Mujer** mayor / multipara
+- **Riesgo estrangulacion**: Bajo (saco amplio) — Moderado — **Alto** (anillo rigido) → operar siempre
+- **Cubierta**: No atraviesa anillo profundo — **Atraviesa anillo profundo y conducto inguinal**, puede llegar a escroto — Sale por anillo femoral, junto a vena femoral
+- **Reductibilidad**: Suele reducir facil con decubito — Reduce, puede prolapsar al esfuerzo — Mas dificil, puede ser pequena y dolorosa
 
 > Conducta resumen: **inguinal reductible = electiva con malla**; **femoral en mujer = operar SIEMPRE** aunque sea pequena por riesgo estrangulacion.
 
@@ -3402,23 +4683,43 @@ De pie y acostado, Valsalva. Localizar respecto al tuberculo del pubis y los vas
 > "Hernia inguinal [tipo], reducible/no. Si reducible: cirugia electiva con malla. Si atascada/estrangulada: pabellon."
 
 ### Laboratorio
-Solo preqx.
+- Solo preqx.
 
 ### Imagenes
-Eco si duda; TAC en complicada/atipica.
+- Eco si duda
+- TAC en complicada/atipica.
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Manejo inicial — asegura el 6
-Reductible: programar electivo, profilaxis cefazolina 2 g EV. Atascada: reduccion suave, sino pabellon. Estrangulada: pabellon urgente, ATB amplio, evaluar viabilidad intestinal.
+- **Reducible y sin dolor/sepsis**:
+  - Manejo ambulatorio con derivacion a cirugia electiva.
+  - Educacion: consultar si no reduce, dolor progresivo, vomitos, fiebre, distension.
+  - Preqx electiva: profilaxis cefazolina **2 g EV** 30-60 min preincision (3 g si >120 kg).
+- **Atascada sin estrangulacion**:
+  - Hospitalizar/observar.
+  - Analgesia EV, hielo local y posicion Trendelenburg.
+  - Intento de reduccion suave si no hay signos de isquemia.
+  - Si no reduce o reaparece dolor intenso: pabellon urgente.
+- **Estrangulada / obstruccion / peritonitis**:
+  - **No reducir** a la fuerza.
+  - 2 vias, regimen 0, fluidos, SNG si vomitos/obstruccion, analgesia.
+  - ATB: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**.
+  - **Pabellon urgente** y evaluar viabilidad intestinal; malla segun contaminacion/criterio quirurgico.
 
 ### Manejo definitivo — para el 7
 - **Reparacion con malla**: Lichtenstein abierta, TEP/TAPP laparoscopica.
 - Profilaxis cefazolina, recuperacion 1-2 sem.
 
 ### Complicaciones
-Recurrencia, hematoma, seroma, infeccion, dolor cronico inguinal, atrofia testicular, RAO postop.
+- Recurrencia
+- Hematoma
+- Seroma
+- Infeccion
+- Dolor cronico inguinal
+- Atrofia testicular
+- RAO postop.
 
 ### Errores
 - No detectar hernia femoral en mujer mayor.
@@ -3434,34 +4735,49 @@ Recurrencia, hematoma, seroma, infeccion, dolor cronico inguinal, atrofia testic
 **Motivos**: [[#M05 Dolor HCD postprandial|M05]] · [[#M26 Cancer incidental post colecistectomia|M26]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor HCD postprandial recurrente, irradiado a dorso, nauseas, sin fiebre.
+- Dolor HCD postprandial recurrente, irradiado a dorso, nauseas, sin fiebre.
 
 ### Anamnesis remota dirigida
-5F (female, fat, forty, fertile, family), DM, anemia hemolitica.
+- 5F (female, fat, forty, fertile, family)
+- DM
+- Anemia hemolitica.
 
 ### Anamnesis proxima
-Caracter, duracion (>6 h sospechar colecistitis), fiebre, ictericia.
+- Caracter
+- Duracion (>6 h sospechar colecistitis)
+- Fiebre
+- Ictericia.
 
 ### Examen fisico dirigido
-Murphy negativo en colico simple.
+- Murphy negativo en colico simple.
 
 ### Sintesis y razonamiento clinico
 > "Mujer 40 con dolor HCD postprandial recurrente, eco con calculos, sin fiebre = colelitiasis sintomatica. Indicacion de colecistectomia laparoscopica electiva."
 
 ### Laboratorio
-Perfil hepatico, lipasa, OC, beta-hCG.
+- Perfil hepatico
+- Lipasa
+- OC
+- Beta-hCG.
 
 ### Imagenes
-Eco abdominal: calculos, pared, dilatacion via biliar.
+- Eco abdominal: calculos
+- Pared
+- Dilatacion via biliar.
 
 ### Diagnostico
-Eco + clinica.
+- Eco + clinica.
 
 ### Manejo inicial — asegura el 6
-Analgesia (ketoprofeno 100 mg EV o metamizol; opioide si refractario), antiemetico, alta con derivacion.
+- **Destino**: ambulatorio si dolor cede, afebril, sin ictericia, tolera VO y labs sin colestasis/pancreatitis; hospitalizar si dolor >6 h, fiebre, ictericia, vomitos persistentes o sospecha complicacion.
+- **Regimen**: dieta liviana/hipograsa; hidratacion VO si tolera.
+- **Analgesia**: ketoprofeno **50-100 mg EV/VO c/8-12 h** o metamizol **1-2 g EV/VO c/6-8 h**; morfina **2-4 mg EV titulada** si refractario.
+- **Antiemetico**: ondansetron **4 mg EV/VO c/8 h**.
+- **ATB**: **no corresponde** en colico biliar simple sin fiebre ni inflamacion.
+- **Derivacion**: colecistectomia laparoscopica electiva; activar GES si 35-49 años sintomatico.
 
 ### Manejo definitivo — para el 7
-**Colecistectomia laparoscopica electiva**.
+- **Colecistectomia laparoscopica electiva**.
 
 ### Complicaciones
 - **Colecistitis aguda** (~10% de portadores sintomaticos a 5 anos).
@@ -3475,7 +4791,7 @@ Analgesia (ketoprofeno 100 mg EV o metamizol; opioide si refractario), antiemeti
 - Perforacion vesicular con peritonitis biliar (raro pero grave).
 
 ### GES
-**GES 9 (problema 35-49 sintomatica)**: colecistectomia preventiva en pacientes 35-49 a sintomaticos. Garantia: confirmacion ≤45 d, cirugia ≤90 d.
+**GES 26 (colecistectomia preventiva 35-49 sintomatica)**: confirmacion diagnostica ≤30 d desde sospecha y colecistectomia ≤90 d desde confirmacion.
 
 ### Perlas
 - Embarazada: cirugia preferible 2T; si no, manejo medico hasta postparto.
@@ -3487,13 +4803,18 @@ Analgesia (ketoprofeno 100 mg EV o metamizol; opioide si refractario), antiemeti
 **Motivos**: [[#M12 Dolor HCD + fiebre Murphy|M12]] · [[#M05 Dolor HCD postprandial|M05]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor HCD continuo >6 h + fiebre + Murphy +.
+- Dolor HCD continuo >6 h + fiebre + Murphy +.
 
 ### Anamnesis remota dirigida
-Litiasis biliar, comorbilidad, IS (acalculosa).
+- Litiasis biliar
+- Comorbilidad
+- IS (acalculosa).
 
 ### Anamnesis proxima
-Tiempo, fiebre, vomitos, ictericia.
+- Tiempo
+- Fiebre
+- Vomitos
+- Ictericia.
 
 ### Examen fisico dirigido
 - **Signo de Murphy**: con la mano colocada bajo el reborde costal derecho a nivel medioclavicular, se pide al paciente inspirar profundo. La detencion subita inspiratoria por dolor al "chocar" la vesicula inflamada con los dedos = **Murphy positivo**.
@@ -3504,7 +4825,11 @@ Tiempo, fiebre, vomitos, ictericia.
 > "Dolor HCD >6 h + fiebre + Murphy + leucocitosis + eco compatible = colecistitis aguda Tokyo II. Hospitalizo, ATB, colecistectomia laparoscopica temprana."
 
 ### Laboratorio
-Hemograma, PCR, perfil hepatico (puede tener ALT/AST levemente alteradas), lipasa, ELP.
+- Hemograma
+- PCR
+- Perfil hepatico (puede tener ALT/AST levemente alteradas)
+- Lipasa
+- ELP.
 
 ### Imagenes
 - **Eco abdominal** (gold standard inicial). Hallazgos clasicos a verbalizar:
@@ -3519,7 +4844,7 @@ Hemograma, PCR, perfil hepatico (puede tener ALT/AST levemente alteradas), lipas
 - **HIDA / cintigrama** si eco no concluyente y duda persiste (raro local).
 
 ### Diagnostico
-**Tokyo Guidelines**: A (clinico: Murphy, masa/dolor HCD), B (laboratorio: fiebre, PCR, leucos), C (imagen).
+- **Tokyo Guidelines**: A (clinico: Murphy, masa/dolor HCD), B (laboratorio: fiebre, PCR, leucos), C (imagen).
 
 ### Clasificaciones que si o si hay que saber
 - **Tokyo grado I**: leve, sin disfuncion organo.
@@ -3527,13 +4852,26 @@ Hemograma, PCR, perfil hepatico (puede tener ALT/AST levemente alteradas), lipas
 - **Tokyo grado III**: severa, disfuncion organo (cardiovascular, neurologica, respiratoria, renal, hepatica, hematologica).
 
 ### Manejo inicial — asegura el 6
-Hospitalizar, NPO, fluidos, ATB EV (ceftriaxona 2 g + metronidazol 500 mg c/8 h o pip-tazo 4,5 g c/8 h), analgesia, antiemetico.
+- **Destino**: hospitalizar en cirugia; UCI/intermedio si Tokyo III o shock.
+- **Regimen**: **regimen 0**, reposo relativo.
+- **Soporte**: via EV, cristaloide, corregir ELP; sonda Foley si sepsis/shock.
+- **Analgesia**: paracetamol **1 g EV c/6-8 h** + metamizol **1-2 g EV c/6-8 h**; ketoprofeno **50-100 mg EV c/8-12 h** si no contraindicacion; morfina **2-4 mg EV titulada** si dolor severo.
+- **Antiemetico**: ondansetron **4 mg EV c/8 h**.
+- **ATB EV**:
+  - Comunitaria estable: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h**.
+  - Grave, nosocomial, sepsis o alto riesgo: pip-tazo **4,5 g EV c/6-8 h**.
+- **Control de foco**: colecistectomia laparoscopica temprana si candidato; colecistostomia si alto riesgo quirurgico o shock no controlado.
 
 ### Manejo definitivo — para el 7
-**Colecistectomia laparoscopica temprana** (<72 h ideal, hasta 7-10 d). Tokyo III o alto riesgo qx: colecistostomia percutanea + cirugia diferida.
+- **Colecistectomia laparoscopica temprana** (<72 h ideal, hasta 7-10 d). Tokyo III o alto riesgo qx: colecistostomia percutanea + cirugia diferida.
 
 ### Complicaciones
-Gangrena, perforacion, plastron, fistula bilio-enterica, sepsis biliar, sindrome de Mirizzi.
+- Gangrena
+- Perforacion
+- Plastron
+- Fistula bilio-enterica
+- Sepsis biliar
+- Sindrome de Mirizzi.
 
 ### GES
 No directa; via colelitiasis 35-49.
@@ -3547,22 +4885,36 @@ No directa; via colelitiasis 35-49.
 **Motivos**: [[#M09 Ictericia + coluria acolia|M09]] · [[#M13 Ictericia + fiebre shock|M13]] · [[#M14 Dolor epigastrico irradiado a dorso|M14]].
 
 ### Motivo de consulta y forma de presentacion
-Ictericia + coluria/acolia + dolor HCD/epigastrico, eventual fiebre.
+- Ictericia + coluria/acolia + dolor HCD/epigastrico, eventual fiebre.
 
 ### Anamnesis remota dirigida
-Litiasis biliar, colecistectomia previa, edad.
+- Litiasis biliar
+- Colecistectomia previa
+- Edad.
 
 ### Anamnesis proxima
-Ictericia progresiva, prurito, dolor, fiebre.
+- Ictericia progresiva
+- Prurito
+- Dolor
+- Fiebre.
 
 ### Examen fisico dirigido
-Ictericia, dolor HCD, eventual Murphy.
+- Ictericia
+- Dolor HCD
+- Eventual Murphy.
 
 ### Sintesis y razonamiento clinico
-> "Paciente con ictericia + perfil colestasico + via biliar dilatada por eco = coledocolitiasis. Si sin colangitis = ERCP electiva + colecistectomia diferida; con colangitis = ERCP urgente + ATB."
+> "Paciente con ictericia + perfil colestasico + via biliar dilatada por eco = coledocolitiasis. Si sin colangitis = ERCP electiva + colecistectomia diferida; con colangitis = ERCP urgente + ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h o pip-tazo 4,5 g EV c/6-8 h."
 
 ### Laboratorio
-BT total/conjugada, FA, GGT, ALT/AST, INR, hemograma, PCR, lipasa.
+- BT total/conjugada
+- FA
+- GGT
+- ALT/AST
+- INR
+- Hemograma
+- PCR
+- Lipasa.
 
 ### Imagenes
 - **Eco**: dilatacion via biliar (>6 mm) ± calculo coledociano.
@@ -3572,30 +4924,35 @@ BT total/conjugada, FA, GGT, ALT/AST, INR, hemograma, PCR, lipasa.
 
 ### Diagnostico
 
-**Criterios ASGE 2019** — estratifican probabilidad de coledocolitiasis:
+- **Criterios ASGE 2019** — estratifican probabilidad de coledocolitiasis:
 
-| Predictor | Tipo |
-|---|---|
-| **Calculo coledociano visible en eco** | **Muy fuerte** |
-| **Colangitis clinica** | **Muy fuerte** |
-| **BT >4 mg/dL** | **Muy fuerte** |
-| Via biliar **dilatada en eco** (>6 mm con vesicula in situ; >8 mm post-colecistectomia) **+ BT 1,8-4 mg/dL** | Fuerte |
-| Edad >55, perfil hepatico anormal, pancreatitis biliar (sin los anteriores) | Moderado |
+- ****Calculo coledociano visible en eco****: **Muy fuerte**
+- ****Colangitis clinica****: **Muy fuerte**
+- ****BT >4 mg/dL****: **Muy fuerte**
+- **Via biliar **dilatada en eco** (>6 mm con vesicula in situ; >8 mm post-colecistectomia) **+ BT 1,8-4 mg/dL****: Fuerte
+- **Edad >55, perfil hepatico anormal, pancreatitis biliar (sin los anteriores)**: Moderado
 
-| Probabilidad | Criterio | Conducta |
-|---|---|---|
-| **Alta** | ≥1 predictor muy fuerte | **ERCP directa** terapeutica |
-| **Intermedia** | Predictores fuertes/moderados | **EUS o colangioRM** primero; ERCP si confirma |
-| **Baja** | Sin predictores | Colecistectomia + CIO si dudas |
+- ****Alta****: ≥1 predictor muy fuerte — **ERCP directa** terapeutica
+- ****Intermedia****: Predictores fuertes/moderados — **EUS o colangioRM** primero; ERCP si confirma
+- ****Baja****: Sin predictores — Colecistectomia + CIO si dudas
 
 ### Manejo inicial — asegura el 6
-NPO, fluidos, ATB profilactico solo si procedimiento; si colangitis = ATB precoz.
+- **Destino**: hospitalizar si ictericia obstructiva con sospecha de coledocolitiasis; UCI si colangitis/shock.
+- **Regimen**: **regimen 0** si ERCP o cirugia probable.
+- **Soporte**: via EV, cristaloide, analgesia, antiemetico; corregir coagulopatia/vitamina K si colestasia prolongada y procedimiento.
+- **ATB**:
+  - Coledocolitiasis **sin colangitis**: no ATB terapeutico de rutina; profilaxis segun protocolo si ERCP incompleta/obstruccion no drenada.
+  - Con colangitis o fiebre: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**.
+- **Procedimiento**: probabilidad alta ASGE → ERCP terapeutica; probabilidad intermedia → EUS/colangioRM antes.
+- **Despues de ERCP**: colecistectomia laparoscopica en la misma hospitalizacion si vesicula in situ y paciente operable.
 
 ### Manejo definitivo — para el 7
-ERCP + esfinterotomia + extraccion + colecistectomia laparoscopica diferida (misma hospitalizacion ideal).
+- ERCP + esfinterotomia + extraccion + colecistectomia laparoscopica diferida (misma hospitalizacion ideal).
 
 ### Complicaciones
-Colangitis, pancreatitis biliar, cirrosis biliar secundaria.
+- Colangitis
+- Pancreatitis biliar
+- Cirrosis biliar secundaria.
 
 ### Perlas
 - Si la vesicula esta in situ con litiasis = colecistectomia tras ERCP.
@@ -3607,28 +4964,45 @@ Colangitis, pancreatitis biliar, cirrosis biliar secundaria.
 **Motivos**: [[#M13 Ictericia + fiebre shock|M13]] · [[#M09 Ictericia + coluria acolia|M09]].
 
 ### Motivo de consulta y forma de presentacion
-**Charcot** (dolor HCD + fiebre + ictericia); **Reynolds** (+ shock + alteracion conciencia).
+- **Charcot** (dolor HCD + fiebre + ictericia); **Reynolds** (+ shock + alteracion conciencia).
 
 ### Anamnesis remota dirigida
-Litiasis biliar, ERCP/stents previos, tumor periampular, IS.
+- Litiasis biliar
+- ERCP/stents previos
+- Tumor periampular
+- IS.
 
 ### Anamnesis proxima
-Tiempo, calofrios, ictericia, dolor, sintomas hemodinamicos.
+- Tiempo
+- Calofrios
+- Ictericia
+- Dolor
+- Sintomas hemodinamicos.
 
 ### Examen fisico dirigido
-Sepsis, ictericia, Murphy.
+- Sepsis
+- Ictericia
+- Murphy.
 
 ### Sintesis y razonamiento clinico
-> "Sepsis biliar = colangitis. Reanimacion, ATB precoz, drenaje biliar urgente por ERCP. UCI si Tokyo III."
+> "Sepsis biliar = colangitis. Reanimacion, ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h o pip-tazo 4,5 g EV c/6-8 h, drenaje biliar urgente por ERCP. UCI si Tokyo III."
 
 ### Laboratorio
-Hemograma, PCR, perfil hepatico colestasico, lactato, INR, **hemocultivos x 2**.
+- Hemograma
+- PCR
+- Perfil hepatico colestasico
+- Lactato
+- INR
+- **hemocultivos x 2**.
 
 ### Imagenes
-Eco, TAC (descartar absceso/tumor), colangioRM si estable, ERCP terapeutica.
+- Eco
+- TAC (descartar absceso/tumor)
+- ColangioRM si estable
+- ERCP terapeutica.
 
 ### Diagnostico
-**Tokyo 2018**: A (inflamacion sistemica), B (colestasia), C (imagen via biliar dilatada/causa). Diagnostico definitivo si A + B + C; sospecha si A + B o A + C.
+- **Tokyo 2018**: A (inflamacion sistemica), B (colestasia), C (imagen via biliar dilatada/causa). Diagnostico definitivo si A + B + C; sospecha si A + B o A + C.
 
 ### Clasificaciones que si o si hay que saber
 - **Tokyo I**: leve, sin disfuncion organo.
@@ -3637,16 +5011,19 @@ Eco, TAC (descartar absceso/tumor), colangioRM si estable, ERCP terapeutica.
 
 ### Manejo inicial — asegura el 6
 - Cristaloide 30 mL/kg si hipoperfusion.
-- ATB amplio precoz (pip-tazo 4,5 g c/8 h o ceftriaxona + metronidazol; agregar amikacina si nosocomial/grave).
-- Hemocultivos antes.
+- Hemocultivos x 2 antes de ATB si no retrasa.
+- ATB amplio precoz: pip-tazo **4,5 g EV c/6-8 h** o ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h**; agregar amikacina **15-20 mg/kg EV x 1** si shock, nosocomial o riesgo multi-R.
 - Vasopresor (noradrenalina) si PAM <65.
 - **Drenaje biliar**: Tokyo I electivo 24-48 h; Tokyo II en <72 h; **Tokyo III ERCP <24 h** o drenaje percutaneo si no disponible.
+- Regimen 0, monitor, sonda Foley si shock, UCI/intermedio segun disfuncion.
 
 ### Manejo definitivo — para el 7
-ERCP + esfinterotomia ± stent; colecistectomia diferida si litiasis biliar.
+- ERCP + esfinterotomia ± stent; colecistectomia diferida si litiasis biliar.
 
 ### Complicaciones
-Sepsis severa, falla organica, mortalidad alta sin drenaje precoz.
+- Sepsis severa
+- Falla organica
+- Mortalidad alta sin drenaje precoz.
 
 ### Perlas
 - Drenaje salva la vida; ATB solo no basta.
@@ -3657,38 +5034,64 @@ Sepsis severa, falla organica, mortalidad alta sin drenaje precoz.
 **Motivos**: [[#M22 Dolor abdominal + peritonismo|M22]] · [[#M01 Dolor abdominal difuso abdomen agudo|M01]].
 
 ### Motivo de consulta y forma de presentacion
-Inicio brusco "puñalada" en epigastrio, abdomen en tabla, taquicardia, posible shock.
+- Inicio brusco "puñalada" en epigastrio, abdomen en tabla, taquicardia, posible shock.
 
 ### Anamnesis remota dirigida
-AINE, ASA, esteroides, ulcera previa, H. pylori, cancer.
+- AINE
+- ASA
+- Esteroides
+- Ulcera previa
+- H. pylori
+- Cancer.
 
 ### Anamnesis proxima
-Inicio subito, vomitos, fiebre tardia.
+- Inicio subito
+- Vomitos
+- Fiebre tardia.
 
 ### Examen fisico dirigido
-Abdomen en tabla, ausencia RHA, perdida matidez hepatica.
+- Abdomen en tabla
+- Ausencia RHA
+- Perdida matidez hepatica.
 
 ### Sintesis y razonamiento clinico
 > "Inicio brusco con abdomen en tabla = viscera perforada. Pido Rx torax de pie buscando neumoperitoneo, TAC si dudas. Pabellon urgente."
 
 ### Laboratorio
-Hemograma, lactato, gases, INR, grupo, lipasa, perfil hepatico.
+- Hemograma
+- Lactato
+- Gases
+- INR
+- Grupo
+- Lipasa
+- Perfil hepatico.
 
 ### Imagenes
 - Rx torax de pie: aire subdiafragmatico.
 - **TAC con contraste**: ubica perforacion, signos de viscera/contenido.
 
 ### Diagnostico
-Imagenologico + clinica.
+- Imagenologico + clinica.
 
 ### Manejo inicial — asegura el 6
-ABCDE, 2 vias, cristaloide, **ATB amplio (pip-tazo 4,5 g o ceftriaxona + metronidazol)**, **IBP EV (omeprazol 80 mg bolo + 8 mg/h)**, SNG, sonda Foley, analgesia.
+- **Destino**: pabellon urgente; UCI/intermedio si shock, anciano fragil o sepsis.
+- **Regimen**: **regimen 0**.
+- **Accesos/soporte**: 2 vias gruesas, cristaloide, grupo/Rh y pruebas cruzadas, sonda Foley si reanimacion.
+- **Sonda**: SNG para descompresion si vomitos/distension o retencion gastrica.
+- **ATB**: pip-tazo **4,5 g EV c/6-8 h** o ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h**.
+- **IBP**: omeprazol **80 mg EV bolo + 8 mg/h** si sospecha ulcera peptica perforada.
+- **Analgesia**: paracetamol 1 g EV c/6-8 h + opioide titulado si dolor severo; evitar AINE.
+- **Control de foco**: no demorar cirugia por TAC si peritonitis franca y neumoperitoneo evidente.
 
 ### Manejo definitivo — para el 7
-**Pabellon urgente**: cierre + omentoplastia (parche de Graham) + lavado + drenaje. Resecciones si malignidad/extension. Investigar y tratar **H. pylori** post.
+- **Pabellon urgente**: cierre + omentoplastia (parche de Graham) + lavado + drenaje. Resecciones si malignidad/extension. Investigar y tratar **H. pylori** post.
 
 ### Complicaciones
-Sepsis abdominal, abscesos, ileo prolongado, fistula, mortalidad alta en viejos.
+- Sepsis abdominal
+- Abscesos
+- Ileo prolongado
+- Fistula
+- Mortalidad alta en viejos.
 
 ### Perlas
 - Rx torax pie ANTES de TAC (rapida, especifica).
@@ -3699,10 +5102,10 @@ Sepsis abdominal, abscesos, ileo prolongado, fistula, mortalidad alta en viejos.
 **Motivos**: [[#M14 Dolor epigastrico irradiado a dorso|M14]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor epigastrico continuo intenso irradiado a dorso, vomitos.
+- Dolor epigastrico continuo intenso irradiado a dorso, vomitos.
 
 ### Anamnesis remota dirigida
-Etiologia (mnemotecnico **I GET SMASHED**):
+- Etiologia (mnemotecnico **I GET SMASHED**):
 - **I**diopatica (~10%).
 - **G**allstones / litiasis biliar (~50% en Chile, causa #1).
 - **E**thanol / OH cronico (~20-30%).
@@ -3716,16 +5119,35 @@ Etiologia (mnemotecnico **I GET SMASHED**):
 - **D**rugs (azatioprina, valproato, IECA, GLP-1, didanosina, estrogenos).
 
 ### Anamnesis proxima
-Tiempo, posicion antialgica, vomitos, ictericia, fiebre.
+- Tiempo
+- Posicion antialgica
+- Vomitos
+- Ictericia
+- Fiebre.
 
 ### Examen fisico dirigido
-Sensibilidad epigastrica, ileo, distension, signos de Cullen/Grey-Turner (hemorragica grave).
+- Sensibilidad epigastrica
+- Ileo
+- Distension
+- Signos de Cullen/Grey-Turner (hemorragica grave).
 
 ### Sintesis y razonamiento clinico
 > "Paciente con dolor epigastrico + lipasa >3x VN + TAC compatible = pancreatitis aguda. Etiologia mas probable [biliar/OH/TG]. Estratifico Marshall/BISAP. Manejo: fluidos cristaloides agresivos primeras 24 h, analgesia, nutricion enteral precoz, sin ATB profilactico."
 
 ### Laboratorio
-**Lipasa** >3x VN, hemograma, PCR (>150 a 48 h = grave), funcion renal, ELP, calcio, glicemia, perfil hepatico, TG, gases, lactato, LDH, BUN.
+- **Lipasa** >3x VN
+- Hemograma
+- PCR (>150 a 48 h = grave)
+- Funcion renal
+- ELP
+- Calcio
+- Glicemia
+- Perfil hepatico
+- TG
+- Gases
+- Lactato
+- LDH
+- BUN.
 
 ### Imagenes
 - **Eco**: descartar litiasis biliar siempre.
@@ -3733,7 +5155,7 @@ Sensibilidad epigastrica, ileo, distension, signos de Cullen/Grey-Turner (hemorr
 - ColangioRM/EUS si coledocolitiasis persistente.
 
 ### Diagnostico
-**2 de 3**: clinica, lipasa >3x VN, imagen.
+- **2 de 3**: clinica, lipasa >3x VN, imagen.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -3791,11 +5213,18 @@ Sensibilidad epigastrica, ileo, distension, signos de Cullen/Grey-Turner (hemorr
 - **Biliar leve**: colecistectomia laparoscopica en la misma hospitalizacion.
 - **Biliar con coledocolitiasis/colangitis**: ERCP <24-72 h.
 - **Hipertrigliceridemica**: insulina EV ± plasmaferesis.
-- **Necrosis infectada**: ATB (carbapenem o pip-tazo) + drenaje "step-up" (percutaneo → endoscopico/quirurgico).
+- **Necrosis infectada**: ATB (meropenem **1 g EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**) + drenaje "step-up" (percutaneo → endoscopico/quirurgico).
 - **Coleccion no infectada >4 sem**: drenaje endoscopico si sintomatica.
 
 ### Complicaciones
-SIRS, falla organica, necrosis infectada, pseudoquistes, abscesos, hemorragia, trombosis esplenica, diabetes secundaria.
+- SIRS
+- Falla organica
+- Necrosis infectada
+- Pseudoquistes
+- Abscesos
+- Hemorragia
+- Trombosis esplenica
+- Diabetes secundaria.
 
 ### GES
 No directa.
@@ -3813,29 +5242,51 @@ No directa.
 **Motivos**: [[#M18 Melena hematemesis|M18]] · [[#M17 Melena + baja de peso lesion EDA|M17]].
 
 ### Motivo de consulta y forma de presentacion
-Hematemesis (sangre fresca o borra de cafe), melena. Compromiso hemodinamico variable.
+- Hematemesis (sangre fresca o borra de cafe), melena. Compromiso hemodinamico variable.
 
 ### Anamnesis remota dirigida
-AINE, ASA, esteroides, anticoagulantes, H. pylori, ulcera previa, OH/DHC/varices, vomitos previos (Mallory-Weiss), cancer, fistulas.
+- AINE
+- ASA
+- Esteroides
+- Anticoagulantes
+- H. pylori
+- Ulcera previa
+- OH/DHC/varices
+- Vomitos previos (Mallory-Weiss)
+- Cancer
+- Fistulas.
 
 ### Anamnesis proxima
-Cantidad, frecuencia, sintomas hemodinamicos, dolor.
+- Cantidad
+- Frecuencia
+- Sintomas hemodinamicos
+- Dolor.
 
 ### Examen fisico dirigido
-Vitales (shock), palidez, signos DHC, TR (melena).
+- Vitales (shock)
+- Palidez
+- Signos DHC
+- TR (melena).
 
 ### Sintesis y razonamiento clinico
-> "HDA con [estable/inestable]. 2 vias gruesas, cristaloide cauto, transfundir <7 (<8 cardiopata), IBP bolo+infusion, EDA <24 h. Si DHC = terlipresina + ATB + EDA <12 h."
+> "HDA con [estable/inestable]. 2 vias gruesas, cristaloide cauto, transfundir <7 (<8 cardiopata), IBP bolo+infusion, EDA <24 h. Si DHC = terlipresina + ceftriaxona 1 g EV c/24 h + EDA <12 h."
 
 ### Laboratorio
-Hemograma, INR/TTPK, grupo y Rh, BUN/creatinina, ELP, perfil hepatico, gases, lactato.
+- Hemograma
+- INR/TTPK
+- Grupo y Rh
+- BUN/creatinina
+- ELP
+- Perfil hepatico
+- Gases
+- Lactato.
 
 ### Imagenes
 - **EDA** diagnostica + terapeutica.
 - AngioTAC si EDA negativa con sangrado activo.
 
 ### Diagnostico
-EDA define etiologia.
+- EDA define etiologia.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -3862,6 +5313,8 @@ EDA define etiologia.
 - Antiemetico, NPO.
 - **Variceal**: terlipresina 2 mg EV bolo, luego 1-2 mg c/4-6 h o somatostatina 250 mcg bolo + 250 mcg/h, **ATB ceftriaxona 1 g/d 7 d**, EDA <12 h, ligadura/escleroterapia.
 - Sengstaken-Blakemore = rescate; TIPS si refractario.
+- **Destino**: hospitalizar; UCI/intermedio si shock, sangrado activo, cirrosis descompensada, requerimiento transfusional o Glasgow-Blatchford alto.
+- **Reversion TACO**: warfarina con vitamina K **5-10 mg EV** + CCP **25-50 U/kg** si sangrado grave; dabigatran con idarucizumab **5 g EV**; anti-Xa con andexanet o CCP segun disponibilidad.
 
 ### Manejo definitivo — para el 7
 - Erradicacion H. pylori si presente.
@@ -3869,7 +5322,12 @@ EDA define etiologia.
 - Cirugia o angioembolizacion si fracaso endoscopico.
 
 ### Complicaciones
-Shock, IAM, AKI, broncoaspiracion, recurrencia, mortalidad alta en variceal.
+- Shock
+- IAM
+- AKI
+- Broncoaspiracion
+- Recurrencia
+- Mortalidad alta en variceal.
 
 ### Perlas
 - BUN alto en HDA por reabsorcion proteica.
@@ -3880,28 +5338,46 @@ Shock, IAM, AKI, broncoaspiracion, recurrencia, mortalidad alta en variceal.
 **Motivos**: [[#M26 Cancer incidental post colecistectomia|M26]] · [[#M09 Ictericia + coluria acolia|M09]] · [[#M30 Eco con polipo vesicular|M30]].
 
 ### Motivo de consulta y forma de presentacion
-Hallazgo incidental en biopsia post-colecistectomia o ictericia indolora con masa.
+- Hallazgo incidental en biopsia post-colecistectomia o ictericia indolora con masa.
 
 ### Anamnesis remota dirigida
-Mujer, mapuche/etnias chilenas, edad >60, litiasis cronica, polipo, vesicula porcelana, PSC.
+- Mujer
+- Mapuche/etnias chilenas
+- Edad >60
+- Litiasis cronica
+- Polipo
+- Vesicula porcelana
+- PSC.
 
 ### Anamnesis proxima
-Sintomas residuales, baja peso, ictericia, dolor.
+- Sintomas residuales
+- Baja peso
+- Ictericia
+- Dolor.
 
 ### Examen fisico dirigido
-Ictericia, masa, hepatomegalia, ascitis, ganglios.
+- Ictericia
+- Masa
+- Hepatomegalia
+- Ascitis
+- Ganglios.
 
 ### Sintesis y razonamiento clinico
 > "Cancer vesicular T [a/b/2/3/4]. T1a = colecistectomia suficiente; T1b/T2 = re-reseccion con segmentos hepaticos IVb/V + linfadenectomia portal."
 
 ### Laboratorio
-Perfil hepatico, CA 19-9, CEA, hemograma.
+- Perfil hepatico
+- CA 19-9
+- CEA
+- Hemograma.
 
 ### Imagenes
-TAC TAP, RNM hepatobiliar, PET segun caso.
+- TAC TAP
+- RNM hepatobiliar
+- PET segun caso.
 
 ### Diagnostico
-Anatomia patologica de pieza operatoria o biopsia tras imagen.
+- Anatomia patologica de pieza operatoria o biopsia tras imagen.
 
 ### Clasificaciones que si o si hay que saber
 - **TNM**:
@@ -3913,7 +5389,11 @@ Anatomia patologica de pieza operatoria o biopsia tras imagen.
   - T4: tronco celiaco, metastasis.
 
 ### Manejo inicial — asegura el 6
-Estabilizar, derivacion oncologica.
+- **Destino**: derivar a cirugia hepatobiliar/oncologia; hospitalizar si ictericia obstructiva con colangitis, sepsis, dolor severo, mal estado general o deshidratacion.
+- **Si hallazgo incidental post-colecistectomia**: solicitar informe anatomopatologico completo con profundidad T, margenes, compromiso cistico y ganglios.
+- **Etapificacion**: TAC TAP + RNM hepatobiliar; perfil hepatico, CA 19-9 y CEA.
+- **Ictericia/colangitis**: manejo como colangitis si fiebre o sepsis: hemocultivos, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**, y drenaje biliar ERCP/percutaneo segun anatomia.
+- **Sintomatico sin infeccion**: analgesia, antiemetico, nutricion y manejo de prurito; no ATB de rutina.
 
 ### Manejo definitivo — para el 7
 - T1a: seguimiento.
@@ -3922,7 +5402,8 @@ Estabilizar, derivacion oncologica.
 - Diseminado: paliativo (drenaje biliar, manejo dolor).
 
 ### Complicaciones
-Pronostico pobre globalmente; mejor en T1a.
+- Pronostico pobre globalmente
+- Mejor en T1a.
 
 ### GES
 **GES indirecta**: colelitiasis 35-49 sintomatica reduce incidencia. Cancer vesicula tiene cobertura limitada vs. otros cancer en esquema actualizado MINSAL.
@@ -3936,22 +5417,46 @@ Pronostico pobre globalmente; mejor en T1a.
 **Motivos**: [[#M17 Melena + baja de peso lesion EDA|M17]] · [[#M18 Melena hematemesis|M18]].
 
 ### Motivo de consulta y forma de presentacion
-Hombre >50 con saciedad precoz, baja peso, melena, dispepsia atipica, anemia. Si obstruye salida gastrica: **sindrome de retencion gastrica** (vomitos postprandiales con alimento poco digerido, plenitud precoz, distension, bazuqueo, deshidratacion). Avanzado: masa, Virchow, Krukenberg, Sister Mary Joseph.
+- Hombre >50 con saciedad precoz, baja peso, melena, dispepsia atipica, anemia. Si obstruye salida gastrica: **sindrome de retencion gastrica** (vomitos postprandiales con alimento poco digerido, plenitud precoz, distension, bazuqueo, deshidratacion). Avanzado: masa, Virchow, Krukenberg, Sister Mary Joseph.
 
 ### Anamnesis remota dirigida
-H. pylori, atrofia gastrica, anemia perniciosa, cancer familiar (Lynch, difuso CDH1), tabaco, dieta sal/ahumados, cirugia gastrica previa.
+- H. pylori
+- Atrofia gastrica
+- Anemia perniciosa
+- Cancer familiar (Lynch, difuso CDH1)
+- Tabaco
+- Dieta sal/ahumados
+- Cirugia gastrica previa.
 
 ### Anamnesis proxima
-Saciedad, vomitos (estenosis pilorica), disfagia, dolor, baja peso, melena.
+- Saciedad
+- Vomitos (estenosis pilorica)
+- Disfagia
+- Dolor
+- Baja peso
+- Melena.
 
 ### Examen fisico dirigido
-Caquexia, palidez, masa epigastrica, Virchow (sup izq), hepatomegalia, ascitis, Krukenberg (mujer), nodulo umbilical Sister Mary Joseph, bazuqueo.
+- Caquexia
+- Palidez
+- Masa epigastrica
+- Virchow (sup izq)
+- Hepatomegalia
+- Ascitis
+- Krukenberg (mujer)
+- Nodulo umbilical Sister Mary Joseph
+- Bazuqueo.
 
 ### Sintesis y razonamiento clinico
 > "Paciente con melena + baja peso + EDA con masa = cancer gastrico. Biopsia, TAC TAP, EUS, etapificacion TNM, GES y plan multidisciplinario."
 
 ### Laboratorio
-Hemograma, albumina, perfil hepatico, CEA/CA 19-9, perfil renal, FA.
+- Hemograma
+- Albumina
+- Perfil hepatico
+- CEA/CA 19-9
+- Perfil renal
+- FA.
 
 ### Imagenes
 - **EDA con biopsia** (>6 muestras del borde y centro).
@@ -3960,7 +5465,7 @@ Hemograma, albumina, perfil hepatico, CEA/CA 19-9, perfil renal, FA.
 - PET seleccionado.
 
 ### Diagnostico
-EDA + biopsia.
+- EDA + biopsia.
 
 ### Clasificaciones que si o si hay que saber
 **Borrmann (macroscopico al EDA)**:
@@ -3981,7 +5486,16 @@ EDA + biopsia.
 - M1 metastasis a distancia (peritoneal, hepatica, Virchow, Krukenberg).
 
 ### Manejo inicial — asegura el 6
-Estabilizar, evaluar nutricion, derivar. Si hay retencion/obstruccion: **SNG de entrada**, cristaloides, corregir hipocloremia/hipokalemia/alcalosis, antiemetico y decidir stent vs cirugia derivativa segun resecabilidad.
+- **Destino**: derivar por GES a cirugia digestiva/oncologia; hospitalizar si sangrado activo, obstruccion, deshidratacion, anemia severa o mal estado general.
+- **Si melena/HDA activa**: 2 vias, grupo/Rh, transfundir si Hb <7 (<8 cardiopata), omeprazol **80 mg EV bolo + 8 mg/h**, EDA terapeutica si sangra.
+- **Si retencion gastrica/obstruccion pilorica**:
+  - **Regimen 0**.
+  - **SNG de entrada** para descompresion.
+  - Cristaloide EV, corregir hipocloremia/hipokalemia/alcalosis metabolica.
+  - Ondansetron **4 mg EV c/8 h**.
+  - Definir stent, gastro-yeyunostomia o reseccion segun resecabilidad y performance.
+- **Nutricion**: albumina, soporte nutricional precoz; sonda enteral si no tolera VO.
+- **ATB**: no de rutina; solo si perforacion, neumonia aspirativa, sepsis o procedimiento contaminado.
 
 ### Manejo definitivo — para el 7
 - **Resecable**: gastrectomia (subtotal/total) + linfadenectomia D2; **quimio perioperatoria FLOT** (5-FU/leucovorin/oxaliplatino/docetaxel).
@@ -3989,10 +5503,15 @@ Estabilizar, evaluar nutricion, derivar. Si hay retencion/obstruccion: **SNG de 
 - **No resecable / M1**: QT paliativa; si obstruye o sangra, **stent**, gastro-yeyunostomia/cirugia derivativa o manejo endoscopico/hemostatico segun caso.
 
 ### Complicaciones
-Obstruccion, sangrado, perforacion, dumping post-gastrectomia, deficit nutricionales (Vit B12, hierro), recurrencia.
+- Obstruccion
+- Sangrado
+- Perforacion
+- Dumping post-gastrectomia
+- Deficit nutricionales (Vit B12, hierro)
+- Recurrencia.
 
 ### GES
-**GES 25 cancer gastrico**: confirmacion ≤30 d, tratamiento ≤30 d.
+**GES 27 cancer gastrico**: confirmacion ≤30 d, tratamiento ≤30 d.
 
 ### Errores
 - Olvidar Virchow/Krukenberg/Sister Mary Joseph.
@@ -4009,22 +5528,45 @@ Obstruccion, sangrado, perforacion, dumping post-gastrectomia, deficit nutricion
 **Motivos**: [[#M15 Cambio habito intestinal anemia|M15]] · [[#M16 Rectorragia hematoquezia HDB|M16]] · [[#M02 Dolor FII hipogastrio + fiebre|M02]] · [[#M03 Distension + vomitos + obstipacion|M03]].
 
 ### Motivo de consulta y forma de presentacion
-Cambio habito, anemia ferropenica, baja peso, sangrado, dolor, masa, obstruccion. Recto: tenesmo, rectorragia, dolor.
+- Cambio habito, anemia ferropenica, baja peso, sangrado, dolor, masa, obstruccion. Recto: tenesmo, rectorragia, dolor.
 
 ### Anamnesis remota dirigida
-Edad ≥50, cancer/PAF/Lynch familiar, EII, polipos, RT pelviana, dieta, obesidad, tabaco, OH.
+- Edad ≥50
+- Cancer/PAF/Lynch familiar
+- EII
+- Polipos
+- RT pelviana
+- Dieta
+- Obesidad
+- Tabaco
+- OH.
 
 ### Anamnesis proxima
-Tipo de cambio, sangre, mucosidad, tenesmo, baja peso, sintomas obstructivos.
+- Tipo de cambio
+- Sangre
+- Mucosidad
+- Tenesmo
+- Baja peso
+- Sintomas obstructivos.
 
 ### Examen fisico dirigido
-Estado general, palidez, masa, hepatomegalia, ascitis, **TR** (masa rectal, sangre, distancia al margen anal), ganglios.
+- Estado general
+- Palidez
+- Masa
+- Hepatomegalia
+- Ascitis
+- **TR** (masa rectal, sangre, distancia al margen anal)
+- Ganglios.
 
 ### Sintesis y razonamiento clinico
 > "Paciente >50 con cambio habito + anemia = CCR hasta probar lo contrario. Pido colonoscopia + biopsia, CEA, TAC TAP. Si recto = RM pelvis. Etapifico TNM y derivo por GES."
 
 ### Laboratorio
-Hemograma, ferritina, **CEA**, perfil hepatico, INR.
+- Hemograma
+- Ferritina
+- **CEA**
+- Perfil hepatico
+- INR.
 
 ### Imagenes
 - **Colonoscopia + biopsia** gold standard.
@@ -4033,7 +5575,7 @@ Hemograma, ferritina, **CEA**, perfil hepatico, INR.
 - PET seleccionado.
 
 ### Diagnostico
-Histologia.
+- Histologia.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -4070,8 +5612,18 @@ Histologia.
 - **MSI / dMMR**: alto = inmunoterapia (pembrolizumab) en metastasico; tambien predice mejor pronostico II y peor respuesta a 5-FU adyuvante.
 
 ### Manejo inicial — asegura el 6
-Estabilizar, transfundir si anemia severa, descomprimir si obstruccion (stent/ostomia).
-- Si hay urgencia con obstruccion/peritonitis, explica opciones: stent puente si colon izquierdo y estable, reseccion con anastomosis ± ostomia, o **Hartmann**.
+- **Destino**: activar GES y derivar a coloproctologia/oncologia; hospitalizar si obstruccion, sangrado importante, perforacion, dolor severo o anemia sintomatica.
+- **Estable, sin urgencia**:
+  - No requiere regimen 0 inmediato.
+  - Colonoscopia + biopsia, CEA, TAC TAP; RM pelvis si recto.
+  - Corregir anemia ferropenica y optimizar nutricion.
+- **Obstruccion por CCR**:
+  - Hospitalizar, **regimen 0**, via EV, fluidos, corregir ELP.
+  - SNG si vomitos/distension alta.
+  - Analgesia y antiemetico.
+  - ATB solo si perforacion, sepsis o cirugia contaminada: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**.
+  - Opciones: stent puente si colon izquierdo y estable, ostomia de descarga, reseccion con anastomosis ± ostomia, o **Hartmann**.
+- **Sangrado**: transfundir si Hb <7 (<8 cardiopata) y preparar colonoscopia/angioTAC segun estabilidad.
 
 ### Manejo definitivo — para el 7
 - **Colon**: hemicolectomia derecha/izquierda/sigmoidectomia + linfadenectomia. QT adyuvante (FOLFOX) si N+ o T4.
@@ -4080,7 +5632,12 @@ Estabilizar, transfundir si anemia severa, descomprimir si obstruccion (stent/os
 - **Metastasis irresecables**: QT (FOLFOX/FOLFIRI ± antiEGFR/antiVEGF segun KRAS/BRAF/MSI).
 
 ### Complicaciones
-Obstruccion, perforacion, hemorragia, recurrencia, metastasis, sindrome de bajo recto post-TME.
+- Obstruccion
+- Perforacion
+- Hemorragia
+- Recurrencia
+- Metastasis
+- Sindrome de bajo recto post-TME.
 
 ### GES
 **GES 70**: cancer colorrectal en ≥15 a, confirmacion ≤45 d, tratamiento ≤30 d.
@@ -4099,22 +5656,35 @@ Obstruccion, perforacion, hemorragia, recurrencia, metastasis, sindrome de bajo 
 **Motivos**: [[#M16 Rectorragia hematoquezia HDB|M16]] · [[#M02 Dolor FII hipogastrio + fiebre|M02]].
 
 ### Motivo de consulta y forma de presentacion
-Diverticulosis: hallazgo. Diverticulitis: ver [[#P08 Diverticulitis aguda|P08]]. **Sangrado diverticular**: rectorragia indolora abundante en >60a (causa #1 de HDB grave).
+- Diverticulosis: hallazgo. Diverticulitis: ver [[#P08 Diverticulitis aguda|P08]]. **Sangrado diverticular**: rectorragia indolora abundante en >60a (causa #1 de HDB grave).
 
 ### Anamnesis remota dirigida
-Edad, AINE, anticoagulantes, diverticulosis conocida, episodios.
+- Edad
+- AINE
+- Anticoagulantes
+- Diverticulosis conocida
+- Episodios.
 
 ### Anamnesis proxima
-Inicio, cantidad, asociados (sin dolor habitualmente), sintomas hemodinamicos.
+- Inicio
+- Cantidad
+- Asociados (sin dolor habitualmente)
+- Sintomas hemodinamicos.
 
 ### Examen fisico dirigido
-Vitales, abdomen blando, TR.
+- Vitales
+- Abdomen blando
+- TR.
 
 ### Sintesis y razonamiento clinico
 > "Anciano con rectorragia indolora abundante = sangrado diverticular hasta probar lo contrario. Estabilizar, colonoscopia preparada (eventual angioTAC si activo)."
 
 ### Laboratorio
-Hemograma, INR, BUN/creatinina, grupo y Rh, lactato.
+- Hemograma
+- INR
+- BUN/creatinina
+- Grupo y Rh
+- Lactato.
 
 ### Imagenes
 - **Colonoscopia** (preparada cuando posible) terapeutica (clip, escleroterapia, banda).
@@ -4122,10 +5692,15 @@ Hemograma, INR, BUN/creatinina, grupo y Rh, lactato.
 - Cintigrafia con globulos rojos si oculto.
 
 ### Diagnostico
-Endoscopico/imagenologico.
+- Endoscopico/imagenologico.
 
 ### Manejo inicial — asegura el 6
-Reanimar, transfundir si Hb baja, anticoagulante revertir si activo.
+- **Destino**: hospitalizar si sangrado abundante, anemia, comorbilidad o inestabilidad; ambulatorio solo si sangrado autolimitado escaso y estudio programado claro.
+- **Reanimacion**: 2 vias EV, cristaloide si hipovolemia, grupo/Rh, hemograma seriado.
+- **Transfusion**: Hb <7 g/dL o <8 g/dL si cardiopata/sintomatico.
+- **Anticoagulantes**: suspender/revertir si sangrado activo grave segun farmaco.
+- **Procedimiento**: colonoscopia preparada si estable; angioTAC si sangrado activo e inestable; EDA si sospecha HDA de transito rapido.
+- **ATB**: no de rutina en sangrado diverticular aislado; indicar solo si diverticulitis, colitis infecciosa/sepsis o procedimiento/cirugia contaminada.
 
 ### Manejo definitivo — para el 7
 - Colonoscopia con terapia.
@@ -4133,7 +5708,9 @@ Reanimar, transfundir si Hb baja, anticoagulante revertir si activo.
 - Cirugia (colectomia segmentaria/subtotal) si masivo recurrente refractario.
 
 ### Complicaciones
-Recurrencia, isquemia post embolizacion, mortalidad significativa en ancianos.
+- Recurrencia
+- Isquemia post embolizacion
+- Mortalidad significativa en ancianos.
 
 ### Perlas
 - Sangrado autolimita en 70-80%.
@@ -4144,40 +5721,76 @@ Recurrencia, isquemia post embolizacion, mortalidad significativa en ancianos.
 **Motivos**: [[#M16 Rectorragia hematoquezia HDB|M16]].
 
 ### Motivo de consulta y forma de presentacion
-Sangrado por recto, rojo o oscuro. Estable o inestable.
+- Sangrado por recto, rojo o oscuro. Estable o inestable.
 
 ### Anamnesis remota dirigida
-Edad, AINE, anticoagulantes, diverticulosis, EII, RT, cancer, hemorroides.
+- Edad
+- AINE
+- Anticoagulantes
+- Diverticulosis
+- EII
+- RT
+- Cancer
+- Hemorroides.
 
 ### Anamnesis proxima
-Color, cantidad, frecuencia, dolor, baja peso, transito.
+- Color
+- Cantidad
+- Frecuencia
+- Dolor
+- Baja peso
+- Transito.
 
 ### Examen fisico dirigido
-Vitales, abdomen, **TR** (masa, sangre), inspeccion anal, anoscopia.
+- Vitales
+- Abdomen
+- **TR** (masa, sangre)
+- Inspeccion anal
+- Anoscopia.
 
 ### Sintesis y razonamiento clinico
 > "HDB en paciente >50 obliga a colonoscopia. Si inestable: estabilizar primero, EDA para descartar HDA masiva, luego colonoscopia/angioTAC."
 
 ### Laboratorio
-Hemograma, INR, BUN/creatinina, grupo, lactato.
+- Hemograma
+- INR
+- BUN/creatinina
+- Grupo
+- Lactato.
 
 ### Imagenes
-**Colonoscopia** (preparada), **angioTAC** si activo inestable, EDA si inestable para descartar HDA, cintigrafia con globulos rojos si oculto.
+- **Colonoscopia** (preparada)
+- **angioTAC** si activo inestable
+- EDA si inestable para descartar HDA
+- Cintigrafia con globulos rojos si oculto.
 
 ### Diagnostico
-Endoscopico/imagenologico.
+- Endoscopico/imagenologico.
 
 ### Causas
 Diverticular (#1 grave), angiodisplasia, hemorroides, fisura, EII, [[#P19 Cancer colorrectal|cancer]], colitis isquemica, post-polipectomia.
 
 ### Manejo inicial — asegura el 6
-2 vias gruesas, cristaloide, transfundir si Hb <7 (<8 cardiopata), revertir anticoagulante si activo, IBP si sospecha HDA, hospitalizar si activo o comorbilidad.
+- **Estabilidad primero**:
+  - Si inestable: ABC, 2 vias 16-18G, cristaloide, grupo/Rh, pruebas cruzadas, monitor.
+  - Transfundir si Hb <7 g/dL (<8 g/dL cardiopata o sintomatico).
+  - Plaquetas si <50K con sangrado; revertir anticoagulante si activo grave.
+- **Destino**: hospitalizar si sangrado activo, comorbilidad, anemia, inestabilidad o requiere transfusion; UCI/intermedio si shock.
+- **Regimen**: regimen 0 hasta definir endoscopia si sangrado activo.
+- **IBP**: omeprazol **80 mg EV bolo + 8 mg/h** si duda HDA/rectorragia masiva con BUN alto.
+- **Procedimiento**:
+  - Inestable: EDA primero si sospecha HDA; angioTAC si HDB activa.
+  - Estable: preparacion intestinal + colonoscopia diagnostica/terapeutica.
+- **ATB**: no de rutina; solo segun foco (colitis, sepsis, diverticulitis complicada).
 
 ### Manejo definitivo — para el 7
-Colonoscopia (clip, escleroterapia, banda), angioembolizacion, cirugia.
+- Colonoscopia (clip, escleroterapia, banda), angioembolizacion, cirugia.
 
 ### Complicaciones
-Shock, IAM, AKI, recurrencia.
+- Shock
+- IAM
+- AKI
+- Recurrencia.
 
 ### Perlas
 - BUN alto = pensar HDA con transito rapido.
@@ -4188,28 +5801,37 @@ Shock, IAM, AKI, recurrencia.
 **Motivos**: [[#M06 Dolor anal perianal intenso|M06]] · [[#M16 Rectorragia hematoquezia HDB|M16]].
 
 ### Motivo de consulta y forma de presentacion
-Sangrado al defecar (rojo, sobre las heces o papel), prurito, prolapso, dolor solo si trombosada o complicada.
+- Sangrado al defecar (rojo, sobre las heces o papel), prurito, prolapso, dolor solo si trombosada o complicada.
 
 ### Anamnesis remota dirigida
-Constipacion, esfuerzo defecatorio, embarazo, sedentarismo, dieta pobre en fibra.
+- Constipacion
+- Esfuerzo defecatorio
+- Embarazo
+- Sedentarismo
+- Dieta pobre en fibra.
 
 ### Anamnesis proxima
-Sangrado, dolor (subito = trombosada), prolapso, secrecion.
+- Sangrado
+- Dolor (subito = trombosada)
+- Prolapso
+- Secrecion.
 
 ### Examen fisico dirigido
-Inspeccion: nodulo violaceo en margen anal (trombosada externa), prolapso, plicomas. Anoscopia para internas (no se palpan en TR).
+- Inspeccion: nodulo violaceo en margen anal (trombosada externa)
+- Prolapso
+- Plicomas. Anoscopia para internas (no se palpan en TR).
 
 ### Sintesis y razonamiento clinico
 > "Sangrado al defecar sin baja peso ni cambio habito en <50 = hemorroides. Confirmar con anoscopia. Trombosada <72 h = trombectomia local."
 
 ### Laboratorio
-Hemograma si sangrado importante.
+- Hemograma si sangrado importante.
 
 ### Imagenes
-Anoscopia/rectoscopia.
+- Anoscopia/rectoscopia.
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Clasificaciones que si o si hay que saber
 **Goligher (hemorroides internas)**:
@@ -4233,7 +5855,13 @@ Clinico.
 - III-IV: hemorroidectomia (Milligan-Morgan o Ferguson) o hemorroidopexia con stapler.
 
 ### Complicaciones
-Trombosis, sangrado masivo, anemia, prolapso irreductible, infeccion postop, RAO, estenosis.
+- Trombosis
+- Sangrado masivo
+- Anemia
+- Prolapso irreductible
+- Infeccion postop
+- RAO
+- Estenosis.
 
 ### Errores
 - Atribuir rectorragia >50 sin estudio.
@@ -4248,28 +5876,37 @@ Trombosis, sangrado masivo, anemia, prolapso irreductible, infeccion postop, RAO
 **Motivos**: [[#M06 Dolor anal perianal intenso|M06]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor anal cortante con la defecacion + pequeño sangrado rojo al limpiarse.
+- Dolor anal cortante con la defecacion + pequeño sangrado rojo al limpiarse.
 
 ### Anamnesis remota dirigida
-Constipacion, esfuerzo, parto, EII (Crohn), TBC, ITS, malignidad.
+- Constipacion
+- Esfuerzo
+- Parto
+- EII (Crohn)
+- TBC
+- ITS
+- Malignidad.
 
 ### Anamnesis proxima
-Tiempo, dolor, sangrado, bulto.
+- Tiempo
+- Dolor
+- Sangrado
+- Bulto.
 
 ### Examen fisico dirigido
-Inspeccion: grieta longitudinal en linea media (90% posterior, 10% anterior). Cronica: plicoma centinela + papila hipertrofica. **Lateral o multiple = sospecha enfermedad subyacente** (Crohn, ITS, TBC, malignidad).
+- Inspeccion: grieta longitudinal en linea media (90% posterior, 10% anterior). Cronica: plicoma centinela + papila hipertrofica. **Lateral o multiple = sospecha enfermedad subyacente** (Crohn, ITS, TBC, malignidad).
 
 ### Sintesis y razonamiento clinico
 > "Dolor cortante post-defecacion con sangre escasa = fisura anal aguda. Linea media = idiopatica. Lateral/multiple = pensar Crohn/ITS/TB."
 
 ### Laboratorio
-Solo si sospecha causa secundaria.
+- Solo si sospecha causa secundaria.
 
 ### Imagenes
-Habitualmente no.
+- Habitualmente no.
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Manejo inicial — asegura el 6
 - Dieta rica en fibra, agua, banos de asiento, lactulosa.
@@ -4281,7 +5918,10 @@ Clinico.
 - Cirugia rara en aguda.
 
 ### Complicaciones
-Cronicidad, abscesos, estenosis, incontinencia post-LIS.
+- Cronicidad
+- Abscesos
+- Estenosis
+- Incontinencia post-LIS.
 
 ### Perlas
 - Fisura tipica = linea media.
@@ -4292,22 +5932,37 @@ Cronicidad, abscesos, estenosis, incontinencia post-LIS.
 **Motivos**: [[#M06 Dolor anal perianal intenso|M06]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor perianal pulsatil, fiebre, masa fluctuante, secrecion purulenta. Fistula = supuracion intermitente con orificio externo.
+- Dolor perianal pulsatil, fiebre, masa fluctuante, secrecion purulenta. Fistula = supuracion intermitente con orificio externo.
 
 ### Anamnesis remota dirigida
-DM, IS, EII (Crohn), abscesos previos, cirugia anal.
+- DM
+- IS
+- EII (Crohn)
+- Abscesos previos
+- Cirugia anal.
 
 ### Anamnesis proxima
-Tiempo, fiebre, secrecion, dolor con defecacion.
+- Tiempo
+- Fiebre
+- Secrecion
+- Dolor con defecacion.
 
 ### Examen fisico dirigido
-Masa fluctuante, eritema, calor, secrecion, orificios externos (fistula). Tacto rectal evita en absceso si dolor severo.
+- Masa fluctuante
+- Eritema
+- Calor
+- Secrecion
+- Orificios externos (fistula). Tacto rectal evita en absceso si dolor severo.
 
 ### Sintesis y razonamiento clinico
 > "Pus en perine = drenaje. Fistula post-absceso = fistulografia clinica + RM si compleja, manejo segun Park."
 
 ### Laboratorio
-Hemograma, PCR, glicemia, INR; cultivos del pus.
+- Hemograma
+- PCR
+- Glicemia
+- INR
+- Cultivos del pus.
 
 ### Imagenes
 - TAC pelvis si profundo.
@@ -4315,21 +5970,28 @@ Hemograma, PCR, glicemia, INR; cultivos del pus.
 - Ecografia endoanal en algunos casos.
 
 ### Diagnostico
-Clinico + imagen si profundo.
+- Clinico + imagen si profundo.
 
 ### Clasificaciones que si o si hay que saber
 - **Park (fistulas)**: interesfinterica, transesfinterica, supraesfinterica, extraesfinterica.
 
 ### Manejo inicial — asegura el 6
 - **Drenaje quirurgico** (ambulatorio si superficial, pabellon si profundo).
-- ATB solo si celulitis extensa, IS, sepsis, valvulopatia (amoxi/clav o ceftriaxona + metronidazol).
+- **Destino**: ambulatorio si absceso superficial drenado, afebril y sin comorbilidad; hospitalizar si profundo, IS/DM descompensada, sepsis, dolor no controlado o sospecha Fournier.
+- **Regimen**: regimen 0 si requiere pabellon; analgesia con paracetamol **1 g VO/EV c/8 h** + AINE si puede.
+- **ATB**: solo si celulitis extensa, IS, sepsis o valvulopatia: amoxi/clav **875/125 mg VO c/12 h** si estable; ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** si grave/hospitalizado.
+- **Fistula**: no resolver agresivamente en fase aguda salvo seton si se identifica trayecto y cirujano experto; estudio diferido con RM si compleja.
 
 ### Manejo definitivo — para el 7
 - **Fistula simple**: fistulotomia.
 - **Fistula compleja (transesfinterica alta, supra/extra)**: seton, LIFT, colgajos, fistula plug; protege esfinter.
 
 ### Complicaciones
-Recurrencia, fistula, incontinencia, sepsis, Fournier en IS/DM.
+- Recurrencia
+- Fistula
+- Incontinencia
+- Sepsis
+- Fournier en IS/DM.
 
 ### Perlas
 - Pus se drena; ATB no es sustituto.
@@ -4340,22 +6002,39 @@ Recurrencia, fistula, incontinencia, sepsis, Fournier en IS/DM.
 **Motivos**: [[#M23 Dolor de pierna claudicacion|M23]] · [[#M36 Pie diabetico|M36]].
 
 ### Motivo de consulta y forma de presentacion
-Claudicacion intermitente (dolor reproducible al caminar X metros, alivia con reposo). Avanzada: dolor en reposo, lesiones traficas, gangrena.
+- Claudicacion intermitente (dolor reproducible al caminar X metros, alivia con reposo). Avanzada: dolor en reposo, lesiones traficas, gangrena.
 
 ### Anamnesis remota dirigida
-Tabaco, DM, HTA, DLP, FA, IAM/AVE.
+- Tabaco
+- DM
+- HTA
+- DLP
+- FA
+- IAM/AVE.
 
 ### Anamnesis proxima
-Distancia claudicacion, dolor reposo nocturno, ulceras.
+- Distancia claudicacion
+- Dolor reposo nocturno
+- Ulceras.
 
 ### Examen fisico dirigido
-Pulsos (femoral, popliteo, tibial posterior, pedio), llenado capilar, color, temperatura, ulceras isquemicas (laterales, dolorosas, secas), atrofia, perdida de pelo.
+- Pulsos (femoral, popliteo, tibial posterior, pedio)
+- Llenado capilar
+- Color
+- Temperatura
+- Ulceras isquemicas (laterales, dolorosas, secas)
+- Atrofia
+- Perdida de pelo.
 
 ### Sintesis y razonamiento clinico
 > "Fumador con claudicacion + ITB <0,9 = EAOP. Optimizo FRCV, cesar tabaco, ejercicio supervisado, estatinas, ASA. Si Fontaine III-IV o ITB <0,4 sintomatico = revascularizacion."
 
 ### Laboratorio
-Lipidico, glicemia, HbA1c, creatinina, hemograma.
+- Lipidico
+- Glicemia
+- HbA1c
+- Creatinina
+- Hemograma.
 
 ### Imagenes
 - **ITB**.
@@ -4363,7 +6042,7 @@ Lipidico, glicemia, HbA1c, creatinina, hemograma.
 - AngioTAC o angiografia si revascularizacion.
 
 ### Diagnostico
-ITB + clinica.
+- ITB + clinica.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -4398,13 +6077,20 @@ ITB + clinica.
 | **<0,4** | **Isquemia critica** (dolor reposo, ulcera, gangrena) |
 
 ### Manejo inicial — asegura el 6
-Control FRCV intensivo, ejercicio supervisado, **cilostazol 100 mg c/12 h** (si claudicacion severa, no en IC), **estatina alta intensidad**, ASA 100 mg/d o clopidogrel 75 mg/d, IECA.
+- **Destino**: ambulatorio si claudicacion estable; derivacion vascular preferente si dolor reposo, ulcera, gangrena o ITB <0,4; urgencia si amenaza de extremidad.
+- **Medidas base**: cesacion tabaco, ejercicio supervisado 30-45 min al menos 3 veces/semana, control DM/HTA/DLP, cuidado pies.
+- **Antiagregacion**: ASA **100 mg VO/dia** o clopidogrel **75 mg VO/dia**.
+- **Estatina**: alta intensidad, por ejemplo atorvastatina **40-80 mg VO/dia**.
+- **Claudicacion limitante**: cilostazol **100 mg VO c/12 h** si no hay insuficiencia cardiaca.
+- **Dolor reposo/ulcera/gangrena**: analgesia, curacion seca si gangrena seca, no debridar tejido isquemico antes de plan vascular salvo infeccion, y evaluar revascularizacion.
 
 ### Manejo definitivo — para el 7
-Revascularizacion endovascular (angioplastia, stent) o quirurgica (by-pass, endarterectomia) si Fontaine III-IV o limitante. Amputacion segun no salvabilidad.
+- Revascularizacion endovascular (angioplastia, stent) o quirurgica (by-pass, endarterectomia) si Fontaine III-IV o limitante. Amputacion segun no salvabilidad.
 
 ### Complicaciones
-Isquemia critica, amputacion, IAM/AVE (alto riesgo CV global).
+- Isquemia critica
+- Amputacion
+- IAM/AVE (alto riesgo CV global).
 
 ### Perlas
 - ITB >1,3 = no confiable, usar onda Doppler y presion de dedo.
@@ -4415,38 +6101,57 @@ Isquemia critica, amputacion, IAM/AVE (alto riesgo CV global).
 **Motivos**: [[#M23 Dolor de pierna claudicacion|M23]].
 
 ### Motivo de consulta y forma de presentacion
-**6P subitos** de isquemia aguda de extremidad (orden cronologico de aparicion):
-| 6P | Significado | Comentario clinico |
-|---|---|---|
-| **Pain** | Dolor subito, intenso, distal | Aparece primero |
-| **Pallor** | Palidez de la piel | Distal a la oclusion |
-| **Pulselessness** | Ausencia de pulsos | Confirmar con Doppler |
-| **Paresthesias** | Hormigueo, hipoestesia | Sufrimiento de fibras sensitivas |
-| **Paralysis** | Perdida motora | **Tardio = isquemia avanzada (Rutherford IIb-III)** |
-| **Poikilothermia** | Frialdad de la piel | Termorregulacion perdida |
+- **6P subitos** de isquemia aguda de extremidad (orden cronologico de aparicion):
+- ****Pain****: Dolor subito, intenso, distal — Aparece primero
+- ****Pallor****: Palidez de la piel — Distal a la oclusion
+- ****Pulselessness****: Ausencia de pulsos — Confirmar con Doppler
+- ****Paresthesias****: Hormigueo, hipoestesia — Sufrimiento de fibras sensitivas
+- ****Paralysis****: Perdida motora — **Tardio = isquemia avanzada (Rutherford IIb-III)**
+- ****Poikilothermia****: Frialdad de la piel — Termorregulacion perdida
 
 > Las primeras tres aparecen rapido y son recuperables; **paralisis y anestesia ya marcan dano nervioso/muscular instalado** y orientan a Rutherford IIb (revascularizacion inmediata) o III (irreversible, amputacion).
 
 ### Anamnesis remota dirigida
-FA, valvulopatia, IAM reciente, EAOP cronica (in situ trombosis), trauma, by-pass previo.
+- FA
+- Valvulopatia
+- IAM reciente
+- EAOP cronica (in situ trombosis)
+- Trauma
+- By-pass previo.
 
 ### Anamnesis proxima
-Inicio (subito = embolico), tiempo, parestesias, paralisis.
+- Inicio (subito = embolico)
+- Tiempo
+- Parestesias
+- Paralisis.
 
 ### Examen fisico dirigido
-Pulso ausente, palidez, frialdad, sensibilidad, motor (perdida = irreversible).
+- Pulso ausente
+- Palidez
+- Frialdad
+- Sensibilidad
+- Motor (perdida = irreversible).
 
 ### Sintesis y razonamiento clinico
 > "Isquemia aguda Rutherford [I/IIa/IIb/III]. Heparina EV inmediata, evaluacion vascular urgente, revascularizacion endovascular o quirurgica. Si no viable = amputacion."
 
 ### Laboratorio
-Hemograma, INR, ELP, gases, lactato, CK, mioglobina, funcion renal.
+- Hemograma
+- INR
+- ELP
+- Gases
+- Lactato
+- CK
+- Mioglobina
+- Funcion renal.
 
 ### Imagenes
-Eco Doppler, angioTAC, angiografia.
+- Eco Doppler
+- AngioTAC
+- Angiografia.
 
 ### Diagnostico
-Clinico (6P) + eco Doppler / angioTAC. La clasificacion Rutherford guia urgencia.
+- Clinico (6P) + eco Doppler / angioTAC. La clasificacion Rutherford guia urgencia.
 
 ### Clasificaciones que si o si hay que saber
 - **Rutherford aguda**:
@@ -4468,7 +6173,10 @@ Clinico (6P) + eco Doppler / angioTAC. La clasificacion Rutherford guia urgencia
 - Anticoagulacion cronica + tratar causa (FA, etc.).
 
 ### Complicaciones
-Sindrome compartimental, sindrome de reperfusion (hiperK, mioglobinuria, AKI), amputacion, mortalidad.
+- Sindrome compartimental
+- Sindrome de reperfusion (hiperK, mioglobinuria, AKI)
+- Amputacion
+- Mortalidad.
 
 ### Perlas
 - Tiempo es viabilidad: 6 h critico.
@@ -4479,28 +6187,46 @@ Sindrome compartimental, sindrome de reperfusion (hiperK, mioglobinuria, AKI), a
 **Motivos**: [[#M24 Dolor abdominal en FA TACO anciano|M24]] · [[#M01 Dolor abdominal difuso abdomen agudo|M01]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor abdominal severo desproporcionado al examen, anciano FA/TACO, vomitos, deposiciones sanguinolentas tardias, shock.
+- Dolor abdominal severo desproporcionado al examen, anciano FA/TACO, vomitos, deposiciones sanguinolentas tardias, shock.
 
 ### Anamnesis remota dirigida
-FA, anticoagulacion, IAM, valvulopatia, aterosclerosis, hipercoagulabilidad, ICC, vasopresores (NOMI).
+- FA
+- Anticoagulacion
+- IAM
+- Valvulopatia
+- Aterosclerosis
+- Hipercoagulabilidad
+- ICC
+- Vasopresores (NOMI).
 
 ### Anamnesis proxima
-Inicio (subito embolico, gradual trombotico), dolor, vomitos, diarrea sanguinolenta.
+- Inicio (subito embolico, gradual trombotico)
+- Dolor
+- Vomitos
+- Diarrea sanguinolenta.
 
 ### Examen fisico dirigido
-Inicialmente examen pobre con dolor severo. Tardio: distension, peritonismo, shock.
+- Inicialmente examen pobre con dolor severo. Tardio: distension
+- Peritonismo
+- Shock.
 
 ### Sintesis y razonamiento clinico
 > "Anciano FA con dolor abdominal desproporcionado + lactato alto = isquemia mesenterica. AngioTAC inmediato. Reanimacion, ATB, anticoagulacion, revascularizacion (endovascular/cirugia) + reseccion intestino necrotico, second-look 24-48 h."
 
 ### Laboratorio
-Hemograma, lactato (alto = malo), gases, ELP, INR, lipasa, troponina (descartar IAM).
+- Hemograma
+- Lactato (alto = malo)
+- Gases
+- ELP
+- INR
+- Lipasa
+- Troponina (descartar IAM).
 
 ### Imagenes
-**AngioTAC abdomen trifasico** (gold standard).
+- **AngioTAC abdomen trifasico** (gold standard).
 
 ### Diagnostico
-Imagen + clinica.
+- Imagen + clinica.
 
 ### Tipos
 1. **Embolica arterial** (FA): brusco, mas comun.
@@ -4509,7 +6235,12 @@ Imagen + clinica.
 4. **No oclusiva (NOMI)**: shock, vasopresores, vasoespasmo.
 
 ### Manejo inicial — asegura el 6
-ABCDE, fluidos, ATB amplio (pip-tazo), **anticoagulacion heparina EV**, analgesia.
+- **Destino**: hospitalizar en UCI/intermedio y avisar cirugia/vascular de inmediato.
+- **Regimen/soporte**: regimen 0, 2 vias EV, monitor, cristaloide, corregir acidosis/ELP, sonda Foley si shock.
+- **ATB amplio**: pip-tazo **4,5 g EV c/6-8 h**; alternativa ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** si comunitaria y estable.
+- **Anticoagulacion**: heparina no fraccionada bolo **80 U/kg EV** + BIC **18 U/kg/h**, ajustar por TTPK, salvo contraindicacion o peritonitis con pabellon inmediato segun equipo.
+- **Analgesia/antiemetico**: opioide titulado, por ejemplo morfina **2-4 mg EV** repetible; ondansetron **4 mg EV c/8 h**.
+- **Control de foco/flujo**: angioTAC inmediato si no retrasa pabellon; revascularizacion y reseccion de intestino necrotico.
 
 ### Manejo definitivo — para el 7
 - Endovascular (trombolisis, stent).
@@ -4517,7 +6248,10 @@ ABCDE, fluidos, ATB amplio (pip-tazo), **anticoagulacion heparina EV**, analgesi
 - Second-look laparotomia 24-48 h.
 
 ### Complicaciones
-Necrosis intestinal masiva, sindrome intestino corto, sepsis, mortalidad muy alta (50-80% sin tratamiento precoz).
+- Necrosis intestinal masiva
+- Sindrome intestino corto
+- Sepsis
+- Mortalidad muy alta (50-80% sin tratamiento precoz).
 
 ### Perlas
 - Sospecha = imagen ya, no esperar.
@@ -4528,22 +6262,44 @@ Necrosis intestinal masiva, sindrome intestino corto, sepsis, mortalidad muy alt
 **Motivos**: [[#M27 Disnea + pierna hinchada|M27]] · [[#M28 Fiebre postoperatoria|M28]].
 
 ### Motivo de consulta y forma de presentacion
-TVP: edema unilateral, dolor pantorrilla, calor. TEP: disnea subita, dolor pleuritico, tos, hemoptisis, taquicardia, sincope.
+- TVP: edema unilateral, dolor pantorrilla, calor. TEP: disnea subita, dolor pleuritico, tos, hemoptisis, taquicardia, sincope.
 
 ### Anamnesis remota dirigida
-Cirugia reciente, cancer, ACO/TRH, embarazo/puerperio, viaje largo, trombofilia, TVP previa, FA, edad.
+- Cirugia reciente
+- Cancer
+- ACO/TRH
+- Embarazo/puerperio
+- Viaje largo
+- Trombofilia
+- TVP previa
+- FA
+- Edad.
 
 ### Anamnesis proxima
-Inicio, sintomas asociados, FR.
+- Inicio
+- Sintomas asociados
+- FR.
 
 ### Examen fisico dirigido
-Pierna asimetrica >3 cm, dolor pantorrilla, edema, calor. Pulmonar: taquipnea, S3, R2 acentuado, signos VD. Saturacion.
+- Pierna asimetrica >3 cm
+- Dolor pantorrilla
+- Edema
+- Calor. Pulmonar: taquipnea
+- S3
+- R2 acentuado
+- Signos VD. Saturacion.
 
 ### Sintesis y razonamiento clinico
 > "Disnea subita + pierna hinchada + FR = TVP/TEP. Wells, D-dimero (si baja prob.), angioTAC + eco Doppler. Anticoagular precoz; trombolisis si TEP masivo."
 
 ### Laboratorio
-**D-dimero**, gases, troponina, BNP, hemograma, INR, BUN/creatinina.
+- **D-dimero**
+- Gases
+- Troponina
+- BNP
+- Hemograma
+- INR
+- BUN/creatinina.
 
 ### Imagenes
 - Eco Doppler venoso.
@@ -4551,7 +6307,7 @@ Pierna asimetrica >3 cm, dolor pantorrilla, edema, calor. Pulmonar: taquipnea, S
 - Ecocardio (sobrecarga VD).
 
 ### Diagnostico
-Wells + D-dimero (si baja prob.) + imagen confirmatoria (eco Doppler para TVP, angioTAC torax para TEP). Ecocardio aporta sobrecarga VD en TEP submasivo/masivo.
+- Wells + D-dimero (si baja prob.) + imagen confirmatoria (eco Doppler para TVP, angioTAC torax para TEP). Ecocardio aporta sobrecarga VD en TEP submasivo/masivo.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -4593,7 +6349,8 @@ Wells + D-dimero (si baja prob.) + imagen confirmatoria (eco Doppler para TVP, a
 - Filtro VCI si contraindicacion absoluta a anticoagulacion.
 
 ### Complicaciones
-Sindrome postflebitico, hipertension pulmonar tromboembolica cronica.
+- Sindrome postflebitico
+- Hipertension pulmonar tromboembolica cronica.
 
 ### Perlas
 - TVP puede dar fiebre.
@@ -4604,28 +6361,52 @@ Sindrome postflebitico, hipertension pulmonar tromboembolica cronica.
 **Motivos**: [[#M29 Ictericia indolora baja de peso|M29]] · [[#M09 Ictericia + coluria acolia|M09]] · [[#M14 Dolor epigastrico irradiado a dorso|M14]].
 
 ### Motivo de consulta y forma de presentacion
-Ictericia indolora progresiva + baja peso + Courvoisier+. DM nueva. Sin dolor temprano (cabeza pancreas) o dolor irradiado a dorso (cuerpo/cola).
+- Ictericia indolora progresiva + baja peso + Courvoisier+. DM nueva. Sin dolor temprano (cabeza pancreas) o dolor irradiado a dorso (cuerpo/cola).
 
 ### Anamnesis remota dirigida
-Tabaco, OH, DM cronica, pancreatitis cronica, BRCA2, Lynch, antecedente familiar.
+- Tabaco
+- OH
+- DM cronica
+- Pancreatitis cronica
+- BRCA2
+- Lynch
+- Antecedente familiar.
 
 ### Anamnesis proxima
-Ictericia, prurito, baja peso, Courvoisier, dolor (raro/tardio).
+- Ictericia
+- Prurito
+- Baja peso
+- Courvoisier
+- Dolor (raro/tardio).
 
 ### Examen fisico dirigido
-Caquexia, ictericia, vesicula palpable indolora, hepatomegalia, masa epigastrica, Virchow.
+- Caquexia
+- Ictericia
+- Vesicula palpable indolora
+- Hepatomegalia
+- Masa epigastrica
+- Virchow.
 
 ### Sintesis y razonamiento clinico
 > "Cancer periampular/pancreas cabeza. TAC pancreas trifasico + colangioRM, CA 19-9. Resecabilidad: Whipple si resecable; ERCP con stent biliar paliativo + QT si no."
 
 ### Laboratorio
-Perfil colestasico, CA 19-9, CEA, INR, glicemia, hemograma.
+- Perfil colestasico
+- CA 19-9
+- CEA
+- INR
+- Glicemia
+- Hemograma.
 
 ### Imagenes
-TAC pancreas trifasico, colangioRM, EUS + biopsia, PET selecto, RNM cuerpo si dudas hepaticas.
+- TAC pancreas trifasico
+- ColangioRM
+- EUS + biopsia
+- PET selecto
+- RNM cuerpo si dudas hepaticas.
 
 ### Diagnostico
-Imagen + biopsia (EUS-FNA preferida).
+- Imagen + biopsia (EUS-FNA preferida).
 
 ### Subtipos
 - Cancer pancreatico (peor).
@@ -4634,7 +6415,11 @@ Imagen + biopsia (EUS-FNA preferida).
 - Cancer de duodeno.
 
 ### Manejo inicial — asegura el 6
-Drenaje biliar si ictericia + colangitis o preqx (ERCP con stent), nutricion, manejo dolor.
+- **Destino**: derivar a equipo hepatobiliopancreatico/oncologia; hospitalizar si colangitis, bilirrubina muy alta con mal estado general, prurito intratable, desnutricion severa, vomitos/obstruccion duodenal o dolor no controlado.
+- **Regimen**: dieta fraccionada si tolera; regimen 0 si colangitis grave, procedimiento ERCP o vomitos obstructivos.
+- **Colangitis**: hemocultivos, cristaloide, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**, y drenaje biliar urgente por ERCP/stent.
+- **Ictericia obstructiva sin sepsis**: descompresion biliar preoperatoria solo si colangitis, prurito severo, falla renal, neoadyuvancia planificada o demora quirurgica; si no, etapificar y resolver.
+- **Sintomatico**: analgesia escalonada, antiemetico, enzimas pancreaticas si esteatorrea, soporte nutricional.
 
 ### Manejo definitivo — para el 7
 - **Resecable**: Whipple (DPC), QT adyuvante (mFOLFIRINOX o gemcitabina + nab-paclitaxel).
@@ -4642,7 +6427,9 @@ Drenaje biliar si ictericia + colangitis o preqx (ERCP con stent), nutricion, ma
 - **Irresecable/metastasico**: QT paliativa, stent biliar/duodenal, paliativo dolor.
 
 ### Complicaciones
-Postop Whipple: fistula pancreatica, retraso vaciamiento, hemorragia. Sobrevida 5a pancreas <10%.
+- Postop Whipple: fistula pancreatica
+- Retraso vaciamiento
+- Hemorragia. Sobrevida 5a pancreas <10%.
 
 ### Perlas
 - Diferenciar peri-ampulares: ampoma mejor pronostico.
@@ -4653,22 +6440,41 @@ Postop Whipple: fistula pancreatica, retraso vaciamiento, hemorragia. Sobrevida 
 **Motivos**: [[#M04 Nodulo mamario BIRADS alterado|M04]].
 
 ### Motivo de consulta y forma de presentacion
-Nodulo, descarga sanguinolenta unilateral espontanea, retraccion piel/pezon, piel naranja, eritema (Paget, inflamatorio), masa axilar.
+- Nodulo, descarga sanguinolenta unilateral espontanea, retraccion piel/pezon, piel naranja, eritema (Paget, inflamatorio), masa axilar.
 
 ### Anamnesis remota dirigida
-Edad, menarquia precoz, paridad, lactancia, menopausia tardia, ACO/TRH, BRCA, cancer mama/ovario familiar, biopsias previas, RT toracica.
+- Edad
+- Menarquia precoz
+- Paridad
+- Lactancia
+- Menopausia tardia
+- ACO/TRH
+- BRCA
+- Cancer mama/ovario familiar
+- Biopsias previas
+- RT toracica.
 
 ### Anamnesis proxima
-Tiempo, crecimiento, dolor, descarga, cambios cutaneos.
+- Tiempo
+- Crecimiento
+- Dolor
+- Descarga
+- Cambios cutaneos.
 
 ### Examen fisico dirigido
-Inspeccion sentada y acostada con maniobras (manos jarra, brazos arriba): asimetria, retraccion, piel naranja, ulceras, descarga. Palpacion en cuadrantes con tres dedos en circulos. Axila, supraclavicular y mama contralateral.
+- Inspeccion sentada y acostada con maniobras (manos jarra, brazos arriba): asimetria
+- Retraccion
+- Piel naranja
+- Ulceras
+- Descarga. Palpacion en cuadrantes con tres dedos en circulos. Axila
+- Supraclavicular y mama contralateral.
 
 ### Sintesis y razonamiento clinico
 > "Mujer con nodulo mamario X cm sospechoso. Pido mamografia + eco BIRADS, biopsia core si BIRADS 4-5. Si confirma cancer: receptores RH/HER2/Ki67, etapificacion (TAC TAP, cintigrama oseo, RNM mama). GES."
 
 ### Laboratorio
-Para preqx; receptores y biomarcadores en biopsia.
+- Para preqx
+- Receptores y biomarcadores en biopsia.
 
 ### Imagenes
 - **Mamografia + eco** = BIRADS.
@@ -4678,7 +6484,7 @@ Para preqx; receptores y biomarcadores en biopsia.
 - TAC TAP, cintigrama oseo, PET segun etapa.
 
 ### Diagnostico
-Histologia + receptores (RE, RP, HER2, Ki67).
+- Histologia + receptores (RE, RP, HER2, Ki67).
 
 ### Clasificaciones que si o si hay que saber
 
@@ -4702,7 +6508,11 @@ Histologia + receptores (RE, RP, HER2, Ki67).
 - **M1** metastasis a distancia.
 
 ### Manejo inicial — asegura el 6
-Estabilizar emocional, derivar via GES.
+- **Destino**: activar GES y derivar a patologia mamaria/cirugia oncologica; urgencia si absceso, mastitis severa o cancer inflamatorio con sepsis.
+- **Estudio inicial**: mamografia + ecografia mamaria/axilar; si BIRADS 4-5, biopsia core con receptores (RE/RP/HER2/Ki67).
+- **No hacer**: no puncionar con PAAF una lesion solida sospechosa como estudio definitivo; no tranquilizar un BIRADS 4-5 con control.
+- **Sintomatico**: analgesia con paracetamol **1 g VO c/8 h** si dolor; contencion e informacion clara.
+- **ATB**: no en nodulo sospechoso de cancer; solo si mastitis/absceso asociado, por ejemplo flucloxacilina **500 mg VO c/8 h** o cefalexina **500 mg VO c/6 h** segun contexto.
 
 ### Subtipos moleculares (clasificacion clasica de pretitulo)
 | Subtipo | RE / RP | HER2 | Ki67 | Tratamiento dirigido |
@@ -4724,7 +6534,9 @@ Estabilizar emocional, derivar via GES.
 - **Neoadyuvancia** en avanzado/inflamatorio o para downstaging.
 
 ### Complicaciones
-Linfedema, recurrencia local, metastasis (ósea, hepatica, pulmonar, cerebral).
+- Linfedema
+- Recurrencia local
+- Metastasis (ósea, hepatica, pulmonar, cerebral).
 
 ### GES
 **GES cancer de mama (problema 8)**: confirmacion ≤45 d, tratamiento ≤30 d.
@@ -4743,22 +6555,29 @@ Linfedema, recurrencia local, metastasis (ósea, hepatica, pulmonar, cerebral).
 **Motivos**: [[#M10 Disfagia|M10]].
 
 ### Motivo de consulta y forma de presentacion
-Disfagia ilogica (solidos y liquidos desde el inicio), regurgitacion, dolor toracico, baja peso (raro), neumonia aspirativa.
+- Disfagia ilogica (solidos y liquidos desde el inicio), regurgitacion, dolor toracico, baja peso (raro), neumonia aspirativa.
 
 ### Anamnesis remota dirigida
-Esclerodermia, Chagas, neuropatia.
+- Esclerodermia
+- Chagas
+- Neuropatia.
 
 ### Anamnesis proxima
-Patron, duracion, regurgitacion, dolor.
+- Patron
+- Duracion
+- Regurgitacion
+- Dolor.
 
 ### Examen fisico dirigido
-Estado nutricional, examen abdominal y cardio.
+- Estado nutricional
+- Examen abdominal y cardio.
 
 ### Sintesis y razonamiento clinico
 > "Disfagia ilogica en adulto = trastorno motor. Pido EDA para descartar organica + manometria de alta resolucion → Chicago tipo I/II/III."
 
 ### Laboratorio
-Hemograma, albumina.
+- Hemograma
+- Albumina.
 
 ### Imagenes
 - **EDA** (descartar organico).
@@ -4766,13 +6585,18 @@ Hemograma, albumina.
 - **Manometria de alta resolucion**: peristalsis ausente + EEI sin relajacion (acalasia).
 
 ### Diagnostico
-Manometria.
+- Manometria.
 
 ### Clasificaciones que si o si hay que saber
 - **Chicago acalasia**: I (sin presurizacion), II (panesofagica), III (espasticidad).
 
 ### Manejo inicial — asegura el 6
-Nutricion, comer despacio, dormir semisentado.
+- **Destino**: ambulatorio con estudio digestivo si estable; hospitalizar si deshidratacion, aspiracion, baja de peso severa o imposibilidad de VO.
+- **Regimen**: comidas pequeñas, blandas, lento, agua con bocados; evitar comer antes de acostarse y dormir semisentado.
+- **Nutricion**: evaluar peso/albúmina; soporte nutricional si baja de peso o aspiracion.
+- **Diagnostico antes de tratar**: EDA para descartar pseudoacalasia/cancer + manometria.
+- **Medicamentos puente**: IBP si reflujo/esofagitis; nitratos/calcioantagonistas solo como puente en no candidatos a terapia definitiva, por baja eficacia.
+- **ATB**: no de rutina; solo si neumonia aspirativa.
 
 ### Manejo definitivo — para el 7
 - **Dilatacion neumatica** seriada.
@@ -4781,7 +6605,10 @@ Nutricion, comer despacio, dormir semisentado.
 - Botox EEI en alto riesgo qx (efecto temporal).
 
 ### Complicaciones
-Megaesofago, riesgo cancer escamoso, neumonia aspirativa, perforacion (post-Heller/POEM).
+- Megaesofago
+- Riesgo cancer escamoso
+- Neumonia aspirativa
+- Perforacion (post-Heller/POEM).
 
 ### Perlas
 - Pseudoacalasia = cancer cardias; descartar con EDA.
@@ -4792,22 +6619,34 @@ Megaesofago, riesgo cancer escamoso, neumonia aspirativa, perforacion (post-Hell
 **Motivos**: [[#M10 Disfagia|M10]] · [[#M17 Melena + baja de peso lesion EDA|M17]].
 
 ### Motivo de consulta y forma de presentacion
-Disfagia logica progresiva (solidos → liquidos), baja peso, dolor retroesternal, anemia, ronquera (recurrente), tos.
+- Disfagia logica progresiva (solidos → liquidos), baja peso, dolor retroesternal, anemia, ronquera (recurrente), tos.
 
 ### Anamnesis remota dirigida
-Tabaco, OH (escamoso), reflujo cronico/Barrett (adenocarcinoma), obesidad, achalasia, esofagitis post-causica.
+- Tabaco
+- OH (escamoso)
+- Reflujo cronico/Barrett (adenocarcinoma)
+- Obesidad
+- Achalasia
+- Esofagitis post-causica.
 
 ### Anamnesis proxima
-Patron disfagia, baja peso, sintomas mediastinicos.
+- Patron disfagia
+- Baja peso
+- Sintomas mediastinicos.
 
 ### Examen fisico dirigido
-Estado nutricional, ganglios cervicales/supraclaviculares, masa cervical.
+- Estado nutricional
+- Ganglios cervicales/supraclaviculares
+- Masa cervical.
 
 ### Sintesis y razonamiento clinico
 > "Disfagia logica progresiva + baja peso = cancer esofago. EDA + biopsia, EUS, TAC TAP, PET. Tratamiento por etapa: cirugia (esofagectomia), neoadyuvancia."
 
 ### Laboratorio
-Hemograma, albumina, perfil hepatico, CEA.
+- Hemograma
+- Albumina
+- Perfil hepatico
+- CEA.
 
 ### Imagenes
 - **EDA con biopsia**.
@@ -4816,14 +6655,19 @@ Hemograma, albumina, perfil hepatico, CEA.
 - Esofagograma si Zenker.
 
 ### Diagnostico
-Histologia.
+- Histologia.
 
 ### Clasificaciones que si o si hay que saber
 - TNM: T1a (mucosa), T1b (submucosa), T2 (muscular), T3 (adventicia), T4 (estructuras).
 - Adenocarcinoma (1/3 distal, Barrett) vs escamoso (1/3 medio-superior, OH/tabaco).
 
 ### Manejo inicial — asegura el 6
-Nutricion (gastrostomia/SNY si compromiso VO), manejo dolor.
+- **Destino**: activar derivacion onco-digestiva; hospitalizar si no tolera VO, aspiracion, deshidratacion, sangrado, dolor severo o desnutricion marcada.
+- **Regimen/nutricion**: dieta blanda/licuada si tolera; soporte nutricional precoz. Si disfagia severa, sonda nasoyeyunal/gastrostomia/yeyunostomia segun plan oncologico.
+- **Estudio**: EDA + biopsia, TAC TAP/PET y EUS para etapificacion antes de decidir terapia.
+- **Sintomatico**: analgesia, antiemetico si nauseas, IBP si esofagitis/reflujo.
+- **ATB**: no de rutina; usar solo si neumonia aspirativa, perforacion o infeccion.
+- **Obstruccion avanzada**: considerar stent esofagico paliativo si irresecable o puente nutricional segun equipo.
 
 ### Manejo definitivo — para el 7
 - **T1a**: reseccion endoscopica (EMR/ESD).
@@ -4831,7 +6675,10 @@ Nutricion (gastrostomia/SNY si compromiso VO), manejo dolor.
 - **Irresecable**: quimio-RT definitiva, stent paliativo.
 
 ### Complicaciones
-Fistula post-esofagectomia, sindrome dumping, recurrencia, baja sobrevida 5a (<25%).
+- Fistula post-esofagectomia
+- Sindrome dumping
+- Recurrencia
+- Baja sobrevida 5a (<25%).
 
 ### Perlas
 - Barrett = vigilancia con biopsias por 4 cuadrantes c/2 cm.
@@ -4842,22 +6689,36 @@ Fistula post-esofagectomia, sindrome dumping, recurrencia, baja sobrevida 5a (<2
 **Motivos**: [[#M11 Masa cervical nodulo cervical|M11]].
 
 ### Motivo de consulta y forma de presentacion
-Masa cervical anterior (tiroidea movil con deglucion) o lateral (adenopatia, tumor).
+- Masa cervical anterior (tiroidea movil con deglucion) o lateral (adenopatia, tumor).
 
 ### Anamnesis remota dirigida
-RT cervical en infancia, MEN, cancer tiroides familiar, tabaco/OH/VPH (ORL), sintomas B (linfoma).
+- RT cervical en infancia
+- MEN
+- Cancer tiroides familiar
+- Tabaco/OH/VPH (ORL)
+- Sintomas B (linfoma).
 
 ### Anamnesis proxima
-Crecimiento, dolor, sintomas compresivos, hipotiroidismo/hipertiroidismo.
+- Crecimiento
+- Dolor
+- Sintomas compresivos
+- Hipotiroidismo/hipertiroidismo.
 
 ### Examen fisico dirigido
-Inspeccion, palpacion en regiones, tiroides, adenopatias bilaterales/supraclavicular, **abrir boca y faringe (4D)**.
+- Inspeccion
+- Palpacion en regiones
+- Tiroides
+- Adenopatias bilaterales/supraclavicular
+- **abrir boca y faringe (4D)**.
 
 ### Sintesis y razonamiento clinico
 > "Masa cervical anterior central, movil con deglucion = nodulo tiroideo. Pido TSH + eco con TIRADS + PAF si TIRADS 4-5. Si lateral, fija, indolora >2 cm en >40 con tabaco/OH = pensar primario ORL → TAC + nasofibrolaringoscopia."
 
 ### Laboratorio
-TSH, T4 libre, calcitonina (MTC), LDH (linfoma).
+- TSH
+- T4 libre
+- Calcitonina (MTC)
+- LDH (linfoma).
 
 ### Imagenes
 - Eco cervical-tiroidea con **TIRADS**.
@@ -4865,7 +6726,7 @@ TSH, T4 libre, calcitonina (MTC), LDH (linfoma).
 - Nasofibrolaringoscopia.
 
 ### Diagnostico
-Eco + PAF/biopsia.
+- Eco + PAF/biopsia.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -4896,13 +6757,19 @@ Eco + PAF/biopsia.
 - Umbrales practicos de PAF para oral: TIRADS 5 ≥1 cm, TIRADS 4 ≥1,5 cm, TIRADS 3 ≥2,5 cm; con adenopatia sospechosa o factores de alto riesgo, baja el umbral y deriva.
 
 ### Manejo inicial — asegura el 6
-Derivar segun resultado.
+- **Destino**: ambulatorio con derivacion endocrino/cirugia si nódulo sospechoso; urgencia si estridor, crecimiento rapido, disfagia progresiva severa o sospecha anaplasico/linfoma.
+- **Primeros examenes**: TSH + ecografia cervical con TIRADS; PAF ecoguiada si cumple umbral por TIRADS/tamaño o adenopatia sospechosa.
+- **Si TSH baja**: cintigrama tiroideo; nódulo caliente raramente maligno y se maneja como hipertiroidismo.
+- **Adenopatia sospechosa**: PAF del ganglio + tiroglobulina en lavado si sospecha papilar.
+- **Sintomas compresivos**: evaluar via aerea/ORL y TAC cuello si compromiso.
+- **ATB**: no de rutina; solo si tiroiditis supurada/infeccion, que es rara.
 
 ### Manejo definitivo — para el 7
-Cirugia tiroidea, oncologia, hematologia, ORL segun caso.
+- Cirugia tiroidea, oncologia, hematologia, ORL segun caso.
 
 ### Complicaciones
-Sintomas compresivos, malignidad.
+- Sintomas compresivos
+- Malignidad.
 
 ### Perlas
 - Bethesda IV/V/VI = cirugia.
@@ -4914,28 +6781,40 @@ Sintomas compresivos, malignidad.
 **Motivos**: [[#M11 Masa cervical nodulo cervical|M11]].
 
 ### Motivo de consulta y forma de presentacion
-Nodulo tiroideo + factores de riesgo o hallazgo en eco/cirugia.
+- Nodulo tiroideo + factores de riesgo o hallazgo en eco/cirugia.
 
 ### Anamnesis remota dirigida
-RT cervical infancia, antecedente familiar (MEN2 → MTC), edad <20 o >60.
+- RT cervical infancia
+- Antecedente familiar (MEN2 → MTC)
+- Edad <20 o >60.
 
 ### Anamnesis proxima
-Crecimiento, sintomas compresivos, ronquera (compromiso recurrencial).
+- Crecimiento
+- Sintomas compresivos
+- Ronquera (compromiso recurrencial).
 
 ### Examen fisico dirigido
-Tiroides (nodulo, fijo, irregular), ganglios cervicales, voz.
+- Tiroides (nodulo, fijo, irregular)
+- Ganglios cervicales
+- Voz.
 
 ### Sintesis y razonamiento clinico
 > "Cancer de tiroides papilar (mas frecuente). PAF Bethesda VI. Tiroidectomia total + linfadenectomia central, ablacion con I-131 segun riesgo, levotiroxina supresora."
 
 ### Laboratorio
-TSH, T4, **tiroglobulina** (seguimiento), calcitonina (MTC), CEA.
+- TSH
+- T4
+- **tiroglobulina** (seguimiento)
+- Calcitonina (MTC)
+- CEA.
 
 ### Imagenes
-Eco cervical, TAC cuello sin contraste (no usar contraste yodado si I-131 planeado), cintigrama si I-131.
+- Eco cervical
+- TAC cuello sin contraste (no usar contraste yodado si I-131 planeado)
+- Cintigrama si I-131.
 
 ### Diagnostico
-Histologia.
+- Histologia.
 
 ### Tipos
 - **Papilar** (mejor pronostico, 80%).
@@ -4945,7 +6824,11 @@ Histologia.
 - Linfoma tiroideo (Hashimoto).
 
 ### Manejo inicial — asegura el 6
-Estabilizar via aerea si compresivo (raro).
+- **Destino**: derivar por GES/endocrino-cirugia; hospitalizar si compromiso de via aerea, estridor, hematoma post-puncion/cirugia o anaplasico agresivo.
+- **Via aerea**: si estridor o compresion, avisar anestesia/ORL/cirugia, oxigeno, monitor y plan de intubacion dificil o traqueostomia segun caso.
+- **Etapificacion basal**: eco cervical completa, PAF/Bethesda, TSH/T4, calcitonina si sospecha medular, TAC cuello/torax si localmente avanzado.
+- **Preoperatorio**: laringoscopia si disfonia o cirugia previa cervical; calcio/vitamina D basales.
+- **ATB**: no de rutina; profilaxis perioperatoria solo segun protocolo quirurgico.
 
 ### Manejo definitivo — para el 7
 - **Papilar/folicular**: lobectomia (tumor <1 cm sin riesgo) o tiroidectomia total + linfadenectomia central; ablacion I-131 si alto riesgo; levotiroxina supresora; seguimiento con tiroglobulina.
@@ -4953,13 +6836,16 @@ Estabilizar via aerea si compresivo (raro).
 - **Anaplasico**: agresivo, multimodal urgente.
 
 ### Complicaciones
-Lesion recurrente (disfonia), hipoparatiroidismo, hipotiroidismo, recurrencia.
+- Lesion recurrente (disfonia)
+- Hipoparatiroidismo
+- Hipotiroidismo
+- Recurrencia.
 - Primeras 24 h post-tiroidectomia: **hematoma cervical con estridor** = abrir/drenar urgente y pedir ayuda de via aerea.
 - Hipocalcemia por hipoparatiroidismo: parestesias, calambres, Chvostek/Trousseau; tratar con calcio EV si sintomatica.
 - Nervio laringeo recurrente: unilateral = voz bitonal/disfonia; bilateral = obstruccion respiratoria.
 
 ### GES
-**GES cancer de tiroides** (problema 49): confirmacion ≤30 d, tratamiento ≤45 d.
+**GES 82 cancer de tiroides**: confirmacion y tratamiento segun garantia vigente.
 
 ### Perlas
 - Papilar es el mas frecuente y mejor pronostico.
@@ -4971,28 +6857,31 @@ Lesion recurrente (disfonia), hipoparatiroidismo, hipotiroidismo, recurrencia.
 **Motivos**: [[#M30 Eco con polipo vesicular|M30]].
 
 ### Motivo de consulta y forma de presentacion
-Hallazgo eco. Asintomatico habitual.
+- Hallazgo eco. Asintomatico habitual.
 
 ### Anamnesis remota dirigida
-PSC, colelitiasis, edad.
+- PSC
+- Colelitiasis
+- Edad.
 
 ### Anamnesis proxima
-Sintomas biliares.
+- Sintomas biliares.
 
 ### Examen fisico dirigido
-Habitualmente normal.
+- Habitualmente normal.
 
 ### Sintesis y razonamiento clinico
 > "Polipo vesicular. Si ≥10 mm, sintomatico, crecimiento, sesil, edad >50, PSC o asociado a calculos = colecistectomia. <6 mm asintomatico = control eco 6-12 m."
 
 ### Laboratorio
-Perfil hepatico si sintomatico.
+- Perfil hepatico si sintomatico.
 
 ### Imagenes
-Eco abdominal seriada; TAC/RNM si dudas.
+- Eco abdominal seriada
+- TAC/RNM si dudas.
 
 ### Diagnostico
-Eco; histologia post cirugia.
+- Eco; histologia post cirugia.
 
 ### Tipos
 - **Pseudopolipo (colesterol)**: mas frecuente, benigno (~70%).
@@ -5003,10 +6892,14 @@ Eco; histologia post cirugia.
 > Globalmente ~5% de los polipos vesiculares son malignos; el riesgo de malignidad sube con tamaño, sesilidad, edad >50, asociacion con litiasis y PSC. **El umbral clasico de pretitulos para colecistectomia es ≥10 mm**.
 
 ### Manejo inicial — asegura el 6
-Vigilancia o cirugia.
+- **Destino**: ambulatorio si asintomatico y sin red flags; derivar a cirugia si cumple criterio de colecistectomia.
+- **Sintomatico tipo colico biliar**: manejo como colelitiasis sintomatica: dieta baja grasa, analgesia con ketoprofeno **50-100 mg EV/VO c/8-12 h** o diclofenaco **50-75 mg IM/VO c/8-12 h**, antiemetico si precisa.
+- **ATB**: no indicados para polipo vesicular aislado; solo si colecistitis/colangitis asociada.
+- **Seguimiento**: eco seriada si <10 mm y sin factores de riesgo; documentar tamaño, crecimiento, sesilidad y litiasis asociada.
+- **Cirugia**: colecistectomia laparoscopica si ≥10 mm, sintomatico, crecimiento, sesil, PSC, edad >50 o litiasis asociada.
 
 ### Manejo definitivo — para el 7
-**Colecistectomia laparoscopica** si:
+- **Colecistectomia laparoscopica** si:
 - ≥10 mm.
 - Sintomatico.
 - Crecimiento (>2 mm) en seguimiento.
@@ -5017,7 +6910,7 @@ Vigilancia o cirugia.
 - Etnias de alto riesgo (Chile).
 
 ### Complicaciones
-Cancer vesicular.
+- Cancer vesicular.
 
 ### Perlas
 - Chile = umbral mas bajo para operar por epidemiologia.
@@ -5029,28 +6922,37 @@ Cancer vesicular.
 **Motivos**: [[#M20 Herida mordedura|M20]].
 
 ### Motivo de consulta y forma de presentacion
-Herida traumatica, mordedura humana/perro/gato.
+- Herida traumatica, mordedura humana/perro/gato.
 
 ### Anamnesis remota dirigida
-Vacunacion tetanos, animal observable, ITS, DM, IS.
+- Vacunacion tetanos
+- Animal observable
+- ITS
+- DM
+- IS.
 
 ### Anamnesis proxima
-Mecanismo, tiempo, contaminacion, sintomas.
+- Mecanismo
+- Tiempo
+- Contaminacion
+- Sintomas.
 
 ### Examen fisico dirigido
-Inspeccion herida, examen neurovascular distal, signos infeccion.
+- Inspeccion herida
+- Examen neurovascular distal
+- Signos infeccion.
 
 ### Sintesis y razonamiento clinico
 > "Herida X, hace Y horas, en Z. Aseo abundante con SF, evaluar tendones/nervios/vasos, hemostasia, cierre primario o diferido segun caso, profilaxis tetanica, ATB si mordedura/contaminada/IS/DM/cara."
 
 ### Laboratorio
-Solo si extensa o IS.
+- Solo si extensa o IS.
 
 ### Imagenes
-Rx si cuerpo extraño/fractura/osteomielitis.
+- Rx si cuerpo extraño/fractura/osteomielitis.
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Manejo inicial — asegura el 6
 - **Aseo y desbridamiento**, hemostasia.
@@ -5077,10 +6979,13 @@ Clinico.
 - Mordedura en mano = derivar a mano por riesgo tendinoso/articular alto.
 
 ### Manejo definitivo — para el 7
-Curaciones, derivar mano si tendon/articulacion.
+- Curaciones, derivar mano si tendon/articulacion.
 
 ### Complicaciones
-Infeccion, tetanos, rabia, sepsis.
+- Infeccion
+- Tetanos
+- Rabia
+- Sepsis.
 
 ### Perlas
 - "Pus se drena, no se cierra".
@@ -5091,28 +6996,47 @@ Infeccion, tetanos, rabia, sepsis.
 **Motivos**: [[#M31 Panadizo dolor en dedo|M31]] · [[#M33 Dolor desproporcionado piel|M33]] · [[#M36 Pie diabetico|M36]] · [[#M20 Herida mordedura|M20]].
 
 ### Motivo de consulta y forma de presentacion
-Celulitis (eritema difuso sin coleccion), erisipela (bordes elevados), absceso (fluctuante), forunculo, impetigo.
+- Celulitis (eritema difuso sin coleccion), erisipela (bordes elevados), absceso (fluctuante), forunculo, impetigo.
 
 ### Anamnesis remota dirigida
-DM, IS, OH, herida previa, picadura, ITV.
+- DM
+- IS
+- OH
+- Herida previa
+- Picadura
+- ITV.
 
 ### Anamnesis proxima
-Tiempo, fiebre, dolor, secrecion.
+- Tiempo
+- Fiebre
+- Dolor
+- Secrecion.
 
 ### Examen fisico dirigido
-Eritema, calor, dolor, limites, fluctuacion, ampollas, crepito, anestesia.
+- Eritema
+- Calor
+- Dolor
+- Limites
+- Fluctuacion
+- Ampollas
+- Crepito
+- Anestesia.
 
 ### Sintesis y razonamiento clinico
-> "Celulitis no purulenta = strep/staph; ATB cefalexina/amoxi-clav. Absceso = drenaje + ATB segun extension. Si dolor desproporcionado/sepsis/crepito → fasceitis necrotizante: pabellon urgente."
+> "Celulitis no purulenta = strep/staph; cefalexina 500 mg VO c/6 h o flucloxacilina 500 mg VO c/8 h. Absceso = drenaje; agregar cefalexina/flucloxacilina si celulitis extensa y vancomicina 15-20 mg/kg EV c/8-12 h si SARM/IS/sepsis. Si dolor desproporcionado/sepsis/crepito → fasceitis necrotizante: pabellon urgente."
 
 ### Laboratorio
-Hemograma, PCR, glicemia, hemocultivos si fiebre/sepsis.
+- Hemograma
+- PCR
+- Glicemia
+- Hemocultivos si fiebre/sepsis.
 
 ### Imagenes
-Eco partes blandas si duda absceso; TAC/RM si profundo/fasceitis.
+- Eco partes blandas si duda absceso
+- TAC/RM si profundo/fasceitis.
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Manejo inicial — asegura el 6
 - Celulitis: **cefalexina 500 mg VO c/6 h x 7-10 d** o flucloxacilina 500 mg c/8 h; amoxi/clav si mordedura. Severa: cefazolina 1-2 g EV.
@@ -5121,10 +7045,12 @@ Clinico.
 - Hospitalizar si sepsis, fasceitis, DM/IS, falla VO, mano/cara.
 
 ### Manejo definitivo — para el 7
-Tratamiento + cuidado herida + control glicemia.
+- Tratamiento + cuidado herida + control glicemia.
 
 ### Complicaciones
-Sepsis, fasceitis necrotizante, recurrencia.
+- Sepsis
+- Fasceitis necrotizante
+- Recurrencia.
 
 ### Perlas
 - Eritema rapidamente progresivo + dolor desproporcionado = fasceitis hasta probar lo contrario.
@@ -5135,35 +7061,63 @@ Sepsis, fasceitis necrotizante, recurrencia.
 **Motivos**: [[#M33 Dolor desproporcionado piel|M33]] · [[#M06 Dolor anal perianal intenso|M06]].
 
 ### Motivo de consulta y forma de presentacion
-DM/IS con dolor desproporcionado, sepsis, ampollas hemorragicas, anestesia cutanea, crepito, secrecion fetida. Fournier = perine/escroto/perianal.
+- DM/IS con dolor desproporcionado, sepsis, ampollas hemorragicas, anestesia cutanea, crepito, secrecion fetida. Fournier = perine/escroto/perianal.
 
 ### Anamnesis remota dirigida
-DM, IS, OH, cirrosis, herida, mordedura, cirugia, ITS, EII.
+- DM
+- IS
+- OH
+- Cirrosis
+- Herida
+- Mordedura
+- Cirugia
+- ITS
+- EII.
 
 ### Anamnesis proxima
-Tiempo, dolor, fiebre, secrecion, anestesia, crepito.
+- Tiempo
+- Dolor
+- Fiebre
+- Secrecion
+- Anestesia
+- Crepito.
 
 ### Examen fisico dirigido
-Dolor desproporcionado, eritema mal delimitado, ampollas hemorragicas, anestesia, crepito, "agua sucia".
+- Dolor desproporcionado
+- Eritema mal delimitado
+- Ampollas hemorragicas
+- Anestesia
+- Crepito
+- "agua sucia".
 
 ### Sintesis y razonamiento clinico
-> "DM con dolor desproporcionado + ampollas + sepsis = fasceitis necrotizante / Fournier. Reanimacion, ATB amplio, **pabellon urgente** sin esperar TAC, UCI, segundo aseo en 24-48 h."
+> "DM con dolor desproporcionado + ampollas + sepsis = fasceitis necrotizante / Fournier. Reanimacion, pip-tazo 4,5 g EV c/6-8 h + clindamicina 600-900 mg EV c/8 h + vancomicina 15-20 mg/kg EV c/8-12 h, **pabellon urgente** sin esperar TAC, UCI, segundo aseo en 24-48 h."
 
 ### Laboratorio
-Hemograma, PCR, glicemia, ELP, funcion renal, lactato, gases, hemocultivos x 2, INR, CK.
+- Hemograma
+- PCR
+- Glicemia
+- ELP
+- Funcion renal
+- Lactato
+- Gases
+- Hemocultivos x 2
+- INR
+- CK.
 
 ### Imagenes
-Diagnostico clinico; TAC solo si estable y no retrasa (gas en partes blandas, extension fascial).
+- Diagnostico clinico
+- TAC solo si estable y no retrasa (gas en partes blandas, extension fascial).
 
 ### Diagnostico
-**Clinico** (dolor desproporcionado, ampollas hemorragicas, anestesia cutanea, crepito, sepsis); confirmacion en pabellon (fascia gris, pus "agua sucia", musculo no contractil). LRINEC apoya pero no descarta.
+- **Clinico** (dolor desproporcionado, ampollas hemorragicas, anestesia cutanea, crepito, sepsis); confirmacion en pabellon (fascia gris, pus "agua sucia", musculo no contractil). LRINEC apoya pero no descarta.
 
 ### Clasificaciones que si o si hay que saber
 - **LRINEC ≥6** apoya, no descarta.
 - **Tipo I** polimicrobiana, **tipo II** monomicrobiana (Strep grupo A), **tipo III** marina (Vibrio), **tipo IV** fungica.
 
 ### Manejo inicial — asegura el 6
-- ABCDE, reanimacion sepsis, **ATB amplio**: pip-tazo 4,5 g + clinda 600-900 mg + vancomicina 15-20 mg/kg EV. Alternativa: meropenem 1 g + clinda + vanco.
+- ABCDE, reanimacion sepsis, **ATB amplio**: pip-tazo **4,5 g EV c/6-8 h** + clindamicina **600-900 mg EV c/8 h** + vancomicina **15-20 mg/kg EV c/8-12 h**. Alternativa: meropenem **1 g EV c/8 h** + clindamicina + vancomicina.
 - **Pabellon urgente** para debridamiento.
 - UCI, segundo y tercer aseo en 24-48 h.
 - Glicemia controlada, antitetanos.
@@ -5171,10 +7125,12 @@ Diagnostico clinico; TAC solo si estable y no retrasa (gas en partes blandas, ex
 - HBO en algunos centros (no demorar cirugia).
 
 ### Manejo definitivo — para el 7
-Reconstruccion (colgajos, derivaciones), rehabilitacion, soporte multidisciplinario.
+- Reconstruccion (colgajos, derivaciones), rehabilitacion, soporte multidisciplinario.
 
 ### Complicaciones
-Mortalidad 20-40%, amputacion, secuelas.
+- Mortalidad 20-40%
+- Amputacion
+- Secuelas.
 
 ### Perlas
 - "No esperar TAC".
@@ -5185,23 +7141,25 @@ Mortalidad 20-40%, amputacion, secuelas.
 **Motivos**: [[#M25 Lesion pigmentada mancha en piel|M25]].
 
 ### Motivo de consulta y forma de presentacion
-Lesion pigmentada con ABCDE; lesion cutanea persistente (basocelular perlado, escamoso ulcerado).
+- Lesion pigmentada con ABCDE; lesion cutanea persistente (basocelular perlado, escamoso ulcerado).
 
 ### Anamnesis remota dirigida
-Fototipo, exposicion solar/quemaduras, antecedente familiar/personal melanoma, IS.
+- Fototipo
+- Exposicion solar/quemaduras
+- Antecedente familiar/personal melanoma
+- IS.
 
 ### Anamnesis proxima
-Tiempo, cambios.
+- Tiempo
+- Cambios.
 
 ### Examen fisico dirigido
-**ABCDE de melanoma**:
-| Letra | Significado | Pista clinica |
-|---|---|---|
-| **A** | **Asimetria** | Una mitad no se parece a la otra |
-| **B** | **Bordes** irregulares | Mal delimitados, festoneados, dentados |
-| **C** | **Color** heterogeneo | Multiples tonos en la misma lesion (negro, marron, rojo, blanco, azul) |
-| **D** | **Diametro** ≥6 mm | "Mas grande que el borrador de un lapiz" |
-| **E** | **Evolucion** | Cambio de tamano, forma, color, sintomas (prurito, sangrado, ulceracion) |
+- **ABCDE de melanoma**:
+- ****A****: **Asimetria** — Una mitad no se parece a la otra
+- ****B****: **Bordes** irregulares — Mal delimitados, festoneados, dentados
+- ****C****: **Color** heterogeneo — Multiples tonos en la misma lesion (negro, marron, rojo, blanco, azul)
+- ****D****: **Diametro** ≥6 mm — "Mas grande que el borrador de un lapiz"
+- ****E****: **Evolucion** — Cambio de tamano, forma, color, sintomas (prurito, sangrado, ulceracion)
 
 > Sumar "**signo del patito feo**" (lesion que se ve distinta al resto de los nevos del paciente) y palpar **adenopatias regionales** (cervicales/axilares/inguinales segun ubicacion).
 
@@ -5209,7 +7167,8 @@ Tiempo, cambios.
 > "Lesion pigmentada con ABCDE = melanoma. Biopsia excisional con margen 1-2 mm para Breslow + ulceracion + mitosis. Ampliacion segun Breslow, ganglio centinela si ≥0,8 mm o ulcerada."
 
 ### Laboratorio
-LDH (etapificacion), preqx.
+- LDH (etapificacion)
+- Preqx.
 
 ### Imagenes
 - **Biopsia excisional**.
@@ -5217,7 +7176,7 @@ LDH (etapificacion), preqx.
 - Linfocintigrafia + ganglio centinela.
 
 ### Diagnostico
-Histologia con Breslow, ulceracion, mitosis.
+- Histologia con Breslow, ulceracion, mitosis.
 
 ### Clasificaciones que si o si hay que saber
 - **Breslow** (espesor en mm) + **ulceracion** + mitosis = pronosticos clave.
@@ -5225,7 +7184,11 @@ Histologia con Breslow, ulceracion, mitosis.
 - TNM AJCC 8.
 
 ### Manejo inicial — asegura el 6
-Estabilizar y derivar.
+- **Destino**: derivar a dermatologia/cirugia oncologica; activar circuito preferente si ABCDE, ulceracion, sangrado o crecimiento rapido.
+- **Procedimiento inicial**: biopsia excisional completa con margen estrecho **1-2 mm** si lesion sospechosa y técnicamente posible.
+- **No hacer**: no crioterapia/laser/curetaje de lesion pigmentada sospechosa antes de histologia.
+- **Etapificacion inicial**: pedir informe con Breslow, ulceracion, mitosis, margenes; palpar y documentar ganglios regionales.
+- **ATB**: no de rutina; solo si sobreinfeccion cutanea.
 
 ### Manejo definitivo — para el 7
 - **Margenes ampliacion** segun Breslow:
@@ -5238,7 +7201,8 @@ Estabilizar y derivar.
 - Cancer no melanoma: cirugia + RT segun caso.
 
 ### Complicaciones
-Recurrencia, metastasis (linfaticos, pulmon, higado, cerebro, hueso).
+- Recurrencia
+- Metastasis (linfaticos, pulmon, higado, cerebro, hueso).
 
 ### Perlas
 - Conflicto fuente local vs guia: Clark se cita en notas locales pero **Breslow + ulceracion + mitosis mandan hoy**.
@@ -5249,29 +7213,50 @@ Recurrencia, metastasis (linfaticos, pulmon, higado, cerebro, hueso).
 **Motivos**: [[#M13 Ictericia + fiebre shock|M13]] · [[#M28 Fiebre postoperatoria|M28]] · [[#M33 Dolor desproporcionado piel|M33]] · [[#M42 Dolor lumbar + fiebre|M42]] · [[#M49 Shock tras induccion latex mariscos|M49]].
 
 ### Motivo de consulta y forma de presentacion
-Disfuncion organica por respuesta desregulada a infeccion. Hipotension, taquicardia, alteracion conciencia, oliguria, mottling, hipoxemia.
+- Disfuncion organica por respuesta desregulada a infeccion. Hipotension, taquicardia, alteracion conciencia, oliguria, mottling, hipoxemia.
 
 ### Anamnesis remota dirigida
-Foco infeccioso, IS, comorbilidad, instrumentacion.
+- Foco infeccioso
+- IS
+- Comorbilidad
+- Instrumentacion.
 
 ### Anamnesis proxima
-Tiempo, foco, sintomas.
+- Tiempo
+- Foco
+- Sintomas.
 
 ### Examen fisico dirigido
-Vitales, perfusion, llenado capilar, mottling, conciencia, foco.
+- Vitales
+- Perfusion
+- Llenado capilar
+- Mottling
+- Conciencia
+- Foco.
 
 ### Sintesis y razonamiento clinico
-> "Sepsis con qSOFA ≥2 / SOFA ≥2 desde basal. Bundle Surviving Sepsis 1 hora: lactato, hemocultivos x 2, ATB precoz, cristaloide 30 mL/kg si hipoperfusion, vasopresor (NA) si PAM <65."
+> "Sepsis con qSOFA ≥2 / SOFA ≥2 desde basal. Bundle Surviving Sepsis 1 hora: lactato, hemocultivos x 2, ATB precoz segun foco, cristaloide 30 mL/kg si hipoperfusion, vasopresor (NA) si PAM <65."
 
 ### Laboratorio
-Lactato, hemograma, PCR, procalcitonina, gases, ELP, funcion renal, perfil hepatico, INR/TTPK, fibrinogeno, hemocultivos x 2 + cultivos foco, gram + tincion segun foco.
+- Lactato
+- Hemograma
+- PCR
+- Procalcitonina
+- Gases
+- ELP
+- Funcion renal
+- Perfil hepatico
+- INR/TTPK
+- Fibrinogeno
+- Hemocultivos x 2 + cultivos foco
+- Gram + tincion segun foco.
 
 ### Imagenes
-Segun foco (Rx torax, eco abdominal/renal, TAC, etc.).
+- Segun foco (Rx torax, eco abdominal/renal, TAC, etc.).
 
 ### Diagnostico
 
-**SIRS** (≥2 criterios):
+- **SIRS** (≥2 criterios):
 - T° >38 o <36 °C.
 - FC >90 lpm.
 - FR >20 / min o PaCO2 <32 mmHg.
@@ -5279,26 +7264,27 @@ Segun foco (Rx torax, eco abdominal/renal, TAC, etc.).
 
 > SIRS solo no = sepsis. Sirve como tamizaje rapido en urgencia.
 
-**qSOFA** (rapido, sin lab; ≥2 = riesgo aumentado):
+- **qSOFA** (rapido, sin lab; ≥2 = riesgo aumentado):
 - FR ≥22.
 - Alteracion de conciencia (Glasgow <15).
 - PAS ≤100 mmHg.
 
-**SOFA** (Sequential Organ Failure Assessment) — 0-4 puntos por sistema (respiratorio PaO2/FiO2, coagulacion plaquetas, hepatico bilirrubina, cardiovascular PAM/vasopresor, neurologico Glasgow, renal creatinina/diuresis). **↑SOFA ≥2 puntos sobre basal = falla organica**.
+- **SOFA** (Sequential Organ Failure Assessment) — 0-4 puntos por sistema (respiratorio PaO2/FiO2, coagulacion plaquetas, hepatico bilirrubina, cardiovascular PAM/vasopresor, neurologico Glasgow, renal creatinina/diuresis). **↑SOFA ≥2 puntos sobre basal = falla organica**.
 
-**Definiciones Sepsis-3**:
+- **Definiciones Sepsis-3**:
 - **Sepsis** = infeccion (sospechada o confirmada) + ↑SOFA ≥2 puntos.
 - **Shock septico** = sepsis + necesidad de vasopresor para mantener PAM ≥65 mmHg + lactato >2 mmol/L pese a reanimacion adecuada con fluidos.
 - Mortalidad: sepsis ~10%, shock septico ≥40%.
 
 ### Manejo inicial — asegura el 6 (bundle 1 hora)
-1. **Lactato** (repetir si >2).
-2. **Hemocultivos** antes de ATB.
-3. **ATB amplio empirico** en 1 h segun foco.
-4. **Cristaloide 30 mL/kg** si hipoperfusion/shock (Ringer lactato).
-5. **Vasopresor noradrenalina** si PAM <65 a pesar de fluido (titulada).
-6. Sonda Foley (objetivo diuresis 0,5 mL/kg/h).
-7. UCI.
+- **Destino**: box critico/UCI si shock, lactato alto, hipoxemia, oliguria o vasopresor.
+- **Monitor/accesos**: monitor, oxigeno, 2 vias gruesas o CVC si vasopresor, sonda Foley (diuresis objetivo **≥0,5 mL/kg/h**).
+- **Lactato**: medir de entrada y repetir si >2 mmol/L.
+- **Cultivos**: hemocultivos x 2 y cultivo del foco antes de ATB si no retrasa.
+- **ATB en 1 hora**: empirico segun foco; ejemplo intraabdominal/biliar grave pip-tazo **4,5 g EV c/6-8 h**; urinario comunitario ceftriaxona **2 g EV c/24 h**; necrotizante pip-tazo **4,5 g EV c/6-8 h** + clindamicina **600-900 mg EV c/8 h** + vancomicina **15-20 mg/kg EV c/8-12 h**.
+- **Fluidos**: Ringer lactato/cristaloide **30 mL/kg** si hipoperfusion o shock, reevaluando perfusion y sobrecarga.
+- **Vasopresor**: noradrenalina titulada si PAM <65 pese a fluidos o durante reanimacion si hipotension profunda.
+- **Control de foco**: drenar absceso, debridar, retirar cateter, ERCP, pabellon o drenaje urinario segun foco.
 
 ### Manejo definitivo — para el 7
 - **Control de foco**: drenaje absceso, debridamiento, retiro cateter, ERCP en colangitis, etc.
@@ -5308,7 +7294,11 @@ Segun foco (Rx torax, eco abdominal/renal, TAC, etc.).
 - Tromboprofilaxis, ulcera de estres.
 
 ### Complicaciones
-Falla multiorganica, CID, AKI, isquemia, mortalidad alta.
+- Falla multiorganica
+- CID
+- AKI
+- Isquemia
+- Mortalidad alta.
 
 ### Errores
 - Demorar ATB.
@@ -5323,20 +7313,27 @@ Falla multiorganica, CID, AKI, isquemia, mortalidad alta.
 **Motivos**: [[#M19 Politrauma atropello TEC|M19]].
 
 ### Motivo de consulta y forma de presentacion
-Trauma de alta energia. ABCDE.
+- Trauma de alta energia. ABCDE.
 
 ### Anamnesis remota dirigida
-**AMPLE** — anamnesis rapida en trauma:
-| Letra | Significado | Pregunta concreta |
-|---|---|---|
-| **A** | Alergias | Medicamentos, latex, mariscos |
-| **M** | Medicamentos | **Anticoagulantes** (revertir si hay hemorragia), antiagregantes, betabloqueador (enmascara taquicardia compensatoria) |
-| **P** | Patologias previas | Cardiopatia, DHC, ERC, DM, embarazo, neuropatia, marcapaso |
-| **L** | Last meal (ultima ingesta) | Riesgo aspiracion en SIR |
-| **E** | Eventos | Mecanismo del trauma, hora, dispositivos de seguridad usados, terceros lesionados, perdida conciencia |
+- **AMPLE** — anamnesis rapida en trauma:
+- ****A****: Alergias — Medicamentos, latex, mariscos
+- ****M****: Medicamentos — **Anticoagulantes** (revertir si hay hemorragia), antiagregantes, betabloqueador (enmascara taquicardia compensatoria)
+- ****P****: Patologias previas — Cardiopatia, DHC, ERC, DM, embarazo, neuropatia, marcapaso
+- ****L****: Last meal (ultima ingesta) — Riesgo aspiracion en SIR
+- ****E****: Eventos — Mecanismo del trauma, hora, dispositivos de seguridad usados, terceros lesionados, perdida conciencia
 
 ### Anamnesis proxima — agotar el sintoma
-Mecanismo (alta energia, eyeccion, muerte de copasajero, caida >3 m), hora, perdida conciencia, vomito, amnesia, sintomas focales, dolor cervical/dorsal, paralisis, sangrado activo, ultimo recuerdo.
+- Mecanismo (alta energia, eyeccion, muerte de copasajero, caida >3 m)
+- Hora
+- Perdida conciencia
+- Vomito
+- Amnesia
+- Sintomas focales
+- Dolor cervical/dorsal
+- Paralisis
+- Sangrado activo
+- Ultimo recuerdo.
 
 ### Examen fisico dirigido
 - **xABCDE**: x = control hemorragia exsanguinante.
@@ -5352,7 +7349,18 @@ Mecanismo (alta energia, eyeccion, muerte de copasajero, caida >3 m), hora, perd
 > "Politrauma con ATLS. Aseguro via aerea con control cervical, ventilo y descomprimo neumotorax tension, reanimo (2 vias 14-16, cristaloide tibio + sangre temprana 1:1:1), Glasgow + pupilas, expongo. eFAST + Rx torax/pelvis + TAC si estable."
 
 ### Laboratorio
-Hemograma, grupo y Rh, INR/TTPK, fibrinogeno, lactato, gases, BUN/creat, beta-hCG, ELP, glicemia, troponina, etanolemia.
+- Hemograma
+- Grupo y Rh
+- INR/TTPK
+- Fibrinogeno
+- Lactato
+- Gases
+- BUN/creat
+- Beta-hCG
+- ELP
+- Glicemia
+- Troponina
+- Etanolemia.
 
 ### Imagenes
 - **eFAST**.
@@ -5360,7 +7368,7 @@ Hemograma, grupo y Rh, INR/TTPK, fibrinogeno, lactato, gases, BUN/creat, beta-hC
 - TAC body si estable.
 
 ### Diagnostico
-Sindromico segun ABCDE (shock hemorragico, neumotorax tension, taponamiento, TEC); etiologico segun imagen + clinica. Triada letal = hipotermia + acidosis + coagulopatia.
+- Sindromico segun ABCDE (shock hemorragico, neumotorax tension, taponamiento, TEC); etiologico segun imagen + clinica. Triada letal = hipotermia + acidosis + coagulopatia.
 
 ### Lesiones letales primarias (no perder)
 1. **Neumotorax a tension** (descompresion + pleurostomia).
@@ -5383,7 +7391,10 @@ Sindromico segun ABCDE (shock hemorragico, neumotorax tension, taponamiento, TEC
 - GES politrauma grave / TEC moderado-grave.
 
 ### Complicaciones
-Triada letal, sindrome compartimental abdominal, ARDS, falla multiorganica.
+- Triada letal
+- Sindrome compartimental abdominal
+- ARDS
+- Falla multiorganica.
 
 ### Perlas
 - Confirmar tubo con capnografia siempre.
@@ -5394,28 +7405,38 @@ Triada letal, sindrome compartimental abdominal, ARDS, falla multiorganica.
 **Motivos**: [[#M19 Politrauma atropello TEC|M19]] · [[#M35 Nodulo pulmonar sindrome pleural|M35]].
 
 ### Motivo de consulta y forma de presentacion
-Disnea subita, dolor pleuritico, hipotension, distension venas yugulares, desviacion traqueal contralateral, hipersonoridad, ausencia MP.
+- Disnea subita, dolor pleuritico, hipotension, distension venas yugulares, desviacion traqueal contralateral, hipersonoridad, ausencia MP.
 
 ### Anamnesis remota dirigida
-Trauma, ventilacion presion positiva, EPOC, asma, biopsia pulmonar.
+- Trauma
+- Ventilacion presion positiva
+- EPOC
+- Asma
+- Biopsia pulmonar.
 
 ### Anamnesis proxima
-Inicio, sintomas hemodinamicos.
+- Inicio
+- Sintomas hemodinamicos.
 
 ### Examen fisico dirigido
-Hipersonoridad, MP ausente, desviacion traqueal, ingurgitacion yugular, hipotension.
+- Hipersonoridad
+- MP ausente
+- Desviacion traqueal
+- Ingurgitacion yugular
+- Hipotension.
 
 ### Sintesis y razonamiento clinico
 > "Neumotorax a tension = clinico. Descompresion inmediata (5° EIC LAA o 2° EIC LMC con cateter grueso), luego pleurostomia 28-32 Fr en 5° EIC LAA con trampa de agua. NO esperar Rx."
 
 ### Laboratorio
-Gases, hemograma post.
+- Gases
+- Hemograma post.
 
 ### Imagenes
-Rx torax POST descompresion (no antes).
+- Rx torax POST descompresion (no antes).
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Manejo inicial — asegura el 6
 - **Descompresion con aguja**: 5° EIC LAA (preferido en adultos) o 2° EIC LMC con cateter calibre 14-16, ≥8 cm.
@@ -5427,7 +7448,10 @@ Clinico.
 - Cirugia (videotoracoscopia + pleurodesis) si neumotorax recurrente o fuga persistente.
 
 ### Complicaciones
-Hemotorax, infeccion, edema reexpansion, fuga aerea persistente.
+- Hemotorax
+- Infeccion
+- Edema reexpansion
+- Fuga aerea persistente.
 
 ### Perlas
 - "Trampa de agua: oscilacion = funciona; burbujeo = fuga".
@@ -5438,28 +7462,52 @@ Hemotorax, infeccion, edema reexpansion, fuga aerea persistente.
 **Motivos**: [[#M28 Fiebre postoperatoria|M28]].
 
 ### Motivo de consulta y forma de presentacion
-Postoperado con fiebre. Diagnostico segun temporalidad y foco.
+- Postoperado con fiebre. Diagnostico segun temporalidad y foco.
 
 ### Anamnesis remota dirigida
-Tipo cirugia, contaminacion, ATB, comorbilidad, alergias.
+- Tipo cirugia
+- Contaminacion
+- ATB
+- Comorbilidad
+- Alergias.
 
 ### Anamnesis proxima
-Tiempo POP, sintomas asociados.
+- Tiempo POP
+- Sintomas asociados.
 
 ### Examen fisico dirigido
-Cabeza a pies: boca, oidos, pulmones, abdomen, herida, drenajes, vias venosas (flebitis), sondas, piernas, genitales.
+- Cabeza a pies: boca
+- Oidos
+- Pulmones
+- Abdomen
+- Herida
+- Drenajes
+- Vias venosas (flebitis)
+- Sondas
+- Piernas
+- Genitales.
 
 ### Sintesis y razonamiento clinico
 > "Fiebre postop. Reviso 5W: Wind (atelectasia/neumonia, 24-48 h), Water (ITU, 3-5 d), Wound (5-7 d), Walking (TVP/TEP, 5-7 d), Wonder drugs (farmacos, hipertermia maligna)."
 
 ### Laboratorio
-Hemograma, PCR, hemocultivos x 2, urocultivo, OC, lactato, gases, perfil basico.
+- Hemograma
+- PCR
+- Hemocultivos x 2
+- Urocultivo
+- OC
+- Lactato
+- Gases
+- Perfil basico.
 
 ### Imagenes
-Rx torax, eco abdominal, TAC con contraste si coleccion/dehiscencia, eco Doppler MMII si sospecha TVP.
+- Rx torax
+- Eco abdominal
+- TAC con contraste si coleccion/dehiscencia
+- Eco Doppler MMII si sospecha TVP.
 
 ### Diagnostico
-Foco identificado.
+- Foco identificado.
 
 ### Causas tipicas por temporalidad — las 5W (in inglés) explicadas
 
@@ -5476,13 +7524,22 @@ Foco identificado.
 > **Hipertermia maligna** (intraop o postinmediato): ETCO2 alto + rigidez muscular + acidosis + fiebre tras succinilcolina o halogenados → **dantroleno 2,5 mg/kg EV**, retirar gatillante, enfriar, UCI.
 
 ### Manejo inicial — asegura el 6
-Tratar foco, ATB dirigido, drenaje si coleccion, retirar via si flebitis, fisio respiratoria, anticoagular si TVP/TEP, sepsis bundle si aplica.
+- **Destino**: evaluar estabilidad; UCI/intermedio si sepsis, shock, hipoxemia, peritonitis o sospecha dehiscencia.
+- **Pesquisa ordenada**: revisar 5W, herida, drenajes, vias venosas, Foley, SNG, pantorrillas y foco respiratorio.
+- **Soporte**: hidratacion, analgesia, control glicemia, retiro precoz de dispositivos innecesarios.
+- **Cultivos e imagen**: hemocultivos/urocultivo/cultivo herida antes de ATB si no retrasa; Rx torax, eco/TAC segun foco.
+- **ATB**: dirigido al foco; si sepsis abdominal o dehiscencia, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**; si celulitis/herida superficial, cefazolina **1-2 g EV c/8 h**.
+- **Control de foco**: drenar coleccion, abrir herida infectada, retirar via flebitica, cambiar/retirar sonda si ITU, anticoagular si TVP/TEP, relaparotomia si peritonitis/dehiscencia.
+- **Sepsis**: aplicar bundle 1 hora si hipotension, lactato alto o falla organica.
 
 ### Manejo definitivo — para el 7
-Re-laparotomia si dehiscencia/peritonitis, manejo multidisciplinario.
+- Re-laparotomia si dehiscencia/peritonitis, manejo multidisciplinario.
 
 ### Complicaciones
-Sepsis, falla anastomosis, eventracion, mortalidad.
+- Sepsis
+- Falla anastomosis
+- Eventracion
+- Mortalidad.
 
 ### Perlas
 - Revisar **vias y sondas** baja puntos si se omite.
@@ -5493,13 +7550,21 @@ Sepsis, falla anastomosis, eventracion, mortalidad.
 **Motivos**: [[#M31 Panadizo dolor en dedo|M31]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor en dedo, eritema, pus, fiebre.
+- Dolor en dedo, eritema, pus, fiebre.
 
 ### Anamnesis remota dirigida
-DM, IS, manipulacion uñera, herida punzante, mordedura.
+- DM
+- IS
+- Manipulacion uñera
+- Herida punzante
+- Mordedura.
 
 ### Anamnesis proxima
-Tiempo, dolor, secrecion, fiebre, perdida funcion.
+- Tiempo
+- Dolor
+- Secrecion
+- Fiebre
+- Perdida funcion.
 
 ### Examen fisico dirigido
 - **Paroniquia**: pliegue ungueal eritematoso/pus.
@@ -5507,27 +7572,29 @@ Tiempo, dolor, secrecion, fiebre, perdida funcion.
 - **Tenosinovitis flexora — Kanavel**: 1) dedo en flexion, 2) dolor con extension pasiva, 3) dolor a lo largo de vaina, 4) edema fusiforme.
 
 ### Sintesis y razonamiento clinico
-> "Paroniquia con coleccion = drenaje + ATB VO. Panadizo = drenaje quirurgico (incision lateral) + ATB. Si Kanavel = emergencia mano, drenaje vaina + ATB EV."
+> "Paroniquia con coleccion = drenaje + cefalexina 500 mg VO c/6 h. Panadizo = drenaje quirurgico (incision lateral) + flucloxacilina 500 mg VO c/8 h. Si Kanavel = emergencia mano, drenaje vaina + cefazolina 2 g EV c/8 h."
 
 ### Laboratorio
-Solo si severa o IS.
+- Solo si severa o IS.
 
 ### Imagenes
-Rx si osteomielitis/cuerpo extraño.
+- Rx si osteomielitis/cuerpo extraño.
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Manejo inicial — asegura el 6
-- Paroniquia: drenaje + flucloxacilina 500 mg c/8 h x 5-7 d.
-- Panadizo: drenaje (incision lateral, no boca de pez) + flucloxacilina o cefazolina si grave.
-- Tenosinovitis: cirugia mano + cefazolina 2 g + considerar vanco.
+- **Paroniquia**: compresas tibias si no hay pus; si hay coleccion, drenaje + flucloxacilina **500 mg VO c/8 h x 5-7 d** o cefalexina **500 mg VO c/6 h**.
+- **Panadizo**: drenaje quirurgico con incision lateral (no boca de pez) + flucloxacilina **500 mg VO c/8 h x 5-7 d**; si grave/IS, cefazolina **1-2 g EV c/8 h**.
+- **Tenosinovitis flexora (Kanavel)**: hospitalizar, regimen 0 si pabellon, cirugia mano urgente, lavado de vaina + cefazolina **2 g EV c/8 h**; agregar vancomicina **15-20 mg/kg EV c/8-12 h** si SARM/IS/purulencia grave.
 
 ### Manejo definitivo — para el 7
-Curaciones, rehabilitacion mano.
+- Curaciones, rehabilitacion mano.
 
 ### Complicaciones
-Osteomielitis, perdida funcion, necrosis tendinosa.
+- Osteomielitis
+- Perdida funcion
+- Necrosis tendinosa.
 
 ### Perlas
 - "Pus se drena".
@@ -5538,28 +7605,45 @@ Osteomielitis, perdida funcion, necrosis tendinosa.
 **Motivos**: [[#M32 Quemadura|M32]].
 
 ### Motivo de consulta y forma de presentacion
-Lesiones termicas/quimicas/electricas/radiacion. Posible compromiso via aerea, dolor, shock.
+- Lesiones termicas/quimicas/electricas/radiacion. Posible compromiso via aerea, dolor, shock.
 
 ### Anamnesis remota dirigida
-Mecanismo, agente, espacio cerrado, OH, comorbilidad, vacunacion tetanica.
+- Mecanismo
+- Agente
+- Espacio cerrado
+- OH
+- Comorbilidad
+- Vacunacion tetanica.
 
 ### Anamnesis proxima
-Tiempo, profundidad, sintomas respiratorios, dolor.
+- Tiempo
+- Profundidad
+- Sintomas respiratorios
+- Dolor.
 
 ### Examen fisico dirigido
-Via aerea (vibrisas chamuscadas, hollin, ronquera, estridor). SCQ regla 9. Profundidad. Lesiones asociadas. Perfusion distal en circunferencial.
+- Via aerea (vibrisas chamuscadas, hollin, ronquera, estridor). SCQ regla 9. Profundidad. Lesiones asociadas. Perfusion distal en circunferencial.
 
 ### Sintesis y razonamiento clinico
 > "Quemado SCQ X% + signos via aerea = SIR temprano. Parkland 4 mL × kg × %SCQ Ringer lactato (mitad en 8 h, mitad en 16 h desde la quemadura). Analgesia EV, sonda Foley (diuresis 0,5-1 mL/kg/h), antitetanos, derivar unidad quemados."
 
 ### Laboratorio
-Hemograma, gases (CO si inhalacion), CK (electrica), funcion renal, ELP, glicemia, INR, lactato.
+- Hemograma
+- Gases (CO si inhalacion)
+- CK (electrica)
+- Funcion renal
+- ELP
+- Glicemia
+- INR
+- Lactato.
 
 ### Imagenes
-Rx torax, ECG (electrica), broncoscopia si inhalacion.
+- Rx torax
+- ECG (electrica)
+- Broncoscopia si inhalacion.
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Clasificaciones que si o si hay que saber
 - **Profundidad**: 1° (eritema), 2° superficial (flictenas, doloroso, blanqueable), 2° profundo (palido, menos doloroso), 3° (negro/marron, indoloro, no blanquea).
@@ -5577,13 +7661,19 @@ Clinico.
 - Derivar a **unidad de quemados** si: SCQ >10% adultos, >5% niños, 2°-3° en cara/manos/pies/perine/articulaciones, electrica, quimica, inhalacion, comorbilidad.
 
 ### Manejo definitivo — para el 7
-Curaciones (sulfadiazina de plata u otros), injertos, rehabilitacion, soporte nutricional.
+- Curaciones (sulfadiazina de plata u otros), injertos, rehabilitacion, soporte nutricional.
 
 ### Complicaciones
-Shock, ARDS, sindrome compartimental, infeccion, sepsis, contracturas, cicatrices.
+- Shock
+- ARDS
+- Sindrome compartimental
+- Infeccion
+- Sepsis
+- Contracturas
+- Cicatrices.
 
 ### GES
-**GES gran quemado (problema 56)** y politrauma; cobertura traslado y manejo en unidad especializada.
+**GES 55 gran quemado**: cobertura de traslado y manejo en unidad especializada.
 
 ### Perlas
 - Inhalacion = SIR temprano antes que se hinche.
@@ -5594,28 +7684,49 @@ Shock, ARDS, sindrome compartimental, infeccion, sepsis, contracturas, cicatrice
 **Motivos**: [[#M34 Masa hepatica nodulo hepatico|M34]].
 
 ### Motivo de consulta y forma de presentacion
-Hallazgo en eco/TAC; raro dolor o baja peso si maligno.
+- Hallazgo en eco/TAC; raro dolor o baja peso si maligno.
 
 ### Anamnesis remota dirigida
-Cirrosis, hepatitis B/C, OH, NAFLD, ACO (adenoma), embarazos, cancer previo, anabolicos, exposicion (vinilo).
+- Cirrosis
+- Hepatitis B/C
+- OH
+- NAFLD
+- ACO (adenoma)
+- Embarazos
+- Cancer previo
+- Anabolicos
+- Exposicion (vinilo).
 
 ### Anamnesis proxima
-Sintomas constitucionales, dolor.
+- Sintomas constitucionales
+- Dolor.
 
 ### Examen fisico dirigido
-Hepatomegalia, masa, signos DHC, ictericia, ascitis, ganglios.
+- Hepatomegalia
+- Masa
+- Signos DHC
+- Ictericia
+- Ascitis
+- Ganglios.
 
 ### Sintesis y razonamiento clinico
 > "Nodulo hepatico. Pido TAC trifasico/RNM con contraste hepatobiliar + AFP. En cirrotico patron tipico = HCC; sano joven = hemangioma/FNH/adenoma; con cancer previo = metastasis."
 
 ### Laboratorio
-Perfil hepatico, **AFP**, CEA, CA 19-9, hemograma, hepatitis B/C.
+- Perfil hepatico
+- **AFP**
+- CEA
+- CA 19-9
+- Hemograma
+- Hepatitis B/C.
 
 ### Imagenes
-TAC trifasico, RNM con contraste hepatobiliar (Eovist/Primovist), biopsia si dudas (no biopsiar HCC tipico LI-RADS 5).
+- TAC trifasico
+- RNM con contraste hepatobiliar (Eovist/Primovist)
+- Biopsia si dudas (no biopsiar HCC tipico LI-RADS 5).
 
 ### Diagnostico
-Imagenologico ± biopsia.
+- Imagenologico ± biopsia.
 
 ### Tipos
 - **Hemangioma**: lesion benigna mas frecuente.
@@ -5627,17 +7738,23 @@ Imagenologico ± biopsia.
 - **Absceso piogeno/amebiano**.
 
 ### Manejo inicial — asegura el 6
-Estabilizar si complicacion (sangrado, ruptura).
+- **Destino**: ambulatorio si incidental estable; hospitalizar si dolor intenso, fiebre, sangrado/ruptura, ictericia, sepsis o sospecha absceso.
+- **Caracterizacion**: no biopsiar de entrada; pedir TAC trifasico o RNM hepatobiliar + AFP/CEA/CA19-9 segun contexto.
+- **Si absceso piogeno**: hospitalizar, hemocultivos, ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**, y drenaje percutaneo si grande/multiloculado o mala respuesta.
+- **Si absceso amebiano probable**: metronidazol **500-750 mg VO/EV c/8 h x 7-10 d** + agente luminal segun disponibilidad.
+- **Si ruptura/hemorragia de adenoma**: reanimacion, grupo/Rh, angioembolizacion o cirugia urgente.
+- **Si HCC/metastasis sospechada**: etapificar y derivar comite hepatobiliar/onco; no ATB salvo infeccion.
 
 ### Manejo definitivo — para el 7
 - Hemangioma/FNH: vigilancia.
 - Adenoma >5 cm o sintomatico: reseccion; suspender ACO.
 - HCC: BCLC (reseccion, trasplante Milan, ablacion RF, TACE, sistemicos sorafenib/lenvatinib/atezolizumab+bevacizumab).
 - Metastasis colorrectal: hepatectomia si resecable.
-- Absceso piogeno: drenaje + ATB; amebiano: metronidazol VO.
+- Absceso piogeno: drenaje + ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**; amebiano: metronidazol **500-750 mg VO/EV c/8 h x 7-10 d**.
 
 ### Complicaciones
-Ruptura adenoma, transformacion HCC.
+- Ruptura adenoma
+- Transformacion HCC.
 
 ### Perlas
 - HCC + cirrosis + LI-RADS 5 = no biopsia.
@@ -5648,29 +7765,51 @@ Ruptura adenoma, transformacion HCC.
 **Motivos**: [[#M39 Dolor lumbar tipo colico|M39]] · [[#M07 Dolor abdominal FID|M07]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor colico flanco-genital, hematuria, vomitos, polaquiuria, paciente inquieto.
+- Dolor colico flanco-genital, hematuria, vomitos, polaquiuria, paciente inquieto.
 
 ### Anamnesis remota dirigida
-Litiasis previa, deshidratacion, dieta, gota, hiperparatiroidismo, ITU, monorrenia, embarazo, IBD, cirugia bariatrica.
+- Litiasis previa
+- Deshidratacion
+- Dieta
+- Gota
+- Hiperparatiroidismo
+- ITU
+- Monorrenia
+- Embarazo
+- IBD
+- Cirugia bariatrica.
 
 ### Anamnesis proxima
-Tiempo, dolor, fiebre (sospecha [[#P52 Litiasis infectada y pionefrosis|pionefrosis]]), oliguria.
+- Tiempo
+- Dolor
+- Fiebre (sospecha [[#P52 Litiasis infectada y pionefrosis|pionefrosis]])
+- Oliguria.
 
 ### Examen fisico dirigido
-Inquietud, puño percusion +, abdomen, descartar AAA en >60.
+- Inquietud
+- Puño percusion +
+- Abdomen
+- Descartar AAA en >60.
 
 ### Sintesis y razonamiento clinico
 > "Colico renal: analgesia agresiva + pieloTAC. Tamsulosina 0,4 mg/d si <10 mm distal. Hospitalizar si dolor refractario, AKI, monorrenia, sepsis, embarazo. Sepsis + obstruccion = drenaje urgente JJ/nefrostomia."
 
 ### Laboratorio
-OC + urocultivo, hemograma, PCR, creatinina/BUN, ELP, beta-hCG, calcio/PTH si recurrente, acido urico.
+- OC + urocultivo
+- Hemograma
+- PCR
+- Creatinina/BUN
+- ELP
+- Beta-hCG
+- Calcio/PTH si recurrente
+- Acido urico.
 
 ### Imagenes
 - **PieloTAC sin contraste**: gold standard.
 - **Eco renal**: embarazo, niños, primer episodio si TAC no disponible.
 
 ### Diagnostico
-Imagen + clinica.
+- Imagen + clinica.
 
 ### Composicion de calculos urinarios
 
@@ -5705,7 +7844,9 @@ Imagen + clinica.
 - Profilaxis segun composicion.
 
 ### Complicaciones
-Pionefrosis, AKI obstructiva, recurrencia.
+- Pionefrosis
+- AKI obstructiva
+- Recurrencia.
 
 ### Errores
 - AINE en AKI/ERC severa.
@@ -5721,22 +7862,41 @@ Pionefrosis, AKI obstructiva, recurrencia.
 **Motivos**: [[#M37 Hematuria macroscopica|M37]] · [[#M40 RAO globo vesical|M40]].
 
 ### Motivo de consulta y forma de presentacion
-Hematuria total indolora en fumador >50 = cancer urotelial hasta probar lo contrario.
+- Hematuria total indolora en fumador >50 = cancer urotelial hasta probar lo contrario.
 
 ### Anamnesis remota dirigida
-Tabaco, edad >50, hombre, arsenico (norte Chile), tintes/anilinas, ciclofosfamida, RT pelviana, schistosomiasis (escamoso).
+- Tabaco
+- Edad >50
+- Hombre
+- Arsenico (norte Chile)
+- Tintes/anilinas
+- Ciclofosfamida
+- RT pelviana
+- Schistosomiasis (escamoso).
 
 ### Anamnesis proxima
-Tipo (inicial/terminal/total), coagulos, dolor, sintomas LUTS.
+- Tipo (inicial/terminal/total)
+- Coagulos
+- Dolor
+- Sintomas LUTS.
 
 ### Examen fisico dirigido
-Globo, masa lumbar, TR (prostata), examen genital, ganglios.
+- Globo
+- Masa lumbar
+- TR (prostata)
+- Examen genital
+- Ganglios.
 
 ### Sintesis y razonamiento clinico
 > "Hematuria total indolora en fumador = cancer vesical hasta probar lo contrario. Pido uroTAC + cistoscopia + citologia. RTU + biopsia si tumor; etapificacion."
 
 ### Laboratorio
-OC + urocultivo, citologia, hemograma, INR (TACO), creatinina, PSA.
+- OC + urocultivo
+- Citologia
+- Hemograma
+- INR (TACO)
+- Creatinina
+- PSA.
 
 ### Imagenes
 - **UroTAC** trifasico: incluye fase excretora, evalua urotelio desde riñon a vejiga.
@@ -5745,7 +7905,7 @@ OC + urocultivo, citologia, hemograma, INR (TACO), creatinina, PSA.
 - RTU.
 
 ### Diagnostico
-Histologia post RTU.
+- Histologia post RTU.
 
 ### Tipos
 - Carcinoma urotelial (90%): no musculo invasor (NMIBC, T1, Tis, Ta) vs musculo invasor (MIBC, T2+).
@@ -5772,7 +7932,10 @@ Histologia post RTU.
 - **Metastasico**: QT, inmunoterapia.
 
 ### Complicaciones
-Recurrencia, progresion, hidronefrosis, sepsis post BCG.
+- Recurrencia
+- Progresion
+- Hidronefrosis
+- Sepsis post BCG.
 
 ### GES
 **GES 72 cancer vesical** ≥15 a; confirmacion ≤45 d, tratamiento ≤30 d.
@@ -5788,36 +7951,56 @@ Recurrencia, progresion, hidronefrosis, sepsis post BCG.
 **Motivos**: [[#M37 Hematuria macroscopica|M37]] · [[#M46 Quiste renal incidental|M46]].
 
 ### Motivo de consulta y forma de presentacion
-Triada clasica (hematuria + masa lumbar + dolor) tardia. Mas frecuente: incidental en eco/TAC. Sindromes paraneoplasicos (anemia/poliglobulia, hipercalcemia, fiebre, varicocele subito izquierdo).
+- Triada clasica (hematuria + masa lumbar + dolor) tardia. Mas frecuente: incidental en eco/TAC. Sindromes paraneoplasicos (anemia/poliglobulia, hipercalcemia, fiebre, varicocele subito izquierdo).
 
 ### Anamnesis remota dirigida
-Tabaco, obesidad, HTA, ERC dialisis, von Hippel-Lindau, tuberosis, esclerosis tuberosa.
+- Tabaco
+- Obesidad
+- HTA
+- ERC dialisis
+- Von Hippel-Lindau
+- Tuberosis
+- Esclerosis tuberosa.
 
 ### Anamnesis proxima
-Hematuria, dolor, baja peso, masa.
+- Hematuria
+- Dolor
+- Baja peso
+- Masa.
 
 ### Examen fisico dirigido
-Masa lumbar/abdominal, varicocele subito izquierdo (compresion vena renal), edemas.
+- Masa lumbar/abdominal
+- Varicocele subito izquierdo (compresion vena renal)
+- Edemas.
 
 ### Sintesis y razonamiento clinico
 > "Masa renal solida sospechosa de cancer renal. TAC TAP con contraste, etapificacion TNM, nefrectomia parcial o radical segun tamaño y funcion. Inmunoterapia/TKI en avanzado."
 
 ### Laboratorio
-Hemograma, calcio, perfil hepatico, LDH, creatinina.
+- Hemograma
+- Calcio
+- Perfil hepatico
+- LDH
+- Creatinina.
 
 ### Imagenes
 - **TAC con contraste** (caracteriza, etapifica).
 - RNM si dudas.
 
 ### Diagnostico
-Imagen ± biopsia.
+- Imagen ± biopsia.
 
 ### Clasificaciones que si o si hay que saber
 - Bosniak (quistes).
 - TNM (T1a ≤4 cm, T1b 4-7 cm, T2 >7 cm; T3 vena/grasa perirrenal, T4 fascia Gerota/glandula).
 
 ### Manejo inicial — asegura el 6
-Estabilizar si complicacion.
+- **Destino**: derivacion urologia-oncologia/GES; hospitalizar si hematuria con coagulos, anemia, dolor no controlado, trombo cava sintomatico o mal estado general.
+- **Estudio**: TAC TAP con contraste/uroTAC segun hematuria; creatinina, hemograma, calcio, perfil hepatico, LDH.
+- **Hematuria con coagulos/RAO**: sonda Foley 3 vias **22-24 Fr**, lavado vesical manual e irrigacion continua; transfundir si Hb <7 (<8 cardiopata).
+- **Dolor/nauseas**: analgesia escalonada y antiemetico.
+- **ATB**: no de rutina; solo si ITU, fiebre, procedimiento contaminado o sepsis.
+- **Funcion renal**: evitar nefrotoxicos y planificar nefrectomia parcial si factible para preservar riñon.
 
 ### Manejo definitivo — para el 7
 - T1a/T1b: nefrectomia parcial.
@@ -5825,10 +8008,12 @@ Estabilizar si complicacion.
 - Metastasico: TKI (sunitinib, pazopanib), inmunoterapia (nivolumab/ipilimumab); citorreductora seleccionada.
 
 ### Complicaciones
-Sangrado, recurrencia, metastasis (pulmon, hueso, higado, cerebro).
+- Sangrado
+- Recurrencia
+- Metastasis (pulmon, hueso, higado, cerebro).
 
 ### GES
-No GES dedicada.
+**GES 83 cancer renal** en personas de 15 años y mas: derivacion y manejo oncologico segun garantia vigente.
 
 ### Perlas
 - Mayor frecuencia incidental con TAC.
@@ -5839,13 +8024,23 @@ No GES dedicada.
 **Motivos**: [[#M40 RAO globo vesical|M40]] · [[#M43 LUTS incontinencia rebalse|M43]].
 
 ### Motivo de consulta y forma de presentacion
-LUTS llenado/vaciado en hombre >50 años; RAO con globo vesical.
+- LUTS llenado/vaciado en hombre >50 años; RAO con globo vesical.
 
 ### Anamnesis remota dirigida
-Edad, ITU, RAO previa, instrumentacion, anestesia raquidea, opioides, anticolinergicos, OH.
+- Edad
+- ITU
+- RAO previa
+- Instrumentacion
+- Anestesia raquidea
+- Opioides
+- Anticolinergicos
+- OH.
 
 ### Anamnesis proxima
-LUTS, IPSS, hematuria, sintomas obstructivos.
+- LUTS
+- IPSS
+- Hematuria
+- Sintomas obstructivos.
 
 ### LUTS — sintomas urinarios bajos (lo que SI o SI hay que decir)
 | Tipo | Sintoma | Definicion operativa |
@@ -5865,13 +8060,17 @@ LUTS, IPSS, hematuria, sintomas obstructivos.
 > Mnemotecnico clasico (5 a preguntar): **frecuencia, urgencia, nicturia, chorro debil, sensacion de vaciado incompleto**.
 
 ### Examen fisico dirigido
-Globo, **TR** (prostata aumentada lisa simetrica = HBP; nodulo dura = sospecha cancer).
+- Globo
+- **TR** (prostata aumentada lisa simetrica = HBP; nodulo dura = sospecha cancer).
 
 ### Sintesis y razonamiento clinico
 > "Hombre 60 con LUTS moderado IPSS 12, prostata grande lisa al TR, PSA 4. Pido OC, urocultivo, creatinina, uroflujometria + residuo, eco. Inicio tamsulosina 0,4 mg/dia; agrego dutasteride si prostata >40 cc. Cirugia si refractario, RAO recurrente, hematuria persistente, calculos vesicales, uropatia."
 
 ### Laboratorio
-OC, urocultivo, creatinina, **PSA**.
+- OC
+- Urocultivo
+- Creatinina
+- **PSA**.
 
 ### Imagenes
 - **Uroflujometria + residuo postmiccional**.
@@ -5888,7 +8087,7 @@ OC, urocultivo, creatinina, **PSA**.
 - Cistoscopia/RNM si dudas o cancer.
 
 ### Diagnostico
-Clinico (LUTS + IPSS + TR compatible) + uroflujometria con Qmax disminuido + RPM elevado + descarte de cancer (PSA, TR). **TR es clave**: un nodulo duro o irregular obliga a estudiar cancer aunque PSA sea normal — recordar que **~25% de los canceres prostaticos se pesquisan al TR con PSA normal**.
+- Clinico (LUTS + IPSS + TR compatible) + uroflujometria con Qmax disminuido + RPM elevado + descarte de cancer (PSA, TR). **TR es clave**: un nodulo duro o irregular obliga a estudiar cancer aunque PSA sea normal — recordar que **~25% de los canceres prostaticos se pesquisan al TR con PSA normal**.
 
 ### Densidad de APE (PSA-D)
 - Formula: **PSA / volumen prostatico (cc) por eco**.
@@ -5916,7 +8115,11 @@ Clinico (LUTS + IPSS + TR compatible) + uroflujometria con Qmax disminuido + RPM
 - **RTU-P** (<80 cc), **HoLEP** (grandes), adenomectomia abierta (>80 cc).
 
 ### Complicaciones
-ITU, retencion cronica, uropatia, sangrado, sindrome post-RTU (hipoNa dilucional).
+- ITU
+- Retencion cronica
+- Uropatia
+- Sangrado
+- Sindrome post-RTU (hipoNa dilucional).
 
 ### GES
 **GES 35 HBP**: tratamiento medico ≤7 d, cirugia ≤90 d.
@@ -5932,16 +8135,27 @@ ITU, retencion cronica, uropatia, sangrado, sindrome post-RTU (hipoNa dilucional
 **Motivos**: [[#M38 APE PSA elevado|M38]].
 
 ### Motivo de consulta y forma de presentacion
-APE elevado en screening, LUTS, dolor oseo (metastasis), TR sospechoso.
+- APE elevado en screening, LUTS, dolor oseo (metastasis), TR sospechoso.
 
 ### Anamnesis remota dirigida
-Edad, antecedente familiar, BRCA, etnia (afroamericano), instrumentacion, ITU, eyaculacion reciente, RAO, bicicleta.
+- Edad
+- Antecedente familiar
+- BRCA
+- Etnia (afroamericano)
+- Instrumentacion
+- ITU
+- Eyaculacion reciente
+- RAO
+- Bicicleta.
 
 ### Anamnesis proxima
-LUTS, dolor pelvico/oseo, hematuria, hemospermia.
+- LUTS
+- Dolor pelvico/oseo
+- Hematuria
+- Hemospermia.
 
 ### Examen fisico dirigido
-TR (tamaño, consistencia, nodulo, asimetria).
+- TR (tamaño, consistencia, nodulo, asimetria).
 
 ### Sintesis y razonamiento clinico
 > "APE elevado: repetir 4-6 sem evitando confusores + APE libre. Si persiste o TR sospechoso = RNM multiparametrica (PI-RADS) y biopsia dirigida. Confirmacion: Gleason/ISUP/TNM, riesgo y plan."
@@ -5959,7 +8173,7 @@ TR (tamaño, consistencia, nodulo, asimetria).
 - TAC TAP, cintigrama oseo, **PSMA-PET** segun riesgo.
 
 ### Diagnostico
-Histologia.
+- Histologia.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -5990,7 +8204,12 @@ Histologia.
 - **D'Amico**: bajo (PSA <10, Gleason/ISUP 1, cT1-T2a), intermedio (PSA 10-20 o Gleason 7 o cT2b), alto (PSA >20 o Gleason 8-10 o ≥cT2c).
 
 ### Manejo inicial — asegura el 6
-Confirmar.
+- **Destino**: ambulatorio con derivacion urologica/GES; urgencia si retencion urinaria, hematuria con coagulos, dolor oseo severo, deficit neurologico o sospecha compresion medular.
+- **Confirmar APE**: repetir APE en 4-6 semanas evitando eyaculacion, bicicleta, ITU, prostatitis, instrumentacion o RAO reciente.
+- **Anamnesis clave**: preguntar LUTS, dolor óseo/lumbar, baja de peso, antecedentes familiares/BRCA y uso de 5ARI.
+- **Estudio inicial**: TR + APE libre/total + densidad si hay volumen; RNM multiparametrica si persiste sospecha.
+- **Biopsia**: transperineal/transrectal dirigida a PI-RADS ≥3 o TR sospechoso; profilaxis infecciosa segun protocolo local.
+- **No tratar APE aislado con ATB** salvo clinica/lab de prostatitis o ITU.
 
 ### Manejo definitivo — para el 7
 - **Bajo riesgo / ISUP 1**: vigilancia activa.
@@ -5999,10 +8218,12 @@ Confirmar.
 - Recidiva bioquimica: imagen + ADT/RT.
 
 ### Complicaciones
-Incontinencia, disfuncion erectil, recidiva.
+- Incontinencia
+- Disfuncion erectil
+- Recidiva.
 
 ### GES
-**GES cancer de prostata** (problema 56 antiguo): cobertura tratamiento.
+**GES 28 cancer de prostata**: cobertura de confirmacion/tratamiento segun etapa y garantia vigente.
 
 ### Perlas
 - Salazar: repetir APE antes de biopsiar.
@@ -6013,41 +8234,67 @@ Incontinencia, disfuncion erectil, recidiva.
 **Motivos**: [[#M42 Dolor lumbar + fiebre|M42]] · [[#M39 Dolor lumbar tipo colico|M39]].
 
 ### Motivo de consulta y forma de presentacion
-Sepsis urinaria con dolor lumbar + fiebre + calofrios + ITU + obstruccion. Mortalidad alta sin drenaje.
+- Sepsis urinaria con dolor lumbar + fiebre + calofrios + ITU + obstruccion. Mortalidad alta sin drenaje.
 
 ### Anamnesis remota dirigida
-Litiasis previa, JJ, nefrostomia, ITU recurrente, DM, embarazo, IS.
+- Litiasis previa
+- JJ
+- Nefrostomia
+- ITU recurrente
+- DM
+- Embarazo
+- IS.
 
 ### Anamnesis proxima
-Tiempo, fiebre, sintomas urinarios, vomitos, oliguria.
+- Tiempo
+- Fiebre
+- Sintomas urinarios
+- Vomitos
+- Oliguria.
 
 ### Examen fisico dirigido
-Sepsis, puño percusion +.
+- Sepsis
+- Puño percusion +.
 
 ### Sintesis y razonamiento clinico
-> "Sepsis urinaria + obstruccion = pionefrosis. Hemocultivos, urocultivo, ATB amplio precoz, fluidos, **drenaje urgente JJ o nefrostomia**, UCI si shock. Calculo despues."
+> "Sepsis urinaria + obstruccion = pionefrosis. Hemocultivos, urocultivo, ceftriaxona 2 g EV c/24 h o pip-tazo 4,5 g EV c/6-8 h si grave, fluidos, **drenaje urgente JJ o nefrostomia**, UCI si shock. Calculo despues."
 
 ### Laboratorio
-Hemograma, PCR, hemocultivos x 2, urocultivo, OC, lactato, gases, creatinina, ELP.
+- Hemograma
+- PCR
+- Hemocultivos x 2
+- Urocultivo
+- OC
+- Lactato
+- Gases
+- Creatinina
+- ELP.
 
 ### Imagenes
 - PieloTAC o TAC con contraste.
 - Eco rapida en sepsis.
 
 ### Diagnostico
-Imagen + clinica + cultivos.
+- Imagen + clinica + cultivos.
 
 ### Manejo inicial — asegura el 6
-- Sepsis: cristaloide 30 mL/kg, hemocultivos, **ATB en la 1.ª hora** (ceftriaxona o pip-tazo; amikacina si severa/resistencia), NA si PAM <65.
-- **Drenaje urgente**: JJ o nefrostomia percutanea.
-- UCI si shock.
+- **Destino**: hospitalizar siempre; UCI/intermedio si shock, lactato alto, AKI, monorreno, embarazo complicado o vasopresor.
+- **Sepsis**: monitor, 2 vias, lactato, hemocultivos x 2 + urocultivo, cristaloide **30 mL/kg** si hipoperfusion.
+- **ATB en la 1.ª hora**:
+  - Comunitaria estable: ceftriaxona **2 g EV c/24 h**.
+  - Grave/nosocomial/riesgo BLEE: pip-tazo **4,5 g EV c/6-8 h** o meropenem **1 g EV c/8 h** segun riesgo local.
+  - Shock o multi-R: agregar amikacina **15-20 mg/kg EV x 1** (ajustar renal).
+- **Vasopresor**: noradrenalina si PAM <65 pese a fluidos.
+- **Control de foco**: **drenaje urgente** con JJ o nefrostomia percutanea; el calculo se trata despues de resolver la sepsis.
 
 ### Manejo definitivo — para el 7
 - Tratamiento del calculo despues de resolver la sepsis (URS, LEC, NLP).
 - Profilaxis ATB en futuro segun patron.
 
 ### Complicaciones
-Sepsis grave, perdida de funcion renal, mortalidad alta sin drenaje.
+- Sepsis grave
+- Perdida de funcion renal
+- Mortalidad alta sin drenaje.
 
 ### Perlas
 - "Drenaje primero, calculo despues".
@@ -6059,38 +8306,55 @@ Sepsis grave, perdida de funcion renal, mortalidad alta sin drenaje.
 **Motivos**: [[#M40 RAO globo vesical|M40]] · [[#M19 Politrauma atropello TEC|M19]].
 
 ### Motivo de consulta y forma de presentacion
-Trauma pelvico/perineal/montaje a horcajadas. **Sangre en meato + globo + dificultad miccional + hematoma escrotal/perineal** = no sondar.
+- Trauma pelvico/perineal/montaje a horcajadas. **Sangre en meato + globo + dificultad miccional + hematoma escrotal/perineal** = no sondar.
 
 ### Anamnesis remota dirigida
-Trauma reciente, cirugia uretral, instrumentacion, fractura pelvica.
+- Trauma reciente
+- Cirugia uretral
+- Instrumentacion
+- Fractura pelvica.
 
 ### Anamnesis proxima
-Mecanismo, sangrado, capacidad miccional.
+- Mecanismo
+- Sangrado
+- Capacidad miccional.
 
 ### Examen fisico dirigido
-Sangre en meato, globo, hematoma perineal/escrotal "en mariposa", desplazamiento prostatico (TR).
+- Sangre en meato
+- Globo
+- Hematoma perineal/escrotal "en mariposa"
+- Desplazamiento prostatico (TR).
 
 ### Sintesis y razonamiento clinico
 > "Sangre en meato + globo + trauma pelvico = lesion uretral. NO sonda uretral. Pido **uretrografia retrograda**. Si confirma lesion → cistostomia suprapubica."
 
 ### Laboratorio
-Hemograma, INR.
+- Hemograma
+- INR.
 
 ### Imagenes
 - **Uretrografia retrograda** antes de sondar.
 - Cistografia retrograda para vejiga.
 
 ### Diagnostico
-Imagen.
+- Imagen.
 
 ### Manejo inicial — asegura el 6
-Estabilizar; **NO sondar uretra** si signos de lesion. **Cistostomia suprapubica** percutanea o abierta segun caso.
+- **Destino**: urgencia/urologia; manejar primero ABCDE si politrauma.
+- **Regla de oro**: si sangre en meato, hematoma perineal, fractura pelvica o prostata alta, **NO sondar uretra**.
+- **Imagen antes de sonda**: uretrografia retrograda; cistografia si sospecha lesion vesical.
+- **Drenaje urinario**: cistostomia suprapubica percutanea o abierta si globo/retencion y lesion sospechada o confirmada.
+- **ATB/profilaxis**: cefazolina **2 g EV** preprocedimiento si cistostomia/cirugia o segun protocolo de trauma contaminado.
+- **Analgesia**: paracetamol/metamizol y opioide titulado si trauma severo.
 
 ### Manejo definitivo — para el 7
-Reparacion uretral diferida, manejo de estenosis post lesion.
+- Reparacion uretral diferida, manejo de estenosis post lesion.
 
 ### Complicaciones
-Estenosis uretral, incontinencia, disfuncion erectil, infeccion.
+- Estenosis uretral
+- Incontinencia
+- Disfuncion erectil
+- Infeccion.
 
 ### Perlas
 - "Sangre en meato + globo = uretrografia y cistostomia, no sonda".
@@ -6102,28 +8366,40 @@ Estenosis uretral, incontinencia, disfuncion erectil, infeccion.
 **Motivos**: [[#M41 Masa testicular|M41]].
 
 ### Motivo de consulta y forma de presentacion
-Hombre joven con masa indolora, intratesticular, no transilumina; ginecomastia, sintomas mediastinicos/abdominales.
+- Hombre joven con masa indolora, intratesticular, no transilumina; ginecomastia, sintomas mediastinicos/abdominales.
 
 ### Anamnesis remota dirigida
-Criptorquidia (orquidopexia previa), Klinefelter, antecedente familiar.
+- Criptorquidia (orquidopexia previa)
+- Klinefelter
+- Antecedente familiar.
 
 ### Anamnesis proxima
-Tiempo, crecimiento, dolor.
+- Tiempo
+- Crecimiento
+- Dolor.
 
 ### Examen fisico dirigido
-Bimanual, intratesticular, no transilumina, supraclavicular, ginecomastia.
+- Bimanual
+- Intratesticular
+- No transilumina
+- Supraclavicular
+- Ginecomastia.
 
 ### Sintesis y razonamiento clinico
 > "Masa testicular dura intratesticular = cancer hasta probar lo contrario. Eco Doppler + AFP/beta-hCG/LDH + TAC TAP. **Orquiectomia inguinal radical, no PAF**."
 
 ### Laboratorio
-**AFP** (no seminoma), **beta-hCG** (no seminoma, raro seminoma), **LDH**.
+- **AFP** (no seminoma)
+- **beta-hCG** (no seminoma, raro seminoma)
+- **LDH**.
 
 ### Imagenes
-Eco Doppler escrotal, TAC TAP, RNM cerebro si sintomas.
+- Eco Doppler escrotal
+- TAC TAP
+- RNM cerebro si sintomas.
 
 ### Diagnostico
-Histologia post orquiectomia.
+- Histologia post orquiectomia.
 
 ### Tipos y marcadores serologicos (lo que pretitulo pregunta literalmente)
 | Tipo histologico | AFP | beta-hCG | LDH |
@@ -6137,7 +8413,12 @@ Histologia post orquiectomia.
 > Regla mnemonica: **AFP elevada NUNCA es seminoma puro** (lo declasifica a no seminoma incluso si la histologia muestra solo seminoma).
 
 ### Manejo inicial — asegura el 6
-Criopreservacion seminal previo, orquiectomia inguinal radical.
+- **Destino**: derivacion urologia oncológica urgente; no es pabellon nocturno salvo dolor/torsion, pero no se debe diferir semanas.
+- **Estudio antes de cirugia**: eco Doppler escrotal + AFP, beta-hCG y LDH **preorquiectomia**.
+- **Fertilidad**: ofrecer criopreservacion seminal antes de orquiectomia/QT si no retrasa de forma relevante.
+- **Procedimiento**: orquiectomia radical por via inguinal con ligadura alta del cordon; **no biopsia transescrotal ni PAAF**.
+- **Etapificacion**: TAC TAP y marcadores postorquiectomia para TNM-S.
+- **ATB**: no de rutina fuera de profilaxis quirurgica; si orquiepididimitis diferencial, tratar segun P55/P57.
 
 ### Manejo definitivo — para el 7
 - Etapificacion TNM-S (incluye marcadores).
@@ -6145,7 +8426,10 @@ Criopreservacion seminal previo, orquiectomia inguinal radical.
 - No seminoma: vigilancia/QT (BEP) ± linfadenectomia retroperitoneal.
 
 ### Complicaciones
-Recurrencia, infertilidad, neuropatia QT, cardiotoxicidad.
+- Recurrencia
+- Infertilidad
+- Neuropatia QT
+- Cardiotoxicidad.
 
 ### Perlas
 - Sobrevida >90% global.
@@ -6157,31 +8441,41 @@ Recurrencia, infertilidad, neuropatia QT, cardiotoxicidad.
 **Motivos**: [[#M44 Dolor testicular agudo|M44]].
 
 ### Motivo de consulta y forma de presentacion
-Adolescente/joven con dolor subito, testiculo alto, horizontal, sin reflejo cremasteriano.
+- Adolescente/joven con dolor subito, testiculo alto, horizontal, sin reflejo cremasteriano.
 
 ### Anamnesis remota dirigida
-Episodios previos, criptorquidia.
+- Episodios previos
+- Criptorquidia.
 
 ### Anamnesis proxima
-Inicio subito, vomitos.
+- Inicio subito
+- Vomitos.
 
 ### Examen fisico dirigido
-Testiculo alto, horizontal, doloroso, sin reflejo cremasteriano. Prehn no confiable.
+- Testiculo alto
+- Horizontal
+- Doloroso
+- Sin reflejo cremasteriano. Prehn no confiable.
 
 ### Sintesis y razonamiento clinico
 > "Adolescente con dolor testicular subito + testiculo alto sin reflejo cremasteriano = torsion. **Pabellon urgente**, eco Doppler solo si no retrasa. Destorsion + orquidopexia bilateral."
 
 ### Laboratorio
-OC + urocultivo (orquiepididimitis).
+- OC + urocultivo (orquiepididimitis).
 
 ### Imagenes
-**Eco Doppler testicular** si no retrasa cirugia.
+- **Eco Doppler testicular** si no retrasa cirugia.
 
 ### Diagnostico
-Clinico.
+- Clinico.
 
 ### Manejo inicial — asegura el 6
-Pabellon urgente.
+- **Destino**: pabellon/urologia urgente si torsion sospechada; no esperar eco si retrasa.
+- **Regimen**: regimen 0, via EV, analgesia.
+- **Analgesia**: ketoprofeno **100 mg EV** o metamizol **1-2 g EV**; opioide titulado si dolor severo.
+- **Medida puente**: destorsion manual externa ("abrir libro") solo si cirugia se demora y no reemplaza pabellon.
+- **ATB si orquiepididimitis probable**: joven/ITS ceftriaxona **500 mg IM x 1** + doxiciclina **100 mg VO c/12 h x 10 d**; mayor o enterobacterias levofloxacino **500 mg VO/d x 10 d** o ciprofloxacino **500 mg VO c/12 h x 10-14 d** segun contexto.
+- **Procedimiento**: exploracion escrotal, destorsion y orquidopexia bilateral; orquiectomia si necrosis.
 
 ### Manejo definitivo — para el 7
 - **Torsion**: destorsion + **orquidopexia bilateral**; orquiectomia si necrosis.
@@ -6189,7 +8483,9 @@ Pabellon urgente.
 - Mayor: ciprofloxacino 500 mg c/12 h x 10-14 d.
 
 ### Complicaciones
-Necrosis, infertilidad, atrofia.
+- Necrosis
+- Infertilidad
+- Atrofia.
 
 ### Perlas
 - "<6 h salva el testiculo".
@@ -6200,28 +8496,36 @@ Necrosis, infertilidad, atrofia.
 **Motivos**: [[#M19 Politrauma atropello TEC|M19]] · [[#M48 Predictores via aerea dificil|M48]] · [[#M53 Urgencia quirurgica estomago lleno|M53]] · [[#M32 Quemadura|M32]].
 
 ### Motivo de consulta y forma de presentacion
-Necesidad de manejar via aerea (urgencia, electiva, trauma, estomago lleno).
+- Necesidad de manejar via aerea (urgencia, electiva, trauma, estomago lleno).
 
 ### Anamnesis remota dirigida
-Predictores VAD, alergias, ultima ingesta, comorbilidad.
+- Predictores VAD
+- Alergias
+- Ultima ingesta
+- Comorbilidad.
 
 ### Anamnesis proxima
-Razon de urgencia.
+- Razon de urgencia.
 
 ### Examen fisico dirigido
-Mallampati, apertura oral, distancia tiromentoniana, movilidad cervical, peso.
+- Mallampati
+- Apertura oral
+- Distancia tiromentoniana
+- Movilidad cervical
+- Peso.
 
 ### Sintesis y razonamiento clinico
 > "**SIR (7P)**: Preparacion (carro, capnografia, aspiracion Yankauer, plan B), Preoxigenacion 3-5 min FiO2 100%, Pretratamiento opcional (lidocaina, fentanilo), Paralisis con induccion (etomidato 0,3 mg/kg + succinilcolina 1-1,5 mg/kg o rocuronio 1,2 mg/kg), Posicion (olfateo, cabecera 25°), Pasaje del tubo + Postintubacion (capnografia, auscultacion, fijar)."
 
 ### Laboratorio
-Segun caso.
+- Segun caso.
 
 ### Imagenes
-Capnografia obligatoria; Rx torax post.
+- Capnografia obligatoria
+- Rx torax post.
 
 ### Diagnostico
-Indicacion de via aerea avanzada: insuficiencia respiratoria/oxigenacion, proteccion via aerea (Glasgow ≤8, perdida reflejos), shock, anticipacion de deterioro (sepsis, quemado con compromiso, trauma, intoxicacion, peritonitis, aumento trabajo respiratorio refractario). En urgencia con estomago lleno: SIR.
+- Indicacion de via aerea avanzada: insuficiencia respiratoria/oxigenacion, proteccion via aerea (Glasgow ≤8, perdida reflejos), shock, anticipacion de deterioro (sepsis, quemado con compromiso, trauma, intoxicacion, peritonitis, aumento trabajo respiratorio refractario). En urgencia con estomago lleno: SIR.
 
 ### Drogas SIR
 - **Etomidato 0,3 mg/kg**: hemodinamicamente neutro.
@@ -6231,13 +8535,23 @@ Indicacion de via aerea avanzada: insuficiencia respiratoria/oxigenacion, protec
 - **Rocuronio 1,2 mg/kg**: alternativa; **sugammadex 16 mg/kg** revierte.
 
 ### Manejo inicial — asegura el 6
-Preparar, preoxigenar, posicion olfateo, bolo simultaneo, intubar 30-45 s, confirmar capnografia + auscultacion.
+- **Destino/rol**: escenario monitorizado con ayuda, carro de via aerea, succion rigida, capnografia y plan B-C-D verbalizado.
+- **Preparacion**: 2 vias, monitor, aspiracion Yankauer, tubo/cuff probado, videolaringoscopio/bougie/supraglotico y set cricotiroidotomia disponibles.
+- **Preoxigenacion**: FiO2 100% por 3-5 min o 8 respiraciones profundas; considerar canula nasal para oxigenacion apneica.
+- **Posicion**: olfateo o rampa en obeso/embarazada; estabilizacion cervical si trauma.
+- **Induccion/paralisis**: etomidato **0,3 mg/kg EV** o ketamina **1-2 mg/kg EV** + succinilcolina **1-1,5 mg/kg EV** o rocuronio **1,2 mg/kg EV**.
+- **Intubacion**: no ventilar si no es necesario y estomago lleno; pasar tubo, inflar cuff, confirmar con capnografia de onda + auscultacion + elevacion toracica.
+- **Postintubacion**: fijar tubo, ventilador, sedoanalgesia, Rx torax y sonda OG/NG para descompresion.
 
 ### Manejo definitivo — para el 7
-Sonda OG/NG postintubacion para descomprimir.
+- Sonda OG/NG postintubacion para descomprimir.
 
 ### Complicaciones
-VAD imprevista (vortex), aspiracion, broncoespasmo, hipotension, hipoxemia.
+- VAD imprevista (vortex)
+- Aspiracion
+- Broncoespasmo
+- Hipotension
+- Hipoxemia.
 
 ### Perlas
 - "TEC + estomago lleno = SIR".
@@ -6248,28 +8562,43 @@ VAD imprevista (vortex), aspiracion, broncoespasmo, hipotension, hipoxemia.
 **Motivos**: [[#M45 Disuria secrecion uretral|M45]].
 
 ### Motivo de consulta y forma de presentacion
-Hombre con secrecion + disuria; o fiebre + dolor pelvico + TR doloroso (prostatitis aguda).
+- Hombre con secrecion + disuria; o fiebre + dolor pelvico + TR doloroso (prostatitis aguda).
 
 ### Anamnesis remota dirigida
-Conducta sexual, parejas, ITS previas, VIH, instrumentacion.
+- Conducta sexual
+- Parejas
+- ITS previas
+- VIH
+- Instrumentacion.
 
 ### Anamnesis proxima
-Tiempo, secrecion, fiebre, sistemicos.
+- Tiempo
+- Secrecion
+- Fiebre
+- Sistemicos.
 
 ### Examen fisico dirigido
-Genital, testicular, perine, boca, ano. **TR doloroso = prostatitis aguda** (no masaje).
+- Genital
+- Testicular
+- Perine
+- Boca
+- Ano. **TR doloroso = prostatitis aguda** (no masaje).
 
 ### Sintesis y razonamiento clinico
 > "Hombre joven con uretritis = ITS. NAAT gonococo + clamidia, VIH, sifilis. Tratamiento sindromatico: ceftriaxona 500 mg IM x 1 + doxiciclina 100 mg c/12 h x 7 d. Tratar pareja."
 
 ### Laboratorio
-NAAT, VIH, sifilis, HBV, OC + urocultivo.
+- NAAT
+- VIH
+- Sifilis
+- HBV
+- OC + urocultivo.
 
 ### Imagenes
-No habitualmente.
+- No habitualmente.
 
 ### Diagnostico
-Clinico + microbiologico.
+- Clinico + microbiologico.
 
 ### Manejo inicial — asegura el 6
 - **Uretritis**: ceftriaxona 500 mg IM x 1 + doxiciclina 100 mg c/12 h x 7 d. Tratar pareja, abstinencia 7 d.
@@ -6277,10 +8606,13 @@ Clinico + microbiologico.
 - **Prostatitis cronica bacteriana**: ciprofloxacino 6 sem o cotrimoxazol forte.
 
 ### Manejo definitivo — para el 7
-Notificar autoridades sanitarias, control.
+- Notificar autoridades sanitarias, control.
 
 ### Complicaciones
-Estenosis uretral, epididimitis, infertilidad, abscesos.
+- Estenosis uretral
+- Epididimitis
+- Infertilidad
+- Abscesos.
 
 ### Perlas
 - Joven con dolor testicular = pensar ITS (epididimitis).
@@ -6291,28 +8623,33 @@ Estenosis uretral, epididimitis, infertilidad, abscesos.
 **Motivos**: [[#M46 Quiste renal incidental|M46]].
 
 ### Motivo de consulta y forma de presentacion
-Hallazgo en eco/TAC.
+- Hallazgo en eco/TAC.
 
 ### Anamnesis remota dirigida
-ERC, oncologico, riñon poliquistico.
+- ERC
+- Oncologico
+- Riñon poliquistico.
 
 ### Anamnesis proxima
-Sintomas, hematuria, dolor.
+- Sintomas
+- Hematuria
+- Dolor.
 
 ### Examen fisico dirigido
-Habitualmente normal.
+- Habitualmente normal.
 
 ### Sintesis y razonamiento clinico
 > "Quiste renal incidental. TAC con contraste o RNM si no es claramente simple. Bosniak I-II = control; IIF = vigilancia anual; III = cirugia conservadora; IV = cancer renal hasta probar lo contrario."
 
 ### Laboratorio
-Creatinina, OC.
+- Creatinina
+- OC.
 
 ### Imagenes
 - TAC con contraste o RNM.
 
 ### Diagnostico
-Imagen.
+- Imagen.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -6328,7 +8665,12 @@ Imagen.
 > Sin contraste no se puede clasificar correctamente; en pacientes con ERC o alergia, usar RNM con contraste (gadolinio) o eco con microburbujas.
 
 ### Manejo inicial — asegura el 6
-Vigilancia o cirugia segun Bosniak.
+- **Destino**: ambulatorio si incidental Bosniak I-II/IIF estable; derivacion urologia si Bosniak III-IV, crecimiento o sintomas.
+- **Caracterizacion correcta**: TAC renal con contraste o RNM; sin contraste no clasifica Bosniak.
+- **Bosniak I-II**: tranquilizar, sin control o control segun contexto.
+- **Bosniak IIF**: control imagen 6 meses, 12 meses y luego anual si estable.
+- **Bosniak III-IV**: etapificar como masa renal y planificar nefrectomia parcial/radical segun tamaño, ubicacion y funcion renal.
+- **ATB**: no de rutina; solo si quiste infectado/absceso renal.
 
 ### Manejo definitivo — para el 7
 - I/II: control.
@@ -6337,7 +8679,7 @@ Vigilancia o cirugia segun Bosniak.
 - IV: nefrectomia parcial/radical.
 
 ### Complicaciones
-Malignidad oculta.
+- Malignidad oculta.
 
 ### Perlas
 - Sin contraste no se puede clasificar correctamente.
@@ -6348,28 +8690,42 @@ Malignidad oculta.
 **Motivos**: [[#M47 Paciente quirurgico con comorbilidades|M47]].
 
 ### Motivo de consulta y forma de presentacion
-Paciente programado o de urgencia.
+- Paciente programado o de urgencia.
 
 ### Anamnesis remota dirigida
-Comorbilidad, capacidad funcional (METs), eventos CV, anestesias previas, fragilidad.
+- Comorbilidad
+- Capacidad funcional (METs)
+- Eventos CV
+- Anestesias previas
+- Fragilidad.
 
 ### Anamnesis proxima
-Tipo cirugia, urgencia, ayuno, alergias, farmacos.
+- Tipo cirugia
+- Urgencia
+- Ayuno
+- Alergias
+- Farmacos.
 
 ### Examen fisico dirigido
-Vitales, IMC, via aerea (Mallampati, apertura, distancia tiromentoniana, movilidad cervical, dientes), ACP/respiratorio, abdomen, neurologico, sitios acceso vascular/neuroaxial.
+- Vitales
+- IMC
+- Via aerea (Mallampati, apertura, distancia tiromentoniana, movilidad cervical, dientes)
+- ACP/respiratorio
+- Abdomen
+- Neurologico
+- Sitios acceso vascular/neuroaxial.
 
 ### Sintesis y razonamiento clinico
 > "Paciente para [cirugia], ASA [II/III/IV] por [comorbilidad]. Capacidad funcional [≥/<4 METs]. Solicito ECG, hemograma, perfil bioquimico, ELP, glicemia, INR si TACO. Si MET <4 + cirugia mayor, evaluacion cardiologica. Optimizo comorbilidad antes de electiva."
 
 ### Laboratorio
-Segun edad/comorbilidad y guia.
+- Segun edad/comorbilidad y guia.
 
 ### Imagenes
-Segun riesgo.
+- Segun riesgo.
 
 ### Diagnostico
-Estratificacion de riesgo: ASA + capacidad funcional (METs) + indices (Lee, ACS-NSQIP, STOP-BANG, Apfel). Define si paciente esta optimizado para cirugia o requiere postergacion.
+- Estratificacion de riesgo: ASA + capacidad funcional (METs) + indices (Lee, ACS-NSQIP, STOP-BANG, Apfel). Define si paciente esta optimizado para cirugia o requiere postergacion.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -6429,10 +8785,12 @@ Estratificacion de riesgo: ASA + capacidad funcional (METs) + indices (Lee, ACS-
 - HbA1c <8% ideal en electiva.
 
 ### Manejo definitivo — para el 7
-Optimizacion multidisciplinaria; postergar electivas si descompensado.
+- Optimizacion multidisciplinaria; postergar electivas si descompensado.
 
 ### Complicaciones
-Eventos CV/respiratorios postop, NVPO, retraso despertar.
+- Eventos CV/respiratorios postop
+- NVPO
+- Retraso despertar.
 
 ### Perlas
 - "No operar electivo si comorbilidad descompensada".
@@ -6444,16 +8802,22 @@ Eventos CV/respiratorios postop, NVPO, retraso despertar.
 **Motivos**: [[#M48 Predictores via aerea dificil|M48]] · [[#M53 Urgencia quirurgica estomago lleno|M53]].
 
 ### Motivo de consulta y forma de presentacion
-Predictores anatomicos o antecedentes.
+- Predictores anatomicos o antecedentes.
 
 ### Anamnesis remota dirigida
-Intubacion dificil previa, tumor cuello, RT, OSA, artritis cervical, embarazo, obesidad.
+- Intubacion dificil previa
+- Tumor cuello
+- RT
+- OSA
+- Artritis cervical
+- Embarazo
+- Obesidad.
 
 ### Anamnesis proxima
-Sintomas via aerea (estridor, ortopnea, ronquera).
+- Sintomas via aerea (estridor, ortopnea, ronquera).
 
 ### Examen fisico dirigido
-**LEMON**:
+- **LEMON**:
 - **L**ook: barba, micrognatia/retrognatia, **incisivos prominentes**, macroglosia, tumor cervical, traqueotomia.
 - **E**valuate **3-3-2**: 3 dedos de apertura oral, 3 dedos hueso menton-hioides, 2 dedos hioides-tiroides.
 - **M**allampati I-IV (paciente sentado, lengua afuera, sin fonar):
@@ -6465,9 +8829,12 @@ Sintomas via aerea (estridor, ortopnea, ronquera).
 - **O**bstruccion (tumor, absceso, hematoma, edema laringeo, epiglotitis).
 - **N**eck mobility (extension cervical limitada por artritis, collar, RT).
 
-Otros predictores adicionales clasicos: **distancia tiromentoniana <6 cm** (Patil), distancia esternomentoniana <12 cm, peso/IMC alto, OSA (STOP-BANG ≥3).
+- Otros predictores adicionales clasicos: **distancia tiromentoniana <6 cm** (Patil)
+- Distancia esternomentoniana <12 cm
+- Peso/IMC alto
+- OSA (STOP-BANG ≥3).
 
-**Cormack-Lehane** (visualizacion glotica al laringoscopio):
+- **Cormack-Lehane** (visualizacion glotica al laringoscopio):
 - **I**: glotis completa.
 - **II**: parte posterior glotis.
 - **III**: solo epiglotis.
@@ -6477,13 +8844,14 @@ Otros predictores adicionales clasicos: **distancia tiromentoniana <6 cm** (Pati
 > "VAD predicha: Mallampati IV, apertura <3, cuello rigido. Plan A: laringo directa con asistente; B: videolaringoscopio; C: supraglotico (i-Gel); D: cricotiroidotomia con bisturi. Aspiracion rigida Yankauer, capnografia, ayuda temprana, oxigenacion apnea con CN."
 
 ### Laboratorio
-Segun cirugia.
+- Segun cirugia.
 
 ### Imagenes
-TAC cuello/laringe si tumor/absceso, nasofibrolaringoscopia.
+- TAC cuello/laringe si tumor/absceso
+- Nasofibrolaringoscopia.
 
 ### Diagnostico
-**Predictivo** (preoperatorio) con LEMON/Mallampati/STOP-BANG, o **encontrado en la induccion** con Cormack-Lehane III-IV o ventilacion-mascarilla dificil. Confirmar siempre tubo con capnografia.
+- **Predictivo** (preoperatorio) con LEMON/Mallampati/STOP-BANG, o **encontrado en la induccion** con Cormack-Lehane III-IV o ventilacion-mascarilla dificil. Confirmar siempre tubo con capnografia.
 
 ### Clasificaciones que si o si hay que saber
 - **Mallampati**: I-IV.
@@ -6499,10 +8867,13 @@ TAC cuello/laringe si tumor/absceso, nasofibrolaringoscopia.
 - Confirmar tubo con **capnografia onda completa + auscultacion + condensacion + simetria torax + Rx**.
 
 ### Manejo definitivo — para el 7
-Plan post-extubacion y registro para futuros eventos.
+- Plan post-extubacion y registro para futuros eventos.
 
 ### Complicaciones
-Hipoxemia, broncoaspiracion, lesion via aerea, daño cerebral.
+- Hipoxemia
+- Broncoaspiracion
+- Lesion via aerea
+- Daño cerebral.
 
 ### Perlas
 - "Pedir ayuda temprano".
@@ -6513,28 +8884,37 @@ Hipoxemia, broncoaspiracion, lesion via aerea, daño cerebral.
 **Motivos**: [[#M49 Shock tras induccion latex mariscos|M49]].
 
 ### Motivo de consulta y forma de presentacion
-Hipotension subita post induccion, broncoespasmo, eritema, edema.
+- Hipotension subita post induccion, broncoespasmo, eritema, edema.
 
 ### Anamnesis remota dirigida
-Alergias (latex, BNM, ATB, antiseptico, contraste), atopia, espina bifida (latex), reacciones previas.
+- Alergias (latex, BNM, ATB, antiseptico, contraste)
+- Atopia
+- Espina bifida (latex)
+- Reacciones previas.
 
 ### Anamnesis proxima
-Tiempo desde gatillante.
+- Tiempo desde gatillante.
 
 ### Examen fisico dirigido
-Vitales, eritema, edema, broncoespasmo, hipotension.
+- Vitales
+- Eritema
+- Edema
+- Broncoespasmo
+- Hipotension.
 
 ### Sintesis y razonamiento clinico
 > "Anafilaxia grado III: hipotension + broncoespasmo. **Adrenalina IM 0,5 mg muslo (o EV titulada en pabellon)**, retirar gatillante, oxigeno 100%, **cristaloide 30 mL/kg**, broncodilatador, corticoide, antihistaminico (coadyuvantes), UCI."
 
 ### Laboratorio
-Triptasa serica (1, 4, 24 h), gases.
+- Triptasa serica (1, 4, 24 h)
+- Gases.
 
 ### Imagenes
-ECG, capnografia.
+- ECG
+- Capnografia.
 
 ### Diagnostico
-**Clinico**: aparicion subita (minutos) de signos cutaneos (urticaria, eritema, edema), respiratorios (broncoespasmo, edema laringeo) y/o cardiovasculares (hipotension, taquicardia, shock) tras exposicion a alergeno conocido o sospechado. Triptasa serica confirma a posteriori; nunca retrasar adrenalina por examenes.
+- **Clinico**: aparicion subita (minutos) de signos cutaneos (urticaria, eritema, edema), respiratorios (broncoespasmo, edema laringeo) y/o cardiovasculares (hipotension, taquicardia, shock) tras exposicion a alergeno conocido o sospechado. Triptasa serica confirma a posteriori; nunca retrasar adrenalina por examenes.
 
 ### Clasificaciones que si o si hay que saber
 - **Grados (Ring-Messmer)**: I cutaneo, II + sistemico no amenaza vida, III amenaza vida (broncoespasmo, shock), IV PCR.
@@ -6548,10 +8928,11 @@ ECG, capnografia.
 - UCI 24 h por reaccion bifasica.
 
 ### Manejo definitivo — para el 7
-Tarjeta alergia, derivacion inmunologia, identificar gatillante.
+- Tarjeta alergia, derivacion inmunologia, identificar gatillante.
 
 ### Complicaciones
-Reaccion bifasica, PCR.
+- Reaccion bifasica
+- PCR.
 
 ### Perlas
 - "Adrenalina primero, lo demas despues".
@@ -6562,28 +8943,38 @@ Reaccion bifasica, PCR.
 **Motivos**: [[#M50 Paciente para anestesia neuroaxial|M50]].
 
 ### Motivo de consulta y forma de presentacion
-Cirugia infraumbilical, parto, RTU, extremidad inferior.
+- Cirugia infraumbilical, parto, RTU, extremidad inferior.
 
 ### Anamnesis remota dirigida
-Anticoagulantes (HBPM 12 h profilactica/24 h terapeutica, HNF 4 h, ASA permitida, clopidogrel 7 d, DOAC 24-72 h), plaquetas, INR, infeccion local, sepsis, deformidad columna, neurologica.
+- Anticoagulantes (HBPM 12 h profilactica/24 h terapeutica, HNF 4 h, ASA permitida, clopidogrel 7 d, DOAC 24-72 h)
+- Plaquetas
+- INR
+- Infeccion local
+- Sepsis
+- Deformidad columna
+- Neurologica.
 
 ### Anamnesis proxima
-Sintomas neurologicos basales, expectativa.
+- Sintomas neurologicos basales
+- Expectativa.
 
 ### Examen fisico dirigido
-Columna (puntos reparo, escoliosis, infeccion), neurologico.
+- Columna (puntos reparo, escoliosis, infeccion)
+- Neurologico.
 
 ### Sintesis y razonamiento clinico
 > "Paciente para RTU/cesarea. Raquidea con bupivacaina 0,5% hiperbarica 10-15 mg + fentanilo 25 mcg en L3-L4 con tecnica aseptica. Vigilar PA, bradicardia, sindrome post-RTU."
 
 ### Laboratorio
-Hemograma, plaquetas, INR/TTPK.
+- Hemograma
+- Plaquetas
+- INR/TTPK.
 
 ### Imagenes
-Raras.
+- Raras.
 
 ### Diagnostico
-Indicacion neuroaxial = decision clinica segun cirugia (infraumbilical, parto, RTU, extremidad inferior) + ausencia de contraindicaciones absolutas y manejo de relativas. Intra/postoperatorio diagnosticar bloqueo alto, hipotension, hematoma/absceso epidural por dolor lumbar progresivo + deficit neurologico (urgencia neuroquirurgica con RNM).
+- Indicacion neuroaxial = decision clinica segun cirugia (infraumbilical, parto, RTU, extremidad inferior) + ausencia de contraindicaciones absolutas y manejo de relativas. Intra/postoperatorio diagnosticar bloqueo alto, hipotension, hematoma/absceso epidural por dolor lumbar progresivo + deficit neurologico (urgencia neuroquirurgica con RNM).
 
 ### Contraindicaciones
 - **Absolutas**: rechazo, infeccion sitio puncion, coagulopatia severa, shock no compensado, HTE.
@@ -6605,10 +8996,16 @@ Indicacion neuroaxial = decision clinica segun cirugia (infraumbilical, parto, R
 | Indicaciones tipicas | Cesarea, hernia, RTU, proctologia, ortopedia infraumbilical | Trabajo de parto, postop toracico/abdominal, dolor cronico |
 
 ### Manejo inicial — asegura el 6
-Posicion (sentado/lateral), aseptica, anestesico local + opioide ± clonidina. Vigilar PA c/5 min, bradicardia, NVPO, retencion.
+- **Destino/monitor**: pabellon o sala habilitada, monitorizacion continua, via EV funcional, fluidos y vasopresores listos.
+- **Chequeo previo**: consentimiento, ausencia de contraindicaciones, plaquetas/INR si corresponde, tiempos de anticoagulantes cumplidos, sitio sin infeccion.
+- **Tecnica**: posicion sentado o lateral, asepsia, puncion L3-L4/L4-L5; raquidea con bupivacaina hiperbarica 0,5% **10-15 mg** ± fentanilo **10-25 mcg** segun cirugia.
+- **Epidural**: prueba con lidocaina/adrenalina segun protocolo; titular bupivacaina/ropivacaina fraccionada y dejar cateter si analgesia postop.
+- **Vigilancia**: PA/FC c/5 min inicial, nivel sensitivo, bloqueo motor, nausea, retencion urinaria.
+- **Hipotension/bradicardia**: fluidos, fenilefrina **50-100 mcg EV** o efedrina **5-10 mg EV**; atropina **0,5 mg EV** si bradicardia sintomatica.
+- **Bloqueo alto**: pedir ayuda, oxigeno, soporte vasopresor e intubacion si compromiso ventilatorio.
 
 ### Manejo definitivo — para el 7
-Postoperatorio: BIC epidural si peridural; analgesia segun protocolo.
+- Postoperatorio: BIC epidural si peridural; analgesia segun protocolo.
 
 ### Complicaciones
 - **Hipotension**: efedrina/fenilefrina.
@@ -6628,28 +9025,38 @@ Postoperatorio: BIC epidural si peridural; analgesia segun protocolo.
 **Motivos**: [[#M51 Dolor postoperatorio|M51]].
 
 ### Motivo de consulta y forma de presentacion
-Dolor postop variable.
+- Dolor postop variable.
 
 ### Anamnesis remota dirigida
-ERC, hepatopatia, alergias, opioide cronico, edad, fragilidad.
+- ERC
+- Hepatopatia
+- Alergias
+- Opioide cronico
+- Edad
+- Fragilidad.
 
 ### Anamnesis proxima
-EVA, ubicacion, caracter.
+- EVA
+- Ubicacion
+- Caracter.
 
 ### Examen fisico dirigido
-Vitales, sitio, sedacion, depresion respiratoria.
+- Vitales
+- Sitio
+- Sedacion
+- Depresion respiratoria.
 
 ### Sintesis y razonamiento clinico
 > "Postop con EVA 7. Multimodal: paracetamol + AINE + opioide segun escalera + bloqueos regionales. Reevaluar EVA c/4 h."
 
 ### Laboratorio
-Solo si sospecha complicacion.
+- Solo si sospecha complicacion.
 
 ### Imagenes
-Si descartar complicacion.
+- Si descartar complicacion.
 
 ### Diagnostico
-EVA / NRS al ingreso y cada 4 h. Clasificar nociceptivo somatico, visceral, neuropatico o mixto. Reevaluar cada rescate y ajustar.
+- EVA / NRS al ingreso y cada 4 h. Clasificar nociceptivo somatico, visceral, neuropatico o mixto. Reevaluar cada rescate y ajustar.
 
 ### Manejo inicial — asegura el 6
 - Paracetamol 1 g EV c/6-8 h (max 4 g/d).
@@ -6663,10 +9070,14 @@ EVA / NRS al ingreso y cada 4 h. Clasificar nociceptivo somatico, visceral, neur
 - Antiemetico (ondansetron 4 mg EV c/8 h).
 
 ### Manejo definitivo — para el 7
-Plan transicion VO, alta con receta, control.
+- Plan transicion VO, alta con receta, control.
 
 ### Complicaciones
-Sedacion excesiva, depresion respiratoria, AKI, NVPO, ileo opioide.
+- Sedacion excesiva
+- Depresion respiratoria
+- AKI
+- NVPO
+- Ileo opioide.
 
 ### Perlas
 - "Si nombras farmaco, di dosis, via, frecuencia, advertencias".
@@ -6677,28 +9088,45 @@ Sedacion excesiva, depresion respiratoria, AKI, NVPO, ileo opioide.
 **Motivos**: [[#M52 Paciente en PCR|M52]].
 
 ### Motivo de consulta y forma de presentacion
-PCR adulto. Intraop: Veress, vagal, anafilaxia, LAST, embolia.
+- PCR adulto. Intraop: Veress, vagal, anafilaxia, LAST, embolia.
 
 ### Anamnesis remota dirigida
-Causa probable, comorbilidades cardiacas/respiratorias/metabolicas, drogas, antecedentes de PCR, marcapaso/desfibrilador, ultima ingesta, alergias.
+- Causa probable
+- Comorbilidades cardiacas/respiratorias/metabolicas
+- Drogas
+- Antecedentes de PCR
+- Marcapaso/desfibrilador
+- Ultima ingesta
+- Alergias.
 
 ### Anamnesis proxima — agotar el sintoma
-Tiempo desde el colapso, RCP previo, sintomas premonitorios (dolor toracico, disnea, sincope), ritmo inicial documentado, contexto (intra/extrahospitalario, intraop).
+- Tiempo desde el colapso
+- RCP previo
+- Sintomas premonitorios (dolor toracico, disnea, sincope)
+- Ritmo inicial documentado
+- Contexto (intra/extrahospitalario, intraop).
 
 ### Examen fisico dirigido
-Pulso central <10 s, ritmo en monitor.
+- Pulso central <10 s
+- Ritmo en monitor.
 
 ### Sintesis y razonamiento clinico
 > "RCP 30:2 con compresiones 100-120/min, 5-6 cm. Ritmo: si FV/TVsP → desfibrilar 200 J bifasico, RCP 2 min. **Adrenalina 1 mg EV c/3-5 min**. Amiodarona 300 mg si FV refractaria. Asistolia/AESP → adrenalina precoz, RCP, buscar 5H/5T. Capnografia para calidad y confirmar tubo (ETCO2 >10)."
 
 ### Laboratorio
-Gases, ELP, glicemia, lactato, troponina.
+- Gases
+- ELP
+- Glicemia
+- Lactato
+- Troponina.
 
 ### Imagenes
-Eco POCUS intra-PCR (taponamiento, TEP, hipovolemia, contractilidad), ECG 12 derivaciones post ROSC, Rx torax para confirmar tubo y descartar neumotorax.
+- Eco POCUS intra-PCR (taponamiento, TEP, hipovolemia, contractilidad)
+- ECG 12 derivaciones post ROSC
+- Rx torax para confirmar tubo y descartar neumotorax.
 
 ### Diagnostico
-Clinico: inconsciencia + ausencia de pulso + respiracion ausente o agonica. Ritmo en monitor define algoritmo (FV/TVsP vs asistolia/AESP). Buscar **5H y 5T** en paralelo a RCP.
+- Clinico: inconsciencia + ausencia de pulso + respiracion ausente o agonica. Ritmo en monitor define algoritmo (FV/TVsP vs asistolia/AESP). Buscar **5H y 5T** en paralelo a RCP.
 
 ### Causas reversibles (buscar y tratar en paralelo)
 
@@ -6734,10 +9162,13 @@ Clinico: inconsciencia + ausencia de pulso + respiracion ausente o agonica. Ritm
 - Tratar causas reversibles (5H/5T) en paralelo.
 
 ### Manejo definitivo — para el 7
-Post-ROSC: PAM ≥65, FiO2 92-98%, ECG, manejo temperatura 32-36° si coma, sedacion, UCI.
+- Post-ROSC: PAM ≥65, FiO2 92-98%, ECG, manejo temperatura 32-36° si coma, sedacion, UCI.
 
 ### Complicaciones
-Daño anoxico, fracturas costales, bronco aspiracion, mortalidad.
+- Daño anoxico
+- Fracturas costales
+- Bronco aspiracion
+- Mortalidad.
 
 ### Perlas
 - ETCO2 <10 = compresiones malas.
@@ -6748,28 +9179,41 @@ Daño anoxico, fracturas costales, bronco aspiracion, mortalidad.
 **Motivos**: [[#M54 Toxicidad por anestesicos locales|M54]].
 
 ### Motivo de consulta y forma de presentacion
-Sintomas SNC (sabor metalico, parestesias, mareo, convulsiones) y CV (arritmia, paro) tras dosis o inyeccion intravascular accidental.
+- Sintomas SNC (sabor metalico, parestesias, mareo, convulsiones) y CV (arritmia, paro) tras dosis o inyeccion intravascular accidental.
 
 ### Anamnesis remota dirigida
-Anestesico, dosis, sitio, peso, ERC, hepatopatia.
+- Anestesico
+- Dosis
+- Sitio
+- Peso
+- ERC
+- Hepatopatia.
 
 ### Anamnesis proxima
-Tiempo desde inyeccion, sintomas.
+- Tiempo desde inyeccion
+- Sintomas.
 
 ### Examen fisico dirigido
-Conciencia, convulsiones, ritmo, PA, sat.
+- Conciencia
+- Convulsiones
+- Ritmo
+- PA
+- Sat.
 
 ### Sintesis y razonamiento clinico
 > "Sospecha LAST: detengo inyeccion, ayuda, manejo via aerea + O2 100%, benzodiacepina (midazolam 1-2 mg EV) para convulsiones, **Intralipid 20% bolo 1,5 mL/kg en 1 min + infusion 0,25 mL/kg/min** (max 12 mL/kg). Si PCR: ACLS modificado, dosis bajas adrenalina ≤1 mcg/kg, no lidocaina ni vasopresina. UCI."
 
 ### Laboratorio
-Gases, ELP, ECG, troponina.
+- Gases
+- ELP
+- ECG
+- Troponina.
 
 ### Imagenes
-ECG.
+- ECG.
 
 ### Diagnostico
-**Clinico** en paciente que recibio anestesico local: parestesias periorales/sabor metalico/agitacion → convulsiones → arritmia/hipotension/PCR. Confirmar dosis y via; medir nivel plasmatico solo a posteriori (no retrasa tratamiento).
+- **Clinico** en paciente que recibio anestesico local: parestesias periorales/sabor metalico/agitacion → convulsiones → arritmia/hipotension/PCR. Confirmar dosis y via; medir nivel plasmatico solo a posteriori (no retrasa tratamiento).
 
 ### Mecanismo y perla de infeccion
 Los anestesicos locales bloquean canales de sodio desde el lado intracelular. En tejido infectado el pH acido deja mas farmaco ionizado fuera de la celula y baja su efecto; por eso en panadizo/absceso conviene bloquear proximal/troncular o drenar con anestesia adecuada, no infiltrar solo en el pus.
@@ -6782,10 +9226,12 @@ Los anestesicos locales bloquean canales de sodio desde el lado intracelular. En
 - ACLS modificado si PCR.
 
 ### Manejo definitivo — para el 7
-UCI, observacion prolongada, identificar dosis/via para prevenir.
+- UCI, observacion prolongada, identificar dosis/via para prevenir.
 
 ### Complicaciones
-Daño cerebral, falla CV, secuelas.
+- Daño cerebral
+- Falla CV
+- Secuelas.
 
 ### Dosis maximas (orientativas)
 | Anestesico | Sin adrenalina | Con adrenalina |
@@ -6804,28 +9250,48 @@ Daño cerebral, falla CV, secuelas.
 **Motivos**: [[#M35 Nodulo pulmonar sindrome pleural|M35]].
 
 ### Motivo de consulta y forma de presentacion
-Hallazgo Rx/TAC; disnea, dolor pleuritico, tos, fiebre.
+- Hallazgo Rx/TAC; disnea, dolor pleuritico, tos, fiebre.
 
 ### Anamnesis remota dirigida
-Tabaco, exposicion (asbesto, silice), TBC, cancer previo, ICC, hipoalbuminemia, sintomas B.
+- Tabaco
+- Exposicion (asbesto, silice)
+- TBC
+- Cancer previo
+- ICC
+- Hipoalbuminemia
+- Sintomas B.
 
 ### Anamnesis proxima
-Disnea, dolor, tos, esputo, fiebre, baja peso.
+- Disnea
+- Dolor
+- Tos
+- Esputo
+- Fiebre
+- Baja peso.
 
 ### Examen fisico dirigido
-Vibraciones, percusion, MP, frote, lateralizacion traqueal.
+- Vibraciones
+- Percusion
+- MP
+- Frote
+- Lateralizacion traqueal.
 
 ### Sintesis y razonamiento clinico
-> "Nodulo solido o subsolido — Fleischner segun tamaño y riesgo: vigilancia o PET/biopsia. Derrame pleural: toracocentesis con Light, bioquimica, citologia, ADA, cultivos. Empiema = pleurostomia + ATB."
+> "Nodulo solido o subsolido — Fleischner segun tamaño y riesgo: vigilancia o PET/biopsia. Derrame pleural: toracocentesis con Light, bioquimica, citologia, ADA, cultivos. Empiema = pleurostomia + ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h o ampicilina/sulbactam 3 g EV c/6 h."
 
 ### Laboratorio
-Hemograma, perfil; en derrame: liquido pleural (proteinas, LDH, glucosa, pH, citologico, ADA, cultivos).
+- Hemograma
+- Perfil
+- En derrame: liquido pleural (proteinas, LDH, glucosa, pH, citologico, ADA, cultivos).
 
 ### Imagenes
-**Rx torax + TAC torax**, PET, biopsia (transtoracica/EBUS/cirugia), eco pleural.
+- **Rx torax + TAC torax**
+- PET
+- Biopsia (transtoracica/EBUS/cirugia)
+- Eco pleural.
 
 ### Diagnostico
-Imagen + histologia/citologia.
+- Imagen + histologia/citologia.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -6856,14 +9322,16 @@ Imagen + histologia/citologia.
 ### Manejo inicial — asegura el 6
 - Nodulo: control segun Fleischner.
 - Derrame: toracocentesis diagnostica/terapeutica.
-- Empiema/derrame complicado: pleurostomia 24-32 Fr + ATB.
+- Empiema/derrame complicado: pleurostomia 24-32 Fr + ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o ampicilina/sulbactam **3 g EV c/6 h**.
 - Neumotorax: pleurostomia 5° EIC LAA con trampa de agua si grande/sintomatico.
 
 ### Manejo definitivo — para el 7
-Cirugia segun causa (cancer, empiema tabicado).
+- Cirugia segun causa (cancer, empiema tabicado).
 
 ### Complicaciones
-Cancer pulmonar, empiema, fistula bronquial.
+- Cancer pulmonar
+- Empiema
+- Fistula bronquial.
 
 ### Perlas
 - Trampa de agua: 3 camaras, oscila/no burbujea = funciona.
@@ -6874,22 +9342,49 @@ Cancer pulmonar, empiema, fistula bronquial.
 **Motivos**: [[#M36 Pie diabetico|M36]].
 
 ### Motivo de consulta y forma de presentacion
-DM con ulcera, eritema, secrecion, mal olor, fiebre, dolor (a veces ausente).
+- DM con ulcera, eritema, secrecion, mal olor, fiebre, dolor (a veces ausente).
 
 ### Anamnesis remota dirigida
-DM tiempo y control, neuropatia, EAOP, ulceras previas, tabaco, ERC, cardiopatia.
+- DM tiempo y control
+- Neuropatia
+- EAOP
+- Ulceras previas
+- Tabaco
+- ERC
+- Cardiopatia.
 
 ### Anamnesis proxima
-Tiempo, trauma, calzado, fiebre, secrecion, dolor en reposo.
+- Tiempo
+- Trauma
+- Calzado
+- Fiebre
+- Secrecion
+- Dolor en reposo.
 
 ### Examen fisico dirigido
-Ulcera (profundidad, exposicion ósea/tendon), eritema, calor, secrecion, crepito, pulsos, ITB, sensibilidad (monofilamento, vibracion), deformidades.
+- Ulcera (profundidad, exposicion ósea/tendon)
+- Eritema
+- Calor
+- Secrecion
+- Crepito
+- Pulsos
+- ITB
+- Sensibilidad (monofilamento, vibracion)
+- Deformidades.
 
 ### Sintesis y razonamiento clinico
-> "DM con ulcera infectada Wagner/Texas X. ATB segun severidad, debridamiento, descarga, evaluacion vascular (ITB, eco Doppler), control glicemia. Si osteomielitis = ATB prolongado + reseccion ósea."
+> "DM con ulcera infectada Wagner/Texas X. Leve: amoxi/clav 875/125 mg VO c/12 h; moderada/severa: ceftriaxona 2 g EV c/24 h + metronidazol 500 mg EV c/8 h o pip-tazo 4,5 g EV c/6-8 h. Debridamiento, descarga, evaluacion vascular (ITB, eco Doppler), control glicemia. Si osteomielitis = ATB prolongado + reseccion ósea."
 
 ### Laboratorio
-Hemograma, PCR, VHS, glicemia/HbA1c, funcion renal, ELP, hemocultivos si sepsis, **cultivos profundos** (no superficiales), Rx pie.
+- Hemograma
+- PCR
+- VHS
+- Glicemia/HbA1c
+- Funcion renal
+- ELP
+- Hemocultivos si sepsis
+- **cultivos profundos** (no superficiales)
+- Rx pie.
 
 ### Imagenes
 - Rx pie (osteomielitis, gas, fractura).
@@ -6897,7 +9392,7 @@ Hemograma, PCR, VHS, glicemia/HbA1c, funcion renal, ELP, hemocultivos si sepsis,
 - Eco Doppler arterial / angioTAC si EAOP.
 
 ### Diagnostico
-Clinico (ulcera + signos infeccion + neuropatia + EAOP) + Wagner/Texas + microbiologia (cultivo profundo, no superficie). **Probe-to-bone (+) o RM con edema medular** = osteomielitis hasta probar lo contrario. ITB / onda Doppler / angioTAC para componente vascular.
+- Clinico (ulcera + signos infeccion + neuropatia + EAOP) + Wagner/Texas + microbiologia (cultivo profundo, no superficie). **Probe-to-bone (+) o RM con edema medular** = osteomielitis hasta probar lo contrario. ITB / onda Doppler / angioTAC para componente vascular.
 
 ### Clasificaciones que si o si hay que saber
 
@@ -6906,7 +9401,7 @@ Clinico (ulcera + signos infeccion + neuropatia + EAOP) + Wagner/Texas + microbi
 |---|---|---|
 | **0** | Pie en riesgo, sin lesion, hiperqueratosis/deformidad | Educacion, descarga, calzado especial |
 | **1** | Ulcera superficial sin infeccion | Curacion + descarga + control glicemico |
-| **2** | Ulcera profunda hasta tendon/capsula, sin osteomielitis | + ATB VO (amoxi/clav) |
+| **2** | Ulcera profunda hasta tendon/capsula, sin osteomielitis | + ATB VO: amoxi/clav **875/125 mg VO c/12 h** |
 | **3** | Absceso profundo y/u **osteomielitis** | Hospitalizar, ATB EV, desbridamiento, RX/RM |
 | **4** | **Gangrena localizada** (dedo, antepie) | Amputacion limitada, evaluar revascularizacion |
 | **5** | Gangrena extensa de todo el pie | Amputacion mayor |
@@ -6928,16 +9423,26 @@ Clinico (ulcera + signos infeccion + neuropatia + EAOP) + Wagner/Texas + microbi
 - **Grado 4 (severa)**: SIRS / sepsis.
 
 ### Manejo inicial — asegura el 6
-- **Leve (IDSA 1-2)**: amoxi/clav 875/125 VO c/12 h o cefalexina por 7-14 d.
-- **Moderada/severa**: ceftriaxona + metronidazol o pip-tazo 4,5 g c/8 h ± vancomicina si SARM.
-- Debridamiento, descarga (descalce, plantilla, bota), control glicemico.
-- Evaluacion vascular antes de cerrar plan.
+- **Leve (IDSA 1-2), ambulatorio si estable y buena red**:
+  - Curacion, descarga, control glicemico.
+  - Amoxi/clav **875/125 mg VO c/12 h x 7-14 d** o cefalexina **500 mg VO c/6 h x 7-14 d** si no requiere anaerobios.
+  - Control precoz 48-72 h.
+- **Moderada/severa**:
+  - Hospitalizar, regimen segun necesidad quirurgica, glicemia, analgesia.
+  - ATB EV: ceftriaxona **2 g EV c/24 h** + metronidazol **500 mg EV c/8 h** o pip-tazo **4,5 g EV c/6-8 h**.
+  - Agregar vancomicina **15-20 mg/kg EV c/8-12 h** si SARM, purulencia grave, hemodialisis o colonizacion.
+- **Control local**: debridamiento de tejido necrotico, descarga (descalce, plantilla, bota), cultivo profundo.
+- **Vascular**: evaluar pulsos/ITB/Doppler y revascularizar antes de cerrar plan si hay isquemia.
+- **Osteomielitis**: RM o probe-to-bone; ATB prolongado + reseccion ósea si corresponde.
 
 ### Manejo definitivo — para el 7
-Revascularizacion si EAOP, amputacion limitada cuando inevitable, calzado especial, educacion.
+- Revascularizacion si EAOP, amputacion limitada cuando inevitable, calzado especial, educacion.
 
 ### Complicaciones
-Sepsis, amputacion, recurrencia, mortalidad.
+- Sepsis
+- Amputacion
+- Recurrencia
+- Mortalidad.
 
 ### Perlas
 - Probe-to-bone (+) = osteomielitis hasta probar lo contrario.
@@ -6963,30 +9468,38 @@ Sepsis, amputacion, recurrencia, mortalidad.
 | Morfina | 0,05-0,1 mg/kg (2-4 mg) | EV titulada | c/4 h o BIC/PCA | Depresion resp; ajustar ERC |
 | Fentanilo | 0,5-1 mcg/kg | EV titulado | bolos | Rigidez torax si rapido |
 | Tramadol | 50-100 mg | VO/EV | c/6-8 h | No con ISRS (serotonina); convulsiones |
+| Butilescopolamina | 20 mg | EV/IM/VO | c/8 h | Colico visceral; evitar glaucoma angulo cerrado, ileo/obstruccion, retencion urinaria/HBP severa |
 | Ondansetron | 4 mg | EV/VO | c/8 h | QT prolongado |
 | Metoclopramida | 10 mg | EV/VO | c/8 h | Sintomas extrapiramidales |
 
 ### Antibioticos quirurgicos frecuentes
 
-| Foco/uso | ATB | Dosis | Frecuencia |
-|---|---|---|---|
-| Profilaxis qx (preincision) | Cefazolina | 2 g (3 g si >120 kg) EV | 30-60 min preincision; redosificar c/4 h |
-| Intraabdominal comunitaria | Ceftriaxona + Metronidazol | 2 g + 500 mg EV | c/24 h + c/8 h |
-| Sepsis biliar/abdominal grave/nosocomial | Pip-tazo | 4,5 g EV | c/6-8 h |
-| Apendicitis perforada | Pip-tazo o ceftriaxona+metro | igual | igual |
-| Diverticulitis ambulatoria | Amoxi/clav | 875/125 mg VO | c/12 h x 7-10 d |
-| Diverticulitis ambulatoria (alergia) | Cipro + metro | 500 mg + 500 mg VO | c/12 h + c/8 h x 7-10 d |
-| Mordedura humano/perro/gato | Amoxi/clav | 875/125 mg VO | c/12 h x 5-7 d |
-| Celulitis | Cefalexina o flucloxacilina | 500 mg VO | c/6-8 h x 7-10 d |
-| Celulitis severa | Cefazolina | 1-2 g EV | c/8 h |
-| Fasceitis necrotizante / Fournier | Pip-tazo + clinda + vanco | 4,5 g + 600-900 mg + 15-20 mg/kg EV | c/6-8 + c/8 + c/8-12 h |
-| Sospecha SARM | Vancomicina | 15-20 mg/kg EV | c/8-12 h ajustar nivel |
-| Carbapenem si nosocomial/grave | Meropenem | 1 g EV | c/8 h |
-| Aminoglicosido si shock/multi-R | Amikacina | 15-20 mg/kg/dia EV | dosis unica |
-| Pielonefritis comunitaria | Ceftriaxona | 2 g EV | c/24 h |
-| ITS uretritis | Ceftriaxona + doxiciclina | 500 mg IM x 1 + 100 mg VO | c/12 h x 7 d |
-| Prostatitis aguda | Ciprofloxacino | 500 mg VO/EV | c/12 h x 4-6 sem |
-| Profilaxis variceal HDA DHC | Ceftriaxona | 1 g EV | c/24 h x 7 d |
+| Foco/uso | ATB | Dosis adulta | Frecuencia / duracion orientativa | Perla de examen |
+|---|---|---|---|---|
+| Profilaxis qx limpia/limpia-contaminada | Cefazolina | 2 g EV (3 g si >120 kg) | 30-60 min preincision; redosificar c/4 h intraop | No prolongar "por si acaso" en cirugia limpia |
+| Intraabdominal comunitaria | Ceftriaxona + metronidazol | 2 g EV + 500 mg EV | c/24 h + c/8 h | Gram negativos + anaerobios |
+| Intraabdominal grave / nosocomial / sepsis | Piperacilina-tazobactam | 4,5 g EV | c/6-8 h | Preferir si shock, hospitalario o alto riesgo |
+| Apendicitis no complicada | Cefazolina preincision o ceftriaxona + metronidazol | 2 g EV o 2 g + 500 mg EV | dosis preop; sin ATB postop si no complicada | WSES: no ATB postop en no complicada |
+| Apendicitis perforada / peritonitis | Ceftriaxona + metronidazol o pip-tazo | 2 g + 500 mg EV o 4,5 g EV | c/24 h + c/8 h o c/6-8 h; usual 3-5 d tras buen control de foco | Duracion depende de control de foco |
+| Colecistitis aguda comunitaria | Ceftriaxona + metronidazol | 2 g EV + 500 mg EV | c/24 h + c/8 h | Siempre + control de foco (cole temprana o drenaje) |
+| Colangitis / sepsis biliar | Pip-tazo o ceftriaxona + metronidazol | 4,5 g EV o 2 g + 500 mg EV | c/6-8 h o c/24 h + c/8 h | ATB solo no basta: drenaje biliar |
+| Diverticulitis ambulatoria si ATB indicado | Amoxi/clav | 875/125 mg VO | c/12 h x 7-10 d | Leve sin inflamacion sistemica puede observarse sin ATB |
+| Diverticulitis ambulatoria alternativa | Ciprofloxacino + metronidazol | 500 mg VO + 500 mg VO | c/12 h + c/8 h x 7-10 d | Vigilar QT/tendinopatia/resistencia |
+| Diverticulitis complicada / absceso | Ceftriaxona + metronidazol o pip-tazo | 2 g + 500 mg EV o 4,5 g EV | c/24 h + c/8 h o c/6-8 h | Absceso ≥4-5 cm: drenaje percutaneo + esquema EV de esta fila |
+| Mordedura humano/perro/gato | Amoxi/clav | 875/125 mg VO | c/12 h x 5-7 d | Mano/cara/DM/IS = no olvidarlo |
+| Celulitis no purulenta | Cefalexina o flucloxacilina | 500 mg VO | c/6 h o c/8 h x 5-7 d | Sin pus: cubrir strep/staph |
+| Celulitis severa | Cefazolina | 1-2 g EV | c/8 h | Hospitalizar si sepsis, DM/IS, cara/mano |
+| Absceso simple | Drenaje | — | — | Pus se drena; ATB solo si celulitis extensa, IS o sepsis |
+| Fasceitis necrotizante / Fournier | Pip-tazo + clindamicina + vancomicina | 4,5 g + 600-900 mg + 15-20 mg/kg EV | c/6-8 + c/8 + c/8-12 h | Clinda por antitoxina; pabellon inmediato |
+| SARM sospechado | Vancomicina | 15-20 mg/kg EV | c/8-12 h ajustar nivel | Agregar si purulento grave, colonizacion, hemodialisis |
+| Nosocomial grave / BLEE sospecha | Meropenem | 1 g EV | c/8 h | Ajustar a cultivos |
+| Shock urinario / multi-R como dosis inicial | Amikacina | 15-20 mg/kg EV | dosis unica, ajustar renal | No reemplaza drenaje si obstruccion |
+| PNA comunitaria hospitalizada | Ceftriaxona | 1-2 g EV | c/24 h | Embarazada con PNA: hospitalizar |
+| Pionefrosis / litiasis infectada | Ceftriaxona o pip-tazo ± amikacina | 2 g EV o 4,5 g EV ± 15-20 mg/kg | c/24 h o c/6-8; amikacina dosis unica | Drenaje JJ/nefrostomia urgente |
+| Uretritis ITS | Ceftriaxona + doxiciclina | 500 mg IM x 1 + 100 mg VO | doxi c/12 h x 7 d | Si ≥150 kg: ceftriaxona 1 g |
+| Orquiepididimitis joven ITS | Ceftriaxona + doxiciclina | 500 mg IM x 1 + 100 mg VO | doxi c/12 h x 10 d | Tratar pareja |
+| Prostatitis aguda estable | Ciprofloxacino | 500 mg VO | c/12 h x 4-6 sem | Severidad/retencion: hospitalizar |
+| Profilaxis variceal HDA DHC | Ceftriaxona | 1 g EV | c/24 h x 7 d | Disminuye infeccion y resangrado |
 
 ### Tromboprofilaxis
 
@@ -7106,17 +9619,20 @@ Sepsis, amputacion, recurrencia, mortalidad.
 |---|---|---|
 | 4 | IRC terminal | acceso |
 | 8 | Cancer de mama ≥15 a | confirmacion ≤45 d, tratamiento ≤30 d desde confirmacion |
-| 9 | Colelitiasis sintomatica 35-49 a | colecistectomia laparoscopica garantizada |
-| 25 | Cancer gastrico ≥40 a | confirmacion ≤30 d, tratamiento ≤30 d |
-| 27 | Cancer cervicouterino | acceso, tratamiento |
+| 16 | Cancer de testiculo ≥15 a | confirmacion/tratamiento segun garantia vigente |
+| 26 | Colecistectomia preventiva cancer vesicula 35-49 a | confirmacion ≤30 d, colecistectomia ≤90 d desde confirmacion |
+| 27 | Cancer gastrico | confirmacion ≤30 d, tratamiento ≤30 d |
+| 28 | Cancer de prostata ≥15 a | confirmacion/tratamiento segun etapa |
+| 3 | Cancer cervicouterino | acceso, tratamiento |
 | 35 | HBP ≥40 a sintomatica | tratamiento medico ≤7 d, cirugia ≤90 d si indicada |
-| 49 | Cancer de tiroides | confirmacion ≤30 d, tratamiento ≤45 d |
-| 56 | Politrauma grave (incluye TEC moderado/grave) | atencion en red trauma, traslado y manejo en centro especializado |
-| 56 | Gran quemado | manejo en unidad especializada, garantia traslado |
+| 48 | Politrauma grave | atencion en red trauma, traslado y manejo en centro especializado |
+| 49 | TEC moderado/grave | atencion de urgencia, imagen/derivacion segun guia |
+| 55 | Gran quemado | manejo en unidad especializada, garantia traslado |
 | 70 | Cancer colorrectal ≥15 a | confirmacion ≤45 d, tratamiento ≤30 d |
 | 72 | Cancer vesical ≥15 a | confirmacion ≤45 d, tratamiento ≤30 d |
-| (otros) | TEC moderado/grave | TAC ≤60 min, neurocirugia |
-| (otros) | Cancer de prostata | tratamiento garantizado |
+| 81 | Cancer de pulmon ≥15 a | confirmacion/tratamiento segun garantia vigente |
+| 82 | Cancer de tiroides ≥15 a | confirmacion/tratamiento segun garantia vigente |
+| 83 | Cancer renal ≥15 a | confirmacion/tratamiento segun garantia vigente |
 
 ## Apx03 Clasificaciones que hay que saberse
 
