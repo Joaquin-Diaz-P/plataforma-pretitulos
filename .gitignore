@@ -1,0 +1,7 @@
+progress.json
+progress.json.tmp
+.DS_Store
+node_modules/
+.idea/
+.vscode/
+*.log

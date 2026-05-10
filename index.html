@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Plataforma Pretítulos</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <aside class="sidebar" aria-label="Navegación de temas">
+        <div class="brand">
+          <div class="brand-mark">P</div>
+          <div>
+            <h1>Pretítulos</h1>
+            <p>Cirugía · Urología · Anestesia</p>
+          </div>
+        </div>
+
+        <label class="search-box">
+          <span>Buscar</span>
+          <input id="searchInput" type="search" placeholder="apendicitis, Bosniak, SIR..." autocomplete="off" />
+        </label>
+
+        <div class="sidebar-section-label">Estudiar</div>
+        <nav class="mode-tabs" aria-label="Modos de estudio">
+          <a href="#/dashboard" data-route="dashboard">Panel</a>
+          <a href="#/oral" data-route="oral">Oral 40 min</a>
+          <a href="#/casos" data-route="casos">Casos</a>
+          <a href="#/comision" data-route="comision">Mesa</a>
+          <a href="#/flashcards" data-route="flashcards">Flashcards</a>
+          <a href="#/repreguntas" data-route="repreguntas">Repreguntas</a>
+          <a href="#/progreso" data-route="progreso">Progreso</a>
+        </nav>
+
+        <div class="sidebar-section-label">Filtrar temario</div>
+        <div class="filters" aria-label="Filtros">
+          <button class="filter-btn is-active" data-filter="all">Todo</button>
+          <button class="filter-btn" data-filter="M">Motivos</button>
+          <button class="filter-btn" data-filter="P">Patologías</button>
+          <button class="filter-btn" data-filter="Apx">Apéndices</button>
+        </div>
+
+        <div id="topicList" class="topic-list" aria-live="polite"></div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div id="statusLine" class="status-line">Cargando resumen...</div>
+          <div class="top-actions">
+            <button id="dueTopicBtn" class="icon-btn primary" title="Practicar el primer tema pendiente">Pendiente</button>
+            <button id="randomTopicBtn" class="icon-btn" title="Abrir tema aleatorio">Tema al azar</button>
+            <button id="randomCardBtn" class="icon-btn" title="Practicar flashcard aleatoria">Card al azar</button>
+          </div>
+        </header>
+
+        <section id="content" class="content" tabindex="-1"></section>
+      </main>
+    </div>
+
+    <template id="loadingTemplate">
+      <div class="empty-state">
+        <h2>Cargando plataforma</h2>
+        <p>Preparando temas, enlaces internos y flashcards.</p>
+      </div>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
